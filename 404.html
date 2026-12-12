@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- GitHub Pages は、無いパスにこのページを返す（状態は 404 のまま）。
+         どのパスでも出るので、css・js・リンクは / から始まる絶対パスで書く -->
+    <script>
+        // 龍翔蛇尾: /ryusho-dabi/ の下で QR の転送ページが無いパス（/ryusho-dabi/dan/12/ など）も、
+        // 同じパスのまま龍翔蛇尾のサイトへ送る。クエリとハッシュも引き継ぐ。ほかのパスはそのまま 404 を見せる
+        (function () {
+            var prefix = "/ryusho-dabi/";
+            if (location.pathname.indexOf(prefix) !== 0) return;
+            var url = "https://ryusho-dabi.pages.dev/" + location.pathname.slice(prefix.length) + location.search + location.hash;
+            document.documentElement.className += " to-ryusho";
+            document.addEventListener("DOMContentLoaded", function () {
+                var link = document.getElementById("ryusho-link");
+                link.href = url;
+                link.textContent = url.replace(/^https:\/\//, "");
+            });
+            location.replace(url);
+        })();
+    </script>
+    <meta name="robots" content="noindex">
+    <title>ページが見つかりません - だんじり協奏曲</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&display=swap">
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="icon" href="/images/logos/favicon-192.png" type="image/png">
+    <link rel="apple-touch-icon" href="/images/logos/apple-touch-icon.png">
+    <style>
+        #not-found .content-container { min-height: 50vh; display: flex; flex-direction: column; justify-content: center; }
+        #not-found .to-ryusho-only { display: none; }
+        .to-ryusho #not-found .not-found-only { display: none; }
+        .to-ryusho #not-found .to-ryusho-only { display: block; }
+    </style>
+    <script src="/loadHtml.js"></script>
+    <script src="/device-detection.js"></script>
+</head>
+<body>
+    <div id="navbar-placeholder"></div>
+
+    <section id="not-found">
+        <div class="content-container">
+            <div class="not-found-only">
+                <h2>ページが見つかりません</h2>
+                <p>お探しのページは、移動したか、なくなった可能性があります。</p>
+                <p><a href="/">トップページへ</a></p>
+                <p lang="en">Page not found. <a href="/index-en.html">Go to the top page</a></p>
+            </div>
+            <div class="to-ryusho-only">
+                <h2>龍翔蛇尾</h2>
+                <p>祀り手のためのページへ移ります。</p>
+                <p>移らないときは、こちらへ。<br><a id="ryusho-link" href="https://ryusho-dabi.pages.dev/">ryusho-dabi.pages.dev/</a></p>
+            </div>
+        </div>
+    </section>
+
+    <div id="footer-placeholder"></div>
+    <script>
+        loadHtml("footer-placeholder", "/footer.html");
+    </script>
+</body>
+</html>

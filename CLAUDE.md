@@ -13,9 +13,17 @@ URL: `https://danjiri-concerto.github.io/`
 | MINIMUM JOURNEY -ABYSS- | MJ 拡張（5〜6人対応） | `/minimum-journey-abyss/` |
 | MINIMUM JOURNEY -BLUR- | MJ 拡張（イベントカード） | `/minimum-journey-blur/` |
 | 我廻る、故に我あり (I Revolve, Therefore I Am) | エンジンビルド・ワーカープレイスメント | `/i-revolve-therefore-i-am/` |
-| 龍翔蛇尾（りゅうしょうだび） | 公開準備中（いまは Coming soon のページだけ。ナビ・トップページには未掲載） | `/ryusho-dabi/` |
+| 龍翔蛇尾（りゅうしょうだび） | 公開準備中。遊ぶ人向けのサイトは `https://ryusho-dabi.pages.dev/`（このサイトの `/ryusho-dabi/` は転送だけ。ナビ・トップページ・sitemap には未掲載） | `/ryusho-dabi/` |
 
-龍翔蛇尾の遊ぶ人向けのウェブ（段ごとのページ・Q&A など）は、このサイトではなく Cloudflare の専用サイトで作る。箱の QR は `https://danjiri-concerto.github.io/ryusho-dabi/...` で刷り、このサイトから専用サイトの同じパスへ転送する（転送ページは、専用サイトの URL と QR のパスが決まったら作る）。
+### 龍翔蛇尾の転送
+
+龍翔蛇尾の遊ぶ人向けのウェブ（段ごとのページ・Q&A など）は、このサイトではなく Cloudflare の専用サイト `https://ryusho-dabi.pages.dev/` で作る（リポジトリ `../drake`）。箱の QR は `https://danjiri-concerto.github.io/ryusho-dabi/...` で刷り、このサイトから専用サイトの**同じパス**へ転送する。パスの正本は `../drake/docs/urls.md`（★ = QR に刷る）。
+
+- **QR に刷ったパスは消さない・変えない。** `/ryusho-dabi/`・`/ryusho-dabi/memo/`・`/ryusho-dabi/extra/`・`/ryusho-dabi/record/`・`/ryusho-dabi/qa/` に転送ページ（`index.html`）を置く。中身は `location.replace()`（クエリ `?dan=12`・ハッシュ `#Q001` も引き継ぐ）と、JavaScript が動かないとき用の `<noscript>` の `<meta http-equiv="refresh">`・本文のリンク。`<link rel="canonical">` は送り先、`<meta name="robots" content="noindex">`。
+- `/ryusho-dabi/index-en.html`（もとの英語の Coming soon）も、専用サイトのトップへ送る。専用サイトに英語版（`/en/`）ができたら、送り先を `/en/` に変える。
+- それ以外の `/ryusho-dabi/...`（`/ryusho-dabi/dan/12/` など）は、`/404.html` が同じパスのまま送る。ほかのパスでは、ふつうの「ページが見つかりません」を見せる。
+- 転送ページは sitemap に載せない。
+- 送り先を変えるときは、`ryusho-dabi/` の下の転送ページ（それぞれ canonical・noscript の refresh・本文のリンクの 3 か所）と `/404.html` の中の URL を直す。
 
 各ゲームページには英語版 `index-en.html` があります（後述「日本語・英語ページ」）。
 
@@ -30,6 +38,7 @@ URL: `https://danjiri-concerto.github.io/`
 ├── contact.html                   # お問い合わせページ
 ├── contact-en.html                # 英語版お問い合わせページ
 ├── game.html                      # ゲーム一覧（モバイル用）
+├── 404.html                       # 無いパスに出すページ（GitHub Pages が返す）。/ryusho-dabi/... だけは龍翔蛇尾のサイトへ送る
 ├── sitemap.xml                    # サイトマップ
 │
 ├── css/
@@ -66,7 +75,8 @@ URL: `https://danjiri-concerto.github.io/`
 │   ├── faq.html                   # 日本語のみ
 │   └── errata.html                # 日本語のみ
 │
-├── ryusho-dabi/                   # 龍翔蛇尾（Coming soon）。index.html / index-en.html
+├── ryusho-dabi/                   # 龍翔蛇尾の QR の転送ページ（「龍翔蛇尾の転送」）。index.html / index-en.html
+│   └── memo/ extra/ record/ qa/   # それぞれ index.html（転送ページ）
 │
 ├── rulebooks/                     # PDFルールブック（ローカル保管分）
 │   ├── minimum_journey_rulebook.pdf
