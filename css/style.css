@@ -1809,3 +1809,55 @@ body.page-mj .errata-group h4 {
   .site-logo img { width: 34px; height: 34px; }
   #hero.hero-brand { padding: 40px 16px 48px; }
 }
+
+/* =====================================================
+   龍翔蛇尾 ページテーマ (body.page-ryusho)
+   公開準備中（coming soon）。墨の夜に朱の灯り
+   ===================================================== */
+body.page-ryusho {
+  background-color: #0b0a09;
+  background-image:
+    radial-gradient(ellipse 60% 42% at 50% 36%, rgba(196, 58, 38, 0.16), transparent 70%),
+    linear-gradient(180deg, #15120f 0%, #0b0a09 55%, #060505 100%);
+  background-attachment: fixed;
+  color: rgba(243, 236, 224, 0.88);
+}
+#hero-ryusho.page-hero {
+  min-height: 82vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.ryusho-title {
+  font-family: 'Noto Serif JP', 'Hiragino Mincho ProN', 'Yu Mincho', serif;
+  font-weight: 600;
+  font-size: clamp(3rem, 11vw, 5.6rem);
+  letter-spacing: 0.2em;
+  padding-left: 0.2em; /* 字間の分だけ右にずれるのを打ち消す */
+  color: #f3ece0;
+  margin-bottom: 8px;
+}
+.ryusho-reading {
+  font-size: clamp(0.8rem, 1.6vw, 0.95rem);
+  letter-spacing: 0.4em;
+  padding-left: 0.4em;
+  color: rgba(243, 236, 224, 0.55);
+  margin: 0 0 32px;
+}
+body.page-ryusho .hero-lore-divider {
+  width: 40px;
+  height: 2px;
+  background: #c43a26;
+}
+.ryusho-soon {
+  font-size: clamp(1rem, 2.4vw, 1.25rem);
+  font-weight: 300;
+  letter-spacing: 0.3em;
+  padding-left: 0.3em;
+  color: rgba(243, 236, 224, 0.8);
+  margin: 0;
+}
+@media (max-width: 768px) {
+  body.page-ryusho { background-attachment: scroll; }
+  #hero-ryusho.page-hero { min-height: 90vh; }
+}

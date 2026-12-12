@@ -13,6 +13,9 @@ URL: `https://danjiri-concerto.github.io/`
 | MINIMUM JOURNEY -ABYSS- | MJ 拡張（5〜6人対応） | `/minimum-journey-abyss/` |
 | MINIMUM JOURNEY -BLUR- | MJ 拡張（イベントカード） | `/minimum-journey-blur/` |
 | 我廻る、故に我あり (I Revolve, Therefore I Am) | エンジンビルド・ワーカープレイスメント | `/i-revolve-therefore-i-am/` |
+| 龍翔蛇尾（りゅうしょうだび） | 公開準備中（いまは Coming soon のページだけ。ナビ・トップページには未掲載） | `/ryusho-dabi/` |
+
+龍翔蛇尾の遊ぶ人向けのウェブ（段ごとのページ・Q&A など）は、このサイトではなく Cloudflare の専用サイトで作る。箱の QR は `https://danjiri-concerto.github.io/ryusho-dabi/...` で刷り、このサイトから専用サイトの同じパスへ転送する（転送ページは、専用サイトの URL と QR のパスが決まったら作る）。
 
 各ゲームページには英語版 `index-en.html` があります（後述「日本語・英語ページ」）。
 
@@ -62,6 +65,8 @@ URL: `https://danjiri-concerto.github.io/`
 │   ├── index.html / index-en.html
 │   ├── faq.html                   # 日本語のみ
 │   └── errata.html                # 日本語のみ
+│
+├── ryusho-dabi/                   # 龍翔蛇尾（Coming soon）。index.html / index-en.html
 │
 ├── rulebooks/                     # PDFルールブック（ローカル保管分）
 │   ├── minimum_journey_rulebook.pdf
