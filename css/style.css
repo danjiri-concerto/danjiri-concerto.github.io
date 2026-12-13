@@ -1857,6 +1857,31 @@ body.page-ryusho .hero-lore-divider {
   color: rgba(243, 236, 224, 0.8);
   margin: 0;
 }
+/* 遊ぶ人向けのサイト（ryusho-dabi.pages.dev）への入口 */
+.ryusho-site-link {
+  display: inline-block;
+  margin-top: 44px;
+  padding: 12px 36px 12px calc(36px + 0.2em);
+  border: 1px solid rgba(196, 58, 38, 0.85);
+  border-radius: 2px;
+  font-family: 'Hiragino Mincho ProN', 'Yu Mincho', 'Noto Serif JP', serif;
+  font-size: clamp(0.95rem, 2vw, 1.05rem);
+  letter-spacing: 0.2em;
+  color: #f3ece0;
+  background: rgba(196, 58, 38, 0.08);
+  transition: background-color var(--ease), color var(--ease);
+}
+.ryusho-site-link:hover,
+.ryusho-site-link:focus-visible {
+  background: #c43a26;
+  color: #fff;
+}
+.ryusho-site-note {
+  margin: 12px 0 0;
+  font-size: 0.8rem;
+  letter-spacing: 0.15em;
+  color: rgba(243, 236, 224, 0.5);
+}
 @media (max-width: 768px) {
   body.page-ryusho { background-attachment: scroll; }
   #hero-ryusho.page-hero { min-height: 90vh; }

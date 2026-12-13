@@ -19,7 +19,7 @@ URL: `https://danjiri-concerto.github.io/`
 
 龍翔蛇尾の遊ぶ人向けのウェブ（段ごとのページ・Q&A など）は、このサイトではなく Cloudflare の専用サイト `https://ryusho-dabi.pages.dev/` で作る（リポジトリ `../drake`）。箱の QR は `https://danjiri-concerto.github.io/ryusho-dabi/...` で刷り、`/ryusho-dabi/` の下のパスは、このサイトから専用サイトの**同じパス**へ転送する。パスの正本は `../drake/docs/urls.md`（★ = QR に刷る）。
 
-- **`/ryusho-dabi/` そのもの（`index.html`・`index-en.html`）は転送しない。** このサイトの龍翔蛇尾のページ（紹介動画などを貼る所。いまは Coming soon）。心得書の奥付「ホームページ」の QR はここに着く。sitemap に載せる。
+- **`/ryusho-dabi/` そのもの（`index.html`・`index-en.html`）は転送しない。** このサイトの龍翔蛇尾のページ（紹介動画などを貼る所。いまは Coming soon と、遊ぶ人向けのサイトへのリンク「祀り手の頁へ」）。心得書の奥付「ホームページ」の QR はここに着く。sitemap に載せる。
 - **QR に刷ったパスは消さない・変えない。** `/ryusho-dabi/memo/`・`/ryusho-dabi/extra/`・`/ryusho-dabi/record/`・`/ryusho-dabi/qa/` に転送ページ（`index.html`）を置く。中身は `location.replace()`（クエリ `?dan=12`・ハッシュ `#Q001` も引き継ぐ）と、JavaScript が動かないとき用の `<noscript>` の `<meta http-equiv="refresh">`・本文のリンク。`<link rel="canonical">` は送り先、`<meta name="robots" content="noindex">`。
 - それ以外の `/ryusho-dabi/...`（`/ryusho-dabi/dan/12/` など）は、`/404.html` が同じパスのまま送る。ほかのパスでは、ふつうの「ページが見つかりません」を見せる。
 - 転送ページは sitemap に載せない。
