@@ -1844,6 +1844,16 @@ body.page-ryusho {
   color: rgba(243, 236, 224, 0.55);
   margin: 0 0 32px;
 }
+/* 英語ページの題名（龍翔蛇尾 DRAKE） */
+.ryusho-name-en {
+  font-family: Palatino, 'Palatino Linotype', 'Book Antiqua', Georgia, serif;
+  font-size: clamp(1.7rem, 4vw, 2.5rem);
+  line-height: 1.2;
+  letter-spacing: 0.4em;
+  padding-left: 0.4em;
+  color: #f3ece0;
+  margin: 8px 0 32px;
+}
 body.page-ryusho .hero-lore-divider {
   width: 40px;
   height: 2px;
