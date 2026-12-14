@@ -10,10 +10,27 @@ URL: `https://danjiri-concerto.github.io/`
 |---|---|---|
 | PROJECT EDGEWORTH | 通信衛星網構築・同時アクション選択 | `/project-edgeworth/` |
 | MINIMUM JOURNEY | デッキ構築・宇宙開発競争 | `/minimum-journey/` |
-| MINIMUM JOURNEY -ABYSS- | MJ 拡張（5〜6人対応） | `/minimum-journey-abyss/` |
-| MINIMUM JOURNEY -BLUR- | MJ 拡張（イベントカード） | `/minimum-journey-blur/` |
+| MINIMUM JOURNEY -ABYSS- | MJ 拡張（5〜6人対応） | `/minimum-journey/v1/abyss/` |
+| MINIMUM JOURNEY -BLUR- | MJ 拡張（イベントカード） | `/minimum-journey/v1/blur/` |
 | 我廻る、故に我あり (I Revolve, Therefore I Am) | エンジンビルド・ワーカープレイスメント | `/i-revolve-therefore-i-am/` |
 | 龍翔蛇尾（りゅうしょうだび。英語名は DRAKE。英語ページでは「龍翔蛇尾 DRAKE」） | 公開準備中（いまは Coming soon のページだけ。ナビ・トップページには未掲載）。遊ぶ人向けのサイトは `https://ryusho-dabi.pages.dev/` | `/ryusho-dabi/` |
+
+### MINIMUM JOURNEY の旧版と新版
+
+`/minimum-journey/` の下を、旧版（`v1/`）と新版に分ける（2026-12-14）。
+
+| ページ | いまの場所 | 新版の発表後 |
+|---|---|---|
+| 旧版 本体 | `/minimum-journey/index.html` | `/minimum-journey/v1/index.html` に移す |
+| 旧版 ABYSS・BLUR | `/minimum-journey/v1/abyss/`・`/minimum-journey/v1/blur/` | そのまま |
+| 新版の入口（箱ごとのカード） | `/minimum-journey/v2/index.html`（Coming soon） | `/minimum-journey/index.html` に移す |
+| 新版の箱のページ | `/minimum-journey/abyss-blur/`・`/minimum-journey/crew-dual/`（Coming soon） | そのまま（中身を書く） |
+
+- **新版の 3 ページは、発表までナビ・トップページ・sitemap に載せず、`noindex` を付ける。** 未発表の内容（説明・絵）も書かない。
+- 前の URL `/minimum-journey-abyss/`・`/minimum-journey-blur/`（日英とも）は、`v1/` の下へ送る転送ページ。貼られたリンクがあるので消さない。ナビなどのサイト内リンクは新しい URL に向ける。sitemap には載せない。
+- 旧版の FAQ・エラッタ（`/minimum-journey/faq.html`・`errata.html`・`data/`）は、いまの場所のまま。
+- 発表のとき: 上の表のとおりに日英とも移す → `hreflang`・ナビ・トップページ・`game.html`・拡張のページの「本体が必要です」・FAQ とエラッタの「戻る」・sitemap のリンクを直す → 新版の `noindex` を外す → 新しい入口から旧版（`v1/`）へのリンクを置く（旧版の持ち主も `/minimum-journey/index.html` に来るため）→ `v2/` は転送ページにする。
+- 新版の Q&A・カード一覧などは、このサイトではなく専用サイト `https://minimum-journey.pages.dev/`（リポジトリ `../minimum-journey-homepage`）に置く。`minimum-journey/data/faq-data.json` は旧版用なので、新版の Q&A で上書きしない。
 
 ### 龍翔蛇尾の転送
 
@@ -60,10 +77,12 @@ URL: `https://danjiri-concerto.github.io/`
 │   ├── index.html                 # MJゲームページ
 │   ├── index-en.html              # 英語版
 │   ├── errata.html / errata-en.html # 誤植訂正（ゲームページから分離）
-│   └── faq.html                   # MJ FAQ（日本語のみ）
+│   ├── faq.html                   # MJ FAQ（日本語のみ）
+│   ├── v1/abyss/ v1/blur/         # 旧版の拡張（それぞれ index.html / index-en.html）
+│   └── v2/ abyss-blur/ crew-dual/ # 新版（Coming soon。それぞれ日英）
 │
-├── minimum-journey-abyss/         # index.html / index-en.html
-├── minimum-journey-blur/          # index.html / index-en.html
+├── minimum-journey-abyss/         # v1/abyss/ への転送ページ（index.html / index-en.html）
+├── minimum-journey-blur/          # v1/blur/ への転送ページ（同上）
 │
 ├── i-revolve-therefore-i-am/
 │   ├── index.html                 # 我廻るゲームページ
