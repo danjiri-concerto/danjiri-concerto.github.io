@@ -27,6 +27,7 @@ URL: `https://danjiri-concerto.github.io/`
 | 新版の箱のページ | `/minimum-journey/abyss-blur/`・`/minimum-journey/crew-dual/`（Coming soon） | そのまま（中身を書く） |
 
 - **新版の 3 ページは、発表までナビ・トップページ・sitemap に載せず、`noindex` を付ける。** 未発表の内容（説明・絵）も書かない。
+- **説明書の QR に刷るパスは消さない・変えない:** `/minimum-journey/abyss-blur/index.html`・`/minimum-journey/crew-dual/index.html`・`/minimum-journey/crew-dual/index-en.html`。箱を買った人はまずここに着くので、専用サイトの Q&A などへのリンクもここに置く。
 - 前の URL `/minimum-journey-abyss/`・`/minimum-journey-blur/`（日英とも）は、`v1/` の下へ送る転送ページ。貼られたリンクがあるので消さない。ナビなどのサイト内リンクは新しい URL に向ける。sitemap には載せない。
 - 旧版の FAQ・エラッタ（`/minimum-journey/faq.html`・`errata.html`・`data/`）は、いまの場所のまま。
 - 発表のとき: 上の表のとおりに日英とも移す → `hreflang`・ナビ・トップページ・`game.html`・拡張のページの「本体が必要です」・FAQ とエラッタの「戻る」・sitemap のリンクを直す → 新版の `noindex` を外す → 新しい入口から旧版（`v1/`）へのリンクを置く（旧版の持ち主も `/minimum-journey/index.html` に来るため）→ `v2/` は転送ページにする。
