@@ -27,7 +27,11 @@ URL: `https://danjiri-concerto.github.io/`
 | 新版の箱のページ | `/minimum-journey/abyss-blur/`・`/minimum-journey/crew-dual/`（Coming soon） | そのまま（中身を書く） |
 
 - **新版の 3 ページは、発表までナビ・トップページ・sitemap に載せず、`noindex` を付ける。** 未発表の内容（説明・絵）も書かない。
-- **説明書の QR に刷るパスは消さない・変えない:** `/minimum-journey/abyss-blur/index.html`・`/minimum-journey/crew-dual/index.html`・`/minimum-journey/crew-dual/index-en.html`。箱を買った人はまずここに着くので、専用サイトの Q&A などへのリンクもここに置く。
+- **説明書の QR に刷るパスは消さない・変えない:** `/minimum-journey/abyss-blur/support.html`・`/minimum-journey/crew-dual/support.html`・`/minimum-journey/crew-dual/support-en.html`（購入者向け。2026-12-17 に `index.html` から変えた）。箱を買った人はまずここに着くので、専用サイトのセットごとのページへ送る転送ページにする。
+  - 送り先: `abyss-blur/support.html` → `https://minimum-journey.pages.dev/abyss-blur/`、`crew-dual/support.html` → `https://minimum-journey.pages.dev/crew-dual/`、`crew-dual/support-en.html` → `https://minimum-journey.pages.dev/en/crew-dual/`。Q&A などへのリンクは専用サイトの側に置く。
+  - 作りは龍翔蛇尾の転送ページと同じ: `location.replace()`（クエリ・ハッシュも引き継ぐ）・JavaScript が動かないとき用の `<noscript>` の `<meta http-equiv="refresh">`・本文のリンク。`<link rel="canonical">` は送り先、`<meta name="robots" content="noindex">`。sitemap には載せない。
+  - 送り先を変えるときは、それぞれの canonical・noscript の refresh・本文のリンク（リンクの文字も）の 3 か所を直す。
+- `/minimum-journey/abyss-blur/index.html`・`/minimum-journey/crew-dual/index.html`・`/minimum-journey/crew-dual/index-en.html` は、買う前の人向けの紹介ページ（2026-12-17）。QR には刷らなくなったが、もう公開しているので消さない。
 - 前の URL `/minimum-journey-abyss/`・`/minimum-journey-blur/`（日英とも）は、`v1/` の下へ送る転送ページ。貼られたリンクがあるので消さない。ナビなどのサイト内リンクは新しい URL に向ける。sitemap には載せない。
 - 旧版の FAQ・エラッタ（`/minimum-journey/faq.html`・`errata.html`・`data/`）は、いまの場所のまま。
 - 発表のとき: 上の表のとおりに日英とも移す → `hreflang`・ナビ・トップページ・`game.html`・拡張のページの「本体が必要です」・FAQ とエラッタの「戻る」・sitemap のリンクを直す → 新版の `noindex` を外す → 新しい入口から旧版（`v1/`）へのリンクを置く（旧版の持ち主も `/minimum-journey/index.html` に来るため）→ `v2/` は転送ページにする。
@@ -80,7 +84,7 @@ URL: `https://danjiri-concerto.github.io/`
 │   ├── errata.html / errata-en.html # 誤植訂正（ゲームページから分離）
 │   ├── faq.html                   # MJ FAQ（日本語のみ）
 │   ├── v1/abyss/ v1/blur/         # 旧版の拡張（それぞれ index.html / index-en.html）
-│   └── v2/ abyss-blur/ crew-dual/ # 新版（Coming soon。それぞれ日英）
+│   └── v2/ abyss-blur/ crew-dual/ # 新版（Coming soon。それぞれ日英）。abyss-blur/support.html・crew-dual/support(-en).html は説明書の QR の転送ページ
 │
 ├── minimum-journey-abyss/         # v1/abyss/ への転送ページ（index.html / index-en.html）
 ├── minimum-journey-blur/          # v1/blur/ への転送ページ（同上）
