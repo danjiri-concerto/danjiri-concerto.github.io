@@ -1943,3 +1943,183 @@ body.page-ryusho .hero-lore-divider {
   body.page-ryusho { background-attachment: scroll; }
   #hero-ryusho.page-hero { min-height: 90vh; }
 }
+
+/* =====================================================
+   ABYSS & BLUR 第二版の紹介ページ (body.page-ab)
+   色と字は箱・PV に合わせる: 紺の宇宙・クリームの題字・青の札・銅色の ABYSS・黄の BLUR
+   ===================================================== */
+body.page-ab {
+  --ab-navy: #0b1020;
+  --ab-cream: #f0ecdf;
+  --ab-blue: #4c8dff;
+  --ab-red: #e0533f;
+  --ab-abyss: #d9935a;
+  --ab-blur: #f5c518;
+  --ab-line: rgba(240,236,223,0.2);
+  background: var(--ab-navy);
+  color: rgba(240,236,223,0.86);
+}
+body.page-ab section { padding: 72px 0; }
+.ab-wrap { width: 100%; max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+body.page-ab h2, body.page-ab h3 {
+  display: block;
+  width: auto;
+  margin: 0;
+  font-family: 'M PLUS 2', var(--font);
+  font-weight: 800;
+  color: var(--ab-cream);
+  text-align: left;
+  text-wrap: balance;
+}
+body.page-ab h2 { font-size: clamp(1.5rem, 3.4vw, 2.3rem); line-height: 1.4; letter-spacing: 0.02em; }
+body.page-ab h2::after { display: none; }
+body.page-ab h3 { font-size: clamp(1.15rem, 2.2vw, 1.4rem); line-height: 1.45; }
+.ab-wrap p { margin: 16px 0 0; line-height: 1.9; text-align: left; }
+.ab-wrap a { color: #9dc0ff; text-decoration: underline; text-underline-offset: 0.2em; }
+.ab-wrap a:hover { color: #fff; }
+.ab-wrap a:focus-visible { outline: 2px solid var(--ab-cream); outline-offset: 3px; }
+.ab-wrap img { display: block; height: auto; }
+.ab-measure, .ab-lead p { max-width: 42em; }
+
+/* ヒーロー: 左に題字、右に箱 */
+#hero-ab { background: linear-gradient(90deg, rgba(6,10,24,0.82) 0%, rgba(6,10,24,0.35) 60%, rgba(6,10,24,0.2) 100%), linear-gradient(180deg, transparent 78%, var(--ab-navy) 100%), url('/images/minimum-journey/abyss-blur/bg-pc.webp') center / cover; }
+body.page-ab #hero-ab { padding: 56px 0 88px; }
+.ab-hero { display: grid; grid-template-columns: 5fr 7fr; gap: 32px; align-items: center; }
+.ab-hero h2 img { width: 100%; max-width: 440px; }
+.ab-wrap .ab-catch {
+  margin-top: 28px;
+  font-family: 'M PLUS 2', var(--font);
+  font-weight: 800;
+  font-size: clamp(1.6rem, 3.3vw, 2.5rem);
+  line-height: 1.35;
+  color: var(--ab-cream);
+}
+html[lang='en'] .ab-wrap .ab-catch { font-size: clamp(1.3rem, 2.3vw, 1.75rem); }
+.ab-wrap .ab-genre { margin-top: 10px; font-family: 'M PLUS 2', var(--font); font-weight: 700; font-size: 1.05rem; color: var(--ab-cream); }
+.ab-facts { display: flex; flex-wrap: wrap; gap: 8px 28px; margin: 24px 0 0; }
+.ab-facts dt { font-size: 0.8rem; color: rgba(240,236,223,0.72); }
+.ab-facts dd { margin: 0; font-family: 'M PLUS 2', var(--font); font-weight: 700; font-size: 1.1rem; color: var(--ab-cream); }
+.ab-wrap .ab-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 24px; margin-top: 30px; }
+.ab-wrap a.ab-button {
+  padding: 12px 26px;
+  border-radius: 6px;
+  background: var(--ab-blue);
+  color: #0a1024;
+  font-weight: 700;
+  text-decoration: none;
+}
+.ab-wrap a.ab-button:hover { background: #7aabff; color: #0a1024; }
+.ab-box { width: 100%; }
+
+/* 遊び方: 1 ラウンドの流れ */
+.ab-steps { list-style: none; counter-reset: ab; margin: 20px 0 0; padding: 0; }
+.ab-step {
+  counter-increment: ab;
+  display: grid;
+  grid-template-columns: 5fr 7fr;
+  gap: 24px 56px;
+  align-items: center;
+  margin: 0;
+  padding: 44px 0;
+}
+.ab-step + .ab-step { border-top: 1px solid var(--ab-line); }
+.ab-step h3::before {
+  content: counter(ab);
+  display: inline-block;
+  min-width: 1.7em;
+  margin-right: 0.55em;
+  border-radius: 4px;
+  background: var(--ab-blue);
+  color: #0a1024;
+  text-align: center;
+}
+.ab-table { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px 20px; align-items: start; }
+.ab-seat.is-out { opacity: 0.38; }
+.ab-wrap .ab-call {
+  margin: 0 0 14px;
+  padding: 3px 4px;
+  border-radius: 4px;
+  font-family: 'M PLUS 2', var(--font);
+  font-weight: 800;
+  font-size: clamp(0.78rem, 1.4vw, 0.95rem);
+  line-height: 1.6;
+  text-align: center;
+}
+.ab-call-draw { background: var(--ab-blue); color: #0a1024; }
+.ab-call-stop { background: rgba(240,236,223,0.16); color: var(--ab-cream); }
+.ab-call-fail { background: var(--ab-red); color: #1a0705; }
+/* 準備場: 引いたカードを、前のカードの右上に重ねる */
+.ab-rig { position: relative; aspect-ratio: 1 / 1.62; }
+.ab-rig-2 { aspect-ratio: 1 / 1.13; }
+.ab-rig-1 { aspect-ratio: 1 / 1; }
+.ab-rig > img { position: absolute; width: 70%; border-radius: 5%; box-shadow: 0 0 0 1px rgba(240,236,223,0.55), 0 6px 14px rgba(0,0,0,0.5); }
+.ab-rig > img:nth-child(1) { left: 0; top: 100%; transform: translateY(-100%); }
+.ab-rig > img:nth-child(2) { left: 14%; top: 100%; transform: translateY(-115%); }
+.ab-rig > img:nth-child(3) { left: 28%; top: 100%; transform: translateY(-130%); }
+.ab-burst { position: absolute; left: 34%; top: -4%; width: 66%; transform: rotate(90deg); border-radius: 5%; box-shadow: 0 0 0 3px var(--ab-red), 0 0 26px 4px rgba(224,83,63,0.7); }
+.ab-burst img { width: 100%; border-radius: 5%; }
+.ab-badge { position: absolute; right: -6%; bottom: 10%; padding: 2px 10px; border-radius: 4px; background: var(--ab-red); color: #1a0705; font-family: 'M PLUS 2', var(--font); font-weight: 800; font-size: 0.95rem; }
+.ab-wrap .ab-output { grid-column: 1 / -1; margin: 0; text-align: right; font-family: 'M PLUS 2', var(--font); font-weight: 700; color: var(--ab-cream); }
+.ab-output s { margin-left: 0.3em; font-size: 1.5rem; opacity: 0.6; }
+.ab-output b { margin-left: 0.3em; font-size: 2rem; }
+.ab-red { color: #ff7a66; }
+.ab-gain { display: grid; grid-template-columns: 4fr 4fr 3fr; gap: 20px; align-items: center; }
+.ab-wrap .ab-compare { display: grid; justify-items: center; gap: 2px; margin: 0; font-family: 'M PLUS 2', var(--font); font-weight: 700; line-height: 1.5; text-align: center; color: var(--ab-cream); }
+.ab-compare b { font-size: 1.7rem; }
+.ab-got img { width: 100%; border-radius: 5%; box-shadow: 0 0 0 3px var(--ab-blue), 0 0 30px 4px rgba(76,141,255,0.6); }
+.ab-wrap .ab-got .ab-call { margin: 14px 0 0; }
+
+/* 太陽系から Unknown へ: コストの順に登る階段 */
+.ab-ladder { list-style: none; display: grid; grid-template-columns: repeat(6, 1fr); gap: 18px; margin: 40px 0 0; padding: 0 0 200px; }
+.ab-rung { margin: 0; transform: translateY(calc(var(--up) * -40px + 200px)); }
+.ab-rung img { width: 100%; border-radius: 5%; box-shadow: 0 10px 26px rgba(0,0,0,0.55); }
+.ab-wrap .ab-rung p { margin-top: 12px; font-size: 0.9rem; line-height: 1.5; color: var(--c); }
+.ab-rung b { display: block; font-family: 'M PLUS 2', var(--font); font-weight: 800; font-size: 1.15rem; }
+.ab-r2 { --up: 0; --c: #ff7a66; }
+.ab-r4 { --up: 1; --c: #f5c518; }
+.ab-r6 { --up: 2; --c: #3fd39a; }
+.ab-r8 { --up: 3; --c: #b698ff; }
+.ab-r10 { --up: 4; --c: #e3a26c; }
+.ab-r12 { --up: 5; --c: #f0ecdf; }
+
+/* 3 つのセット */
+.ab-sets { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; margin-top: 36px; }
+.ab-set { display: grid; grid-template-rows: 260px auto; gap: 20px; }
+.ab-set > img { width: auto; max-width: 100%; max-height: 260px; align-self: end; border-radius: 9px; box-shadow: 0 10px 26px rgba(0,0,0,0.5); }
+.ab-set h3 { padding-top: 14px; border-top: 4px solid var(--set); }
+body.page-ab .ab-set h3 { color: var(--set); }
+.ab-wrap .ab-set p { margin-top: 8px; }
+.ab-set-std { --set: #f0ecdf; }
+.ab-set-abyss { --set: var(--ab-abyss); }
+.ab-set-blur { --set: var(--ab-blur); }
+
+/* 内容物・変更点・購入 */
+.ab-columns { display: grid; grid-template-columns: 1fr 1fr; gap: 48px 64px; }
+body.page-ab .ab-columns h2 { font-size: clamp(1.3rem, 2.4vw, 1.6rem); }
+.ab-contents { margin: 20px 0 0; }
+.ab-contents > div { display: flex; justify-content: space-between; gap: 16px; padding: 9px 0; border-bottom: 1px solid var(--ab-line); }
+.ab-contents dd { margin: 0; font-weight: 700; color: var(--ab-cream); white-space: nowrap; }
+.ab-changes { margin: 20px 0 0; padding-left: 1.2em; text-align: left; line-height: 1.8; }
+.ab-changes li { margin: 0 0 8px; }
+body.page-ab #reservation { background: #121a33; }
+
+@media (max-width: 768px) {
+  body.page-ab section { padding: 52px 0; }
+  .ab-wrap { padding: 0 20px; }
+  #hero-ab { background: linear-gradient(180deg, rgba(6,10,24,0.55) 0%, rgba(6,10,24,0.55) 78%, var(--ab-navy) 100%), url('/images/minimum-journey/abyss-blur/bg-mobile.webp') center top / cover; }
+  body.page-ab #hero-ab { padding: 32px 0 52px; }
+  .ab-hero { grid-template-columns: 1fr; gap: 28px; }
+  .ab-hero h2 img { max-width: 320px; }
+  .ab-step { grid-template-columns: 1fr; padding: 36px 0; }
+  .ab-table { gap: 14px 12px; }
+  .ab-gain { gap: 12px; }
+  .ab-badge { padding: 1px 6px; font-size: 0.8rem; }
+  .ab-compare { font-size: 0.82rem; }
+  .ab-ladder { grid-template-columns: repeat(3, 1fr); gap: 26px 14px; margin-top: 28px; padding: 0; }
+  .ab-rung { transform: none; }
+  .ab-wrap .ab-rung p { font-size: 0.78rem; }
+  .ab-sets { grid-template-columns: 1fr; gap: 34px; }
+  .ab-set { grid-template-rows: auto; grid-template-columns: 110px 1fr; align-items: start; }
+  .ab-set > img { width: 100%; align-self: start; }
+  .ab-columns { grid-template-columns: 1fr; gap: 44px; }
+}

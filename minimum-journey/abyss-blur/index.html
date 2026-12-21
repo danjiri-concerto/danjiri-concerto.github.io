@@ -3,13 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- 準備中なので検索に載せない。中身を載せるときに外す（CLAUDE.md「MINIMUM JOURNEY の旧版と新版」） -->
+    <!-- 発表（ナビ・トップページ・sitemap に載せる）のときに外す（CLAUDE.md「MINIMUM JOURNEY の旧版と新版」） -->
     <meta name="robots" content="noindex">
-    <meta name="description" content="MINIMUM JOURNEY ABYSS &amp; BLUR | Coming soon.">
-    <title>MINIMUM JOURNEY ABYSS &amp; BLUR</title>
+    <meta name="description" content="MINIMUM JOURNEY（ミニマムジャーニー）ABYSS &amp; BLUR 第二版 | 宇宙探査も、コスパの時代！？ デッキ構築×チキンレースの基本セットに、拡張2種（ABYSS・BLUR）を同梱。2〜6人・20〜30分。">
+    <title>MINIMUM JOURNEY ABYSS &amp; BLUR 第二版</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+2:wght@700;800&family=Noto+Sans+JP:wght@300;400;500;700&display=swap">
     <link rel="stylesheet" href="/css/style.css">
     <link rel="icon" href="/images/logos/favicon-192.png" type="image/png">
     <link rel="apple-touch-icon" href="/images/logos/apple-touch-icon.png">
@@ -18,15 +18,185 @@
     <script src="/loadHtml.js"></script>
     <script src="/device-detection.js"></script>
 </head>
-<body class="page-mj">
+<body class="page-ab">
     <div id="navbar-placeholder"></div>
 
-    <section id="hero-mj" class="page-hero">
-        <div class="hero-lore">
-            <p class="hero-lore-eyebrow">MINIMUM JOURNEY</p>
-            <h2 class="hero-lore-title">ABYSS &amp; BLUR</h2>
-            <div class="hero-lore-divider"></div>
-            <p class="mj-soon">Coming soon ...</p>
+    <section id="hero-ab">
+        <div class="ab-wrap ab-hero">
+            <div class="ab-hero-text">
+                <h2><img src="/images/minimum-journey/abyss-blur/logo.webp" alt="MINIMUM JOURNEY ABYSS &amp; BLUR 第二版（基本セット・拡張2種同梱）" width="1000" height="475"></h2>
+                <p class="ab-catch">宇宙探査も、<br>コスパの時代！？</p>
+                <p class="ab-genre">デッキ構築 × チキンレース</p>
+                <dl class="ab-facts">
+                    <div><dt>人数</dt><dd>2〜6人</dd></div>
+                    <div><dt>時間</dt><dd>20〜30分</dd></div>
+                    <div><dt>年齢</dt><dd>10歳以上</dd></div>
+                    <div><dt>複雑度</dt><dd>2.2 / 5.0</dd></div>
+                </dl>
+                <p class="ab-actions"><a class="ab-button" href="#rule">遊び方を見る</a><a href="#reservation">予約・購入について</a></p>
+            </div>
+            <img class="ab-box" src="/images/minimum-journey/abyss-blur/box.webp" alt="箱と、中のカード 4 枚" width="1400" height="1144">
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="ab-wrap ab-lead">
+            <h2>百年ぶりの宇宙開発競争が、幕を開ける。</h2>
+            <p>先人の遺物を手に、国の威信を懸けて果てへ！</p>
+            <p>MINIMUM JOURNEY（ミニマムジャーニー）は、山札をどこまで引くかのチキンレースと、効果が全部違うカードでのデッキ構築を合わせたボードゲームです。第二版は、基本セットと拡張2種（ABYSS・BLUR）を1箱にまとめました。</p>
+            <!-- PV: YouTube に上げたら、ここに <p><iframe class="youtube-video-pc" ...></iframe></p> で貼る（英語ページにも） -->
+        </div>
+    </section>
+
+    <section id="rule">
+        <div class="ab-wrap">
+            <h2>引くほど、探査力は上がる。<br>ただし、1人だけ引いたら、失敗。</h2>
+            <ol class="ab-steps">
+                <li class="ab-step">
+                    <div class="ab-step-text">
+                        <h3>全員いっせいに、ドローかストップ</h3>
+                        <p>山札から引くか、やめるかを同時に選びます。引いたカードの探査力の合計が、このラウンドの探査出力です。</p>
+                    </div>
+                    <div class="ab-table" role="img" aria-label="4人のうち3人がドロー、1人がストップを選んだところ">
+                        <div class="ab-seat">
+                            <p class="ab-call ab-call-draw">ドロー</p>
+                            <div class="ab-rig ab-rig-2"><img src="/images/minimum-journey/abyss-blur/card-102-07.webp" alt="" width="420" height="587" loading="lazy"><img src="/images/minimum-journey/abyss-blur/card-101-3.webp" alt="" width="420" height="587" loading="lazy"></div>
+                        </div>
+                        <div class="ab-seat">
+                            <p class="ab-call ab-call-stop">ストップ</p>
+                            <div class="ab-rig ab-rig-1"><img src="/images/minimum-journey/abyss-blur/card-103-2.webp" alt="" width="420" height="587" loading="lazy"></div>
+                        </div>
+                        <div class="ab-seat">
+                            <p class="ab-call ab-call-draw">ドロー</p>
+                            <div class="ab-rig ab-rig-2"><img src="/images/minimum-journey/abyss-blur/card-101-3.webp" alt="" width="420" height="587" loading="lazy"><img src="/images/minimum-journey/abyss-blur/card-103-2.webp" alt="" width="420" height="587" loading="lazy"></div>
+                        </div>
+                        <div class="ab-seat">
+                            <p class="ab-call ab-call-draw">ドロー</p>
+                            <div class="ab-rig ab-rig-2"><img src="/images/minimum-journey/abyss-blur/card-102-01.webp" alt="" width="420" height="587" loading="lazy"><img src="/images/minimum-journey/abyss-blur/card-105.webp" alt="" width="420" height="587" loading="lazy"></div>
+                        </div>
+                    </div>
+                </li>
+                <li class="ab-step">
+                    <div class="ab-step-text">
+                        <h3>1人だけドローしたら、失敗</h3>
+                        <p>ほかの全員が止まったのに引いてしまった人は失敗です。最後のカードは横向きになり、探査出力は半分になります。</p>
+                    </div>
+                    <div class="ab-table" role="img" aria-label="3人がストップし、1人だけがドローして失敗。探査出力が5から2に下がった">
+                        <div class="ab-seat is-out">
+                            <p class="ab-call ab-call-stop">ストップ</p>
+                            <div class="ab-rig ab-rig-2"><img src="/images/minimum-journey/abyss-blur/card-102-07.webp" alt="" width="420" height="587" loading="lazy"><img src="/images/minimum-journey/abyss-blur/card-101-3.webp" alt="" width="420" height="587" loading="lazy"></div>
+                        </div>
+                        <div class="ab-seat is-out">
+                            <p class="ab-call ab-call-stop">ストップ</p>
+                            <div class="ab-rig ab-rig-1"><img src="/images/minimum-journey/abyss-blur/card-103-2.webp" alt="" width="420" height="587" loading="lazy"></div>
+                        </div>
+                        <div class="ab-seat is-out">
+                            <p class="ab-call ab-call-stop">ストップ</p>
+                            <div class="ab-rig ab-rig-2"><img src="/images/minimum-journey/abyss-blur/card-101-3.webp" alt="" width="420" height="587" loading="lazy"><img src="/images/minimum-journey/abyss-blur/card-103-2.webp" alt="" width="420" height="587" loading="lazy"></div>
+                        </div>
+                        <div class="ab-seat">
+                            <p class="ab-call ab-call-fail">ドロー</p>
+                            <div class="ab-rig ab-rig-4"><img src="/images/minimum-journey/abyss-blur/card-102-01.webp" alt="" width="420" height="587" loading="lazy"><img src="/images/minimum-journey/abyss-blur/card-105.webp" alt="" width="420" height="587" loading="lazy"><img src="/images/minimum-journey/abyss-blur/card-103-1.webp" alt="" width="420" height="587" loading="lazy"><span class="ab-burst"><img src="/images/minimum-journey/abyss-blur/card-108.webp" alt="" width="420" height="587" loading="lazy"></span><span class="ab-badge">失敗</span></div>
+                        </div>
+                        <p class="ab-output">探査出力 <s>5</s> <b class="ab-red">2</b></p>
+                    </div>
+                </li>
+                <li class="ab-step">
+                    <div class="ab-step-text">
+                        <h3>探査出力で、新しい遺物を獲得</h3>
+                        <p>探査出力が足りるカードを1枚獲得して、デッキに加えます。引いた枚数が少ない人から先に選べるので、早めに止まるのも手です。</p>
+                    </div>
+                    <div class="ab-gain" role="img" aria-label="探査力1・2・2のカードで探査出力は5。探査コスト4のカードを獲得できる">
+                        <div class="ab-rig ab-rig-3"><img src="/images/minimum-journey/abyss-blur/card-102-01.webp" alt="" width="420" height="587" loading="lazy"><img src="/images/minimum-journey/abyss-blur/card-105.webp" alt="" width="420" height="587" loading="lazy"><img src="/images/minimum-journey/abyss-blur/card-103-1.webp" alt="" width="420" height="587" loading="lazy"></div>
+                        <p class="ab-compare"><span>探査出力 <b>5</b></span><span>≥</span><span>探査コスト <b>4</b></span></p>
+                        <div class="ab-got"><img src="/images/minimum-journey/abyss-blur/card-133.webp" alt="" width="420" height="587" loading="lazy"><p class="ab-call ab-call-draw">獲得</p></div>
+                    </div>
+                </li>
+            </ol>
+        </div>
+    </section>
+
+    <section id="journey">
+        <div class="ab-wrap">
+            <h2>太陽系から、最果ての Unknown へ</h2>
+            <p class="ab-measure">デッキが強くなるほど、遠くの遺物に手が届きます。誰かが Unknown を獲得するか、いちばん遠い探査山札が尽きたらゲーム終了。カードの名声の合計がいちばん多い人の勝ちです。</p>
+            <ul class="ab-ladder">
+                <li class="ab-rung ab-r2"><img src="/images/minimum-journey/abyss-blur/card-116.webp" alt="ローバー探査機" width="420" height="587" loading="lazy"><p><b>コスト 2</b>太陽系</p></li>
+                <li class="ab-rung ab-r4"><img src="/images/minimum-journey/abyss-blur/card-A114.webp" alt="織姫の涙" width="420" height="587" loading="lazy"><p><b>コスト 4</b>天の川銀河</p></li>
+                <li class="ab-rung ab-r6"><img src="/images/minimum-journey/abyss-blur/card-141.webp" alt="大まかな地図" width="420" height="587" loading="lazy"><p><b>コスト 6</b>おとめ座銀河団</p></li>
+                <li class="ab-rung ab-r8"><img src="/images/minimum-journey/abyss-blur/card-146.webp" alt="何かの部品" width="420" height="587" loading="lazy"><p><b>コスト 8</b>ラニアケア超銀河団</p></li>
+                <li class="ab-rung ab-r10"><img src="/images/minimum-journey/abyss-blur/card-A146.webp" alt="ヴィア・ルキス" width="420" height="587" loading="lazy"><p><b>コスト 10</b>深淵</p></li>
+                <li class="ab-rung ab-r12"><img src="/images/minimum-journey/abyss-blur/card-A153.webp" alt="Unknown II" width="420" height="587" loading="lazy"><p><b>コスト 12</b>Unknown</p></li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="sets">
+        <div class="ab-wrap">
+            <h2>基本セットと拡張2種を、1箱に</h2>
+            <div class="ab-sets">
+                <div class="ab-set ab-set-std">
+                    <img src="/images/minimum-journey/abyss-blur/card-117.webp" alt="愛国ロボット" width="420" height="587" loading="lazy">
+                    <div>
+                        <h3>STANDARD</h3>
+                        <p>基本セットです。初めて遊ぶときは、このセットだけで始めるのがおすすめです。3〜4人で遊べます（2人のときは、AI を1人足すルールを使います）。</p>
+                    </div>
+                </div>
+                <div class="ab-set ab-set-abyss">
+                    <img src="/images/minimum-journey/abyss-blur/card-A151.webp" alt="堕落の石" width="420" height="587" loading="lazy">
+                    <div>
+                        <h3>ABYSS</h3>
+                        <p>カードを整備場に置いて使い続ける「整備」と、探査コスト10の「深淵」のカードが加わります。5〜6人で遊ぶときは、このセットを入れます。</p>
+                    </div>
+                </div>
+                <div class="ab-set ab-set-blur">
+                    <img src="/images/minimum-journey/abyss-blur/card-B141.webp" alt="コンテナ支給！" width="560" height="401" loading="lazy">
+                    <div>
+                        <h3>BLUR</h3>
+                        <p>毎ラウンド1枚のイベントが公開され、そのラウンドの間だけ働きます。同じ手でも、ラウンドごとに答えが変わります。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contents">
+        <div class="ab-wrap ab-columns">
+            <div>
+                <h2>内容物</h2>
+                <dl class="ab-contents">
+                    <div><dt>漂流カード</dt><dd>150枚</dd></div>
+                    <div><dt>イベントカード</dt><dd>35枚</dd></div>
+                    <div><dt>お守りカード（両面）</dt><dd>4枚</dd></div>
+                    <div><dt>探査手番カード</dt><dd>6枚</dd></div>
+                    <div><dt>サマリーカード</dt><dd>6枚</dd></div>
+                    <div><dt>説明書</dt><dd>1冊</dd></div>
+                </dl>
+                <p>カードは全201枚、すべて63×88mmです。2人で遊ぶときは、6面ダイスを1個ご用意ください（箱には入っていません）。</p>
+            </div>
+            <div>
+                <h2>初版からの変更点</h2>
+                <ul class="ab-changes">
+                    <li>別々だった基本セットと、拡張の ABYSS・BLUR を1箱にまとめました。</li>
+                    <li>2人で遊ぶルールを加えました。</li>
+                    <li>カードと箱、説明書のデザインを新しくしました。</li>
+                    <li>一部のカードの効果と数値を見直しました。</li>
+                </ul>
+                <p>初版は累計350部以上を頒布しました。初版のルールや Q&amp;A は、<a href="/minimum-journey/index.html">初版のページ</a>をご覧ください。</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="reservation">
+        <div class="ab-wrap ab-columns">
+            <div>
+                <h2>予約・購入</h2>
+                <p>予約と販売のご案内は、決まりしだい、このページと X（<a href="https://x.com/danjiriconcerto" target="_blank" rel="noopener">@danjiriconcerto</a>）でお知らせします。</p>
+            </div>
+            <div>
+                <h2>遊ぶ方へ</h2>
+                <p>第二版の Q&amp;A やカードの一覧は、<a href="https://minimum-journey.pages.dev/abyss-blur/">遊ぶ方のための特設サイト</a>にまとめます（準備中）。ご質問は<a href="/contact.html">お問い合わせページ</a>からどうぞ。</p>
+            </div>
         </div>
     </section>
 

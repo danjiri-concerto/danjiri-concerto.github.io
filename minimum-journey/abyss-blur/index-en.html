@@ -3,13 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- 準備中なので検索に載せない。中身を載せるときに外す（CLAUDE.md「MINIMUM JOURNEY の旧版と新版」） -->
+    <!-- 発表（ナビ・トップページ・sitemap に載せる）のときに外す（CLAUDE.md「MINIMUM JOURNEY の旧版と新版」） -->
     <meta name="robots" content="noindex">
-    <meta name="description" content="MINIMUM JOURNEY ABYSS &amp; BLUR | Coming soon.">
-    <title>MINIMUM JOURNEY ABYSS &amp; BLUR</title>
+    <meta name="description" content="MINIMUM JOURNEY ABYSS &amp; BLUR, Second Edition | A deck-building game of chicken in space. The base game and two expansions in one box. 2–6 players, 20–30 minutes.">
+    <title>MINIMUM JOURNEY ABYSS &amp; BLUR (Second Edition)</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+2:wght@700;800&family=Noto+Sans+JP:wght@300;400;500;700&display=swap">
     <link rel="stylesheet" href="/css/style.css">
     <link rel="icon" href="/images/logos/favicon-192.png" type="image/png">
     <link rel="apple-touch-icon" href="/images/logos/apple-touch-icon.png">
@@ -18,15 +18,185 @@
     <script src="/loadHtml.js"></script>
     <script src="/device-detection.js"></script>
 </head>
-<body class="page-mj">
+<body class="page-ab">
     <div id="navbar-placeholder"></div>
 
-    <section id="hero-mj" class="page-hero">
-        <div class="hero-lore">
-            <p class="hero-lore-eyebrow">MINIMUM JOURNEY</p>
-            <h2 class="hero-lore-title">ABYSS &amp; BLUR</h2>
-            <div class="hero-lore-divider"></div>
-            <p class="mj-soon">Coming soon ...</p>
+    <section id="hero-ab">
+        <div class="ab-wrap ab-hero">
+            <div class="ab-hero-text">
+                <h2><img src="/images/minimum-journey/abyss-blur/logo.webp" alt="MINIMUM JOURNEY ABYSS &amp; BLUR, Second Edition" width="1000" height="475"></h2>
+                <p class="ab-catch">Even space exploration<br>has to be cost-effective!?</p>
+                <p class="ab-genre">Deck building × a game of chicken</p>
+                <dl class="ab-facts">
+                    <div><dt>Players</dt><dd>2–6</dd></div>
+                    <div><dt>Time</dt><dd>20–30 min</dd></div>
+                    <div><dt>Age</dt><dd>10+</dd></div>
+                    <div><dt>Weight</dt><dd>2.2 / 5.0</dd></div>
+                </dl>
+                <p class="ab-actions"><a class="ab-button" href="#rule">See how to play</a><a href="#reservation">Where to buy</a></p>
+            </div>
+            <img class="ab-box" src="/images/minimum-journey/abyss-blur/box.webp" alt="The box and four of its cards" width="1400" height="1144">
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="ab-wrap ab-lead">
+            <h2>The first space race in a hundred years is about to begin.</h2>
+            <p>Take up the relics of those who came before, and race to the edge of space for the honor of your nation!</p>
+            <p>MINIMUM JOURNEY combines a game of chicken, where you decide how far to push your deck, with deck building in which every card has a different effect. The second edition puts the base game and its two expansions, ABYSS and BLUR, in one box.</p>
+            <!-- PV: YouTube に上げたら、ここに貼る。英語版がなければ日本語版を貼り「The video below is in Japanese.」と添える -->
+        </div>
+    </section>
+
+    <section id="rule">
+        <div class="ab-wrap">
+            <h2>The more you draw, the farther you go.<br>But draw alone, and you fail.</h2>
+            <ol class="ab-steps">
+                <li class="ab-step">
+                    <div class="ab-step-text">
+                        <h3>Everyone chooses at once: DRAW or STOP</h3>
+                        <p>Draw from your deck, or stop. The exploration power of the cards you have drawn adds up to your exploration output for the round.</p>
+                    </div>
+                    <div class="ab-table" role="img" aria-label="Three of four players choose DRAW and one chooses STOP">
+                        <div class="ab-seat">
+                            <p class="ab-call ab-call-draw">DRAW</p>
+                            <div class="ab-rig ab-rig-2"><img src="/images/minimum-journey/abyss-blur/card-102-07.webp" alt="" width="420" height="587" loading="lazy"><img src="/images/minimum-journey/abyss-blur/card-101-3.webp" alt="" width="420" height="587" loading="lazy"></div>
+                        </div>
+                        <div class="ab-seat">
+                            <p class="ab-call ab-call-stop">STOP</p>
+                            <div class="ab-rig ab-rig-1"><img src="/images/minimum-journey/abyss-blur/card-103-2.webp" alt="" width="420" height="587" loading="lazy"></div>
+                        </div>
+                        <div class="ab-seat">
+                            <p class="ab-call ab-call-draw">DRAW</p>
+                            <div class="ab-rig ab-rig-2"><img src="/images/minimum-journey/abyss-blur/card-101-3.webp" alt="" width="420" height="587" loading="lazy"><img src="/images/minimum-journey/abyss-blur/card-103-2.webp" alt="" width="420" height="587" loading="lazy"></div>
+                        </div>
+                        <div class="ab-seat">
+                            <p class="ab-call ab-call-draw">DRAW</p>
+                            <div class="ab-rig ab-rig-2"><img src="/images/minimum-journey/abyss-blur/card-102-01.webp" alt="" width="420" height="587" loading="lazy"><img src="/images/minimum-journey/abyss-blur/card-105.webp" alt="" width="420" height="587" loading="lazy"></div>
+                        </div>
+                    </div>
+                </li>
+                <li class="ab-step">
+                    <div class="ab-step-text">
+                        <h3>Be the only one to DRAW, and you fail</h3>
+                        <p>If everyone else has stopped and you still draw, you fail. Your last card is turned sideways and your exploration output is halved.</p>
+                    </div>
+                    <div class="ab-table" role="img" aria-label="Three players stop and one draws alone and fails. Their exploration output drops from 5 to 2">
+                        <div class="ab-seat is-out">
+                            <p class="ab-call ab-call-stop">STOP</p>
+                            <div class="ab-rig ab-rig-2"><img src="/images/minimum-journey/abyss-blur/card-102-07.webp" alt="" width="420" height="587" loading="lazy"><img src="/images/minimum-journey/abyss-blur/card-101-3.webp" alt="" width="420" height="587" loading="lazy"></div>
+                        </div>
+                        <div class="ab-seat is-out">
+                            <p class="ab-call ab-call-stop">STOP</p>
+                            <div class="ab-rig ab-rig-1"><img src="/images/minimum-journey/abyss-blur/card-103-2.webp" alt="" width="420" height="587" loading="lazy"></div>
+                        </div>
+                        <div class="ab-seat is-out">
+                            <p class="ab-call ab-call-stop">STOP</p>
+                            <div class="ab-rig ab-rig-2"><img src="/images/minimum-journey/abyss-blur/card-101-3.webp" alt="" width="420" height="587" loading="lazy"><img src="/images/minimum-journey/abyss-blur/card-103-2.webp" alt="" width="420" height="587" loading="lazy"></div>
+                        </div>
+                        <div class="ab-seat">
+                            <p class="ab-call ab-call-fail">DRAW</p>
+                            <div class="ab-rig ab-rig-4"><img src="/images/minimum-journey/abyss-blur/card-102-01.webp" alt="" width="420" height="587" loading="lazy"><img src="/images/minimum-journey/abyss-blur/card-105.webp" alt="" width="420" height="587" loading="lazy"><img src="/images/minimum-journey/abyss-blur/card-103-1.webp" alt="" width="420" height="587" loading="lazy"><span class="ab-burst"><img src="/images/minimum-journey/abyss-blur/card-108.webp" alt="" width="420" height="587" loading="lazy"></span><span class="ab-badge">Failed</span></div>
+                        </div>
+                        <p class="ab-output">Exploration output <s>5</s> <b class="ab-red">2</b></p>
+                    </div>
+                </li>
+                <li class="ab-step">
+                    <div class="ab-step-text">
+                        <h3>Spend your output on a new relic</h3>
+                        <p>Acquire one card whose exploration cost is within your exploration output and add it to your deck. Players who drew fewer cards choose first, so stopping early can pay off.</p>
+                    </div>
+                    <div class="ab-gain" role="img" aria-label="Cards with exploration power 1, 2 and 2 give an exploration output of 5, enough for a card with exploration cost 4">
+                        <div class="ab-rig ab-rig-3"><img src="/images/minimum-journey/abyss-blur/card-102-01.webp" alt="" width="420" height="587" loading="lazy"><img src="/images/minimum-journey/abyss-blur/card-105.webp" alt="" width="420" height="587" loading="lazy"><img src="/images/minimum-journey/abyss-blur/card-103-1.webp" alt="" width="420" height="587" loading="lazy"></div>
+                        <p class="ab-compare"><span>Exploration output <b>5</b></span><span>≥</span><span>Exploration cost <b>4</b></span></p>
+                        <div class="ab-got"><img src="/images/minimum-journey/abyss-blur/card-133.webp" alt="" width="420" height="587" loading="lazy"><p class="ab-call ab-call-draw">Acquired</p></div>
+                    </div>
+                </li>
+            </ol>
+        </div>
+    </section>
+
+    <section id="journey">
+        <div class="ab-wrap">
+            <h2>From the Solar System to the Unknown</h2>
+            <p class="ab-measure">A stronger deck reaches more distant relics. The game ends when someone acquires the Unknown or the farthest exploration deck runs out. The player whose cards are worth the most fame points wins.</p>
+            <ul class="ab-ladder">
+                <li class="ab-rung ab-r2"><img src="/images/minimum-journey/abyss-blur/card-116.webp" alt="&quot;ローバー探査機&quot; (Rover Probe)" width="420" height="587" loading="lazy"><p><b>Cost 2</b>Solar System</p></li>
+                <li class="ab-rung ab-r4"><img src="/images/minimum-journey/abyss-blur/card-A114.webp" alt="&quot;織姫の涙&quot; (Weaver&#x27;s Tear)" width="420" height="587" loading="lazy"><p><b>Cost 4</b>Milky Way</p></li>
+                <li class="ab-rung ab-r6"><img src="/images/minimum-journey/abyss-blur/card-141.webp" alt="&quot;大まかな地図&quot; (Rough Map)" width="420" height="587" loading="lazy"><p><b>Cost 6</b>Virgo Cluster</p></li>
+                <li class="ab-rung ab-r8"><img src="/images/minimum-journey/abyss-blur/card-146.webp" alt="&quot;何かの部品&quot; (Mystery Part)" width="420" height="587" loading="lazy"><p><b>Cost 8</b>Laniakea</p></li>
+                <li class="ab-rung ab-r10"><img src="/images/minimum-journey/abyss-blur/card-A146.webp" alt="&quot;ヴィア・ルキス&quot; (Via Lucis)" width="420" height="587" loading="lazy"><p><b>Cost 10</b>Abyss</p></li>
+                <li class="ab-rung ab-r12"><img src="/images/minimum-journey/abyss-blur/card-A153.webp" alt="Unknown II" width="420" height="587" loading="lazy"><p><b>Cost 12</b>Unknown</p></li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="sets">
+        <div class="ab-wrap">
+            <h2>The base game and two expansions in one box</h2>
+            <div class="ab-sets">
+                <div class="ab-set ab-set-std">
+                    <img src="/images/minimum-journey/abyss-blur/card-117.webp" alt="&quot;愛国ロボット&quot; (Patriot Robot)" width="420" height="587" loading="lazy">
+                    <div>
+                        <h3>STANDARD</h3>
+                        <p>The base game. We recommend starting with this set alone. It plays 3–4 people, or 2 with a rule that adds an AI player.</p>
+                    </div>
+                </div>
+                <div class="ab-set ab-set-abyss">
+                    <img src="/images/minimum-journey/abyss-blur/card-A151.webp" alt="&quot;堕落の石&quot; (Fallen Stone)" width="420" height="587" loading="lazy">
+                    <div>
+                        <h3>ABYSS</h3>
+                        <p>Adds docking, which lets you set cards aside in your dock and keep using them, and the Abyss cards with exploration cost 10. You need this set to play with 5–6 people.</p>
+                    </div>
+                </div>
+                <div class="ab-set ab-set-blur">
+                    <img src="/images/minimum-journey/abyss-blur/card-B141.webp" alt="&quot;コンテナ支給！&quot; (Containers Delivered!)" width="560" height="401" loading="lazy">
+                    <div>
+                        <h3>BLUR</h3>
+                        <p>One event is revealed each round and applies only to that round, so the right choice keeps changing.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contents">
+        <div class="ab-wrap ab-columns">
+            <div>
+                <h2>What is in the box</h2>
+                <dl class="ab-contents">
+                    <div><dt>Drifting cards</dt><dd>150</dd></div>
+                    <div><dt>Event cards</dt><dd>35</dd></div>
+                    <div><dt>Amulet cards (double-sided)</dt><dd>4</dd></div>
+                    <div><dt>Turn order cards</dt><dd>6</dd></div>
+                    <div><dt>Summary cards</dt><dd>6</dd></div>
+                    <div><dt>Rulebook (Japanese)</dt><dd>1</dd></div>
+                </dl>
+                <p>201 cards in total, all 63 × 88 mm. Card text is printed in Japanese, and every effect is also shown with icons. To play with 2 people you need one six-sided die, which is not included.</p>
+            </div>
+            <div>
+                <h2>What changed from the first edition</h2>
+                <ul class="ab-changes">
+                    <li>The base game and the ABYSS and BLUR expansions, once sold separately, now come in one box.</li>
+                    <li>There are rules for 2 players.</li>
+                    <li>The cards, box and rulebook have a new design.</li>
+                    <li>Some card effects and values have been adjusted.</li>
+                </ul>
+                <p>More than 350 copies of the first edition have been distributed. For its rules and errata, see the <a href="/minimum-journey/index-en.html">first edition page</a>.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="reservation">
+        <div class="ab-wrap ab-columns">
+            <div>
+                <h2>Pre-orders and sales</h2>
+                <p>We will announce pre-orders and sales on this page and on X (<a href="https://x.com/danjiriconcerto" target="_blank" rel="noopener">@danjiriconcerto</a>) once they are decided.</p>
+            </div>
+            <div>
+                <h2>If you are playing the game</h2>
+                <p>Q&amp;A and the card list for the second edition will be on the <a href="https://minimum-journey.pages.dev/abyss-blur/">players&#x27; site</a> (in preparation, Japanese). For questions, use our <a href="/contact-en.html">contact page</a>.</p>
+            </div>
         </div>
     </section>
 
