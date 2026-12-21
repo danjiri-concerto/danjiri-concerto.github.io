@@ -199,7 +199,7 @@ URL: `https://danjiri-concerto.github.io/`
    `navbar-desktop.html`・`navbar-mobile.html` と、その `-en` 版のゲームリストに `<li>` を追加
 
 4. **トップページに追加**  
-   `index.html` と `index-en.html` の `#games` セクションに `.game-card` ブロックを追加
+   `index.html` と `index-en.html` の `#games` セクションに `.game-card` ブロックを追加（新しいものを上に置く）
 
 5. **sitemap.xml を更新**  
    新ページの URL を日英とも追加
