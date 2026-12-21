@@ -3,13 +3,25 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- 準備中なので検索に載せない。中身を載せるときに外す（CLAUDE.md「MINIMUM JOURNEY の旧版と新版」） -->
-    <meta name="robots" content="noindex">
-    <meta name="description" content="MINIMUM JOURNEY CREW &amp; DUAL | Coming soon.">
-    <title>MINIMUM JOURNEY CREW &amp; DUAL</title>
+    <meta name="description" content="MINIMUM JOURNEY CREW &amp; DUAL Σ and Π | Where there is light, there is shadow. Choose one of 34 nations and head for the edge of space with Sanctuary and Forbidden relics. Two standalone expansions for MINIMUM JOURNEY, Σ and Π. 2–6 players, 20–30 min, ages 10+.">
+    <title>MINIMUM JOURNEY CREW &amp; DUAL Σ・Π</title>
+    <!-- リンクを貼ったときの表示（OGP・X のカード）。画像は 1200×630 の JPEG。URL は絶対 URL で書く -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Danjiri Concerto">
+    <meta property="og:title" content="MINIMUM JOURNEY CREW &amp; DUAL Σ・Π">
+    <meta property="og:description" content="Where there is light, there is shadow. Choose one of 34 nations and head for the edge of space with Sanctuary and Forbidden relics. Two standalone expansions for MINIMUM JOURNEY, Σ and Π. 2–6 players, 20–30 min, ages 10+.">
+    <meta property="og:url" content="https://danjiri-concerto.github.io/minimum-journey/crew-dual/index-en.html">
+    <meta property="og:image" content="https://danjiri-concerto.github.io/images/minimum-journey/crew-dual/ogp-en.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="The CREW &amp; DUAL Σ and Π boxes on a table covered with nation cards. Where there is light, there is shadow.">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:locale:alternate" content="ja_JP">
+    <meta name="twitter:card" content="summary_large_image">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+2:wght@700;800&family=Noto+Sans+JP:wght@300;400;500;700&display=swap">
     <link rel="stylesheet" href="/css/style.css">
     <link rel="icon" href="/images/logos/favicon-192.png" type="image/png">
     <link rel="apple-touch-icon" href="/images/logos/apple-touch-icon.png">
@@ -18,15 +30,265 @@
     <script src="/loadHtml.js"></script>
     <script src="/device-detection.js"></script>
 </head>
-<body class="page-mj">
+<body class="page-ab page-cd">
     <div id="navbar-placeholder"></div>
 
-    <section id="hero-mj" class="page-hero">
-        <div class="hero-lore">
-            <p class="hero-lore-eyebrow">MINIMUM JOURNEY</p>
-            <h2 class="hero-lore-title">CREW &amp; DUAL</h2>
-            <div class="hero-lore-divider"></div>
-            <p class="mj-soon">Coming soon ...</p>
+    <section id="hero-cd">
+        <div class="cd-scene"><img src="/images/minimum-journey/crew-dual/desk.webp" srcset="/images/minimum-journey/crew-dual/desk-840.webp 840w, /images/minimum-journey/crew-dual/desk.webp 1500w" sizes="(max-width: 768px) 100vw, 66vw" alt="The CREW &amp; DUAL Σ and Π boxes on a table covered with nation cards" width="1500" height="1060"></div>
+        <div class="ab-wrap">
+            <div class="cd-hero-text">
+                <h2><img src="/images/minimum-journey/crew-dual/logo.webp" alt="MINIMUM JOURNEY CREW &amp; DUAL Σ and Π, standalone expansions" width="1000" height="558"></h2>
+                <p class="ab-catch">Where there is light,<br>there is shadow.</p>
+                <p class="ab-genre">Deck building × a game of chicken</p>
+                <dl class="ab-facts">
+                    <div><dt>Players</dt><dd>2–6</dd></div>
+                    <div><dt>Time</dt><dd>20–30 min</dd></div>
+                    <div><dt>Age</dt><dd>10+</dd></div>
+                    <div><dt>Weight</dt><dd>2.3 / 5.0</dd></div>
+                </dl>
+                <p class="ab-actions"><a class="ab-button" href="#crew">See the nations and relics</a><a href="#reservation">Where to buy</a></p>
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="ab-wrap ab-lead">
+            <h2>What lies at the edge of space?</h2>
+            <p>Ask the nations, and you will hear as many answers as there are nations. The theocracy says an oracle. The trading company says a vein of gold. The pirates say plunder. It is your ship that will go and find out.</p>
+            <p>CREW &amp; DUAL is a pair of standalone expansions for MINIMUM JOURNEY: Σ (Sigma) and Π (Pi). You can play with either box on its own.</p>
+            <p>The core is the same as in ABYSS &amp; BLUR: everyone chooses at once whether to draw or stop, then uses the cards they drew to gain new relics. The <a href="/minimum-journey/abyss-blur/index-en.html#rule">ABYSS &amp; BLUR page</a> explains it with pictures.</p>
+            <p>The video below is in Japanese.</p>
+            <div class="ab-pv"><iframe src="https://www.youtube.com/embed/UbLM0Xqx51o" title="【PV】MINIMUM JOURNEY（ミニマムジャーニー）CREW &amp; DUAL Σ・Π｜デッキ構築×チキンレースの独立拡張" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+        </div>
+    </section>
+
+    <section id="crew">
+        <div class="ab-wrap">
+            <h2>Choose one of 34 nations.</h2>
+            <p class="ab-measure">CREW adds nations. Each one has its own trump and its own four starting cards, so the nation you set out with changes how you play.</p>
+            <h3 class="cd-from cd-s">18 nations in Σ</h3>
+            <ul class="cd-nations">
+                <li><img src="/images/minimum-journey/crew-dual/nation-C001.webp" alt="古代恐竜王朝" width="240" height="335" loading="lazy"><span>Ancient Dino Dynasty</span></li>
+                <li><img src="/images/minimum-journey/crew-dual/nation-C006.webp" alt="朱雀皇国" width="240" height="335" loading="lazy"><span>Vermilion Bird Empire</span></li>
+                <li><img src="/images/minimum-journey/crew-dual/nation-C011.webp" alt="青龍河盟" width="240" height="335" loading="lazy"><span>Azure Dragon League</span></li>
+                <li><img src="/images/minimum-journey/crew-dual/nation-C016.webp" alt="ウルティマ開拓団" width="240" height="335" loading="lazy"><span>Ultima Pioneers</span></li>
+                <li><img src="/images/minimum-journey/crew-dual/nation-C021.webp" alt="白翼教国" width="240" height="335" loading="lazy"><span>White Wing Holy State</span></li>
+                <li><img src="/images/minimum-journey/crew-dual/nation-C026.webp" alt="星詠み神官国" width="240" height="335" loading="lazy"><span>Starseer Theocracy</span></li>
+                <li><img src="/images/minimum-journey/crew-dual/nation-C031.webp" alt="RSP連合王国" width="240" height="335" loading="lazy"><span>RSP United Kingdom</span></li>
+                <li><img src="/images/minimum-journey/crew-dual/nation-C036.webp" alt="黒翼書院" width="240" height="335" loading="lazy"><span>Black Wing Library</span></li>
+                <li><img src="/images/minimum-journey/crew-dual/nation-C041.webp" alt="筋肉部隊" width="240" height="335" loading="lazy"><span>Muscle Corps</span></li>
+                <li><img src="/images/minimum-journey/crew-dual/nation-C046.webp" alt="月桂帝国" width="240" height="335" loading="lazy"><span>Laurel Empire</span></li>
+                <li><img src="/images/minimum-journey/crew-dual/nation-C051.webp" alt="アニマル・キングダム" width="240" height="335" loading="lazy"><span>Animal Kingdom</span></li>
+                <li><img src="/images/minimum-journey/crew-dual/nation-C056.webp" alt="星図院連邦" width="240" height="335" loading="lazy"><span>Star Chart Federation</span></li>
+                <li><img src="/images/minimum-journey/crew-dual/nation-C061.webp" alt="からくり王国" width="240" height="335" loading="lazy"><span>Karakuri Kingdom</span></li>
+                <li><img src="/images/minimum-journey/crew-dual/nation-C066.webp" alt="蔵元連合" width="240" height="335" loading="lazy"><span>Kuramoto Union</span></li>
+                <li><img src="/images/minimum-journey/crew-dual/nation-C071.webp" alt="麒麟商会" width="240" height="335" loading="lazy"><span>Qilin Trading Company</span></li>
+                <li><img src="/images/minimum-journey/crew-dual/nation-C076.webp" alt="セクトル同盟" width="240" height="335" loading="lazy"><span>Sector Alliance</span></li>
+                <li><img src="/images/minimum-journey/crew-dual/nation-C081.webp" alt="リブラ王国" width="240" height="335" loading="lazy"><span>Kingdom of Libra</span></li>
+                <li><img src="/images/minimum-journey/crew-dual/nation-C086.webp" alt="アレア公国" width="240" height="335" loading="lazy"><span>Alea Duchy</span></li>
+            </ul>
+            <h3 class="cd-from cd-p">16 nations in Π</h3>
+            <ul class="cd-nations">
+                <li><img src="/images/minimum-journey/crew-dual/nation-C091.webp" alt="櫻共和国" width="240" height="335" loading="lazy"><span>Sakura Republic</span></li>
+                <li><img src="/images/minimum-journey/crew-dual/nation-C096.webp" alt="共鳴連邦カデナ" width="240" height="335" loading="lazy"><span>Cadena Federation</span></li>
+                <li><img src="/images/minimum-journey/crew-dual/nation-C101.webp" alt="船渠連邦" width="240" height="335" loading="lazy"><span>Dockyard Federation</span></li>
+                <li><img src="/images/minimum-journey/crew-dual/nation-C106.webp" alt="玄武公国" width="240" height="335" loading="lazy"><span>Black Tortoise Duchy</span></li>
+                <li><img src="/images/minimum-journey/crew-dual/nation-C111.webp" alt="宇宙海賊連合" width="240" height="335" loading="lazy"><span>Space Pirate Union</span></li>
+                <li><img src="/images/minimum-journey/crew-dual/nation-C116.webp" alt="天文観測国" width="240" height="335" loading="lazy"><span>Observatory State</span></li>
+                <li><img src="/images/minimum-journey/crew-dual/nation-C121.webp" alt="鵲連邦" width="240" height="335" loading="lazy"><span>Magpie Federation</span></li>
+                <li><img src="/images/minimum-journey/crew-dual/nation-C126.webp" alt="機械連邦メカニカ" width="240" height="335" loading="lazy"><span>Mechanica Federation</span></li>
+                <li><img src="/images/minimum-journey/crew-dual/nation-C131.webp" alt="白虎衛国" width="240" height="335" loading="lazy"><span>White Tiger March</span></li>
+                <li><img src="/images/minimum-journey/crew-dual/nation-C136.webp" alt="星港自由都市" width="240" height="335" loading="lazy"><span>Free City of Starport</span></li>
+                <li><img src="/images/minimum-journey/crew-dual/nation-C141.webp" alt="時透皇国" width="240" height="335" loading="lazy"><span>Timesight Empire</span></li>
+                <li><img src="/images/minimum-journey/crew-dual/nation-C146.webp" alt="プリウィレギウム商会" width="240" height="335" loading="lazy"><span>Privilegium Company</span></li>
+                <li><img src="/images/minimum-journey/crew-dual/nation-C151.webp" alt="クラウィス公国" width="240" height="335" loading="lazy"><span>Clavis Duchy</span></li>
+                <li><img src="/images/minimum-journey/crew-dual/nation-C156.webp" alt="ネビュラ協会" width="240" height="335" loading="lazy"><span>Nebula Society</span></li>
+                <li><img src="/images/minimum-journey/crew-dual/nation-C161.webp" alt="テッセラ同盟" width="240" height="335" loading="lazy"><span>Tessera Alliance</span></li>
+                <li><img src="/images/minimum-journey/crew-dual/nation-C166.webp" alt="ディオスクロイ連邦" width="240" height="335" loading="lazy"><span>Dioscuri Federation</span></li>
+            </ul>
+            <div class="cd-examples">
+                <div class="cd-example cd-s">
+                    <div class="cd-example-head">
+                        <img src="/images/minimum-journey/crew-dual/card-C056.webp" alt="星図院連邦 (Star Chart Federation)" width="420" height="587" loading="lazy">
+                        <div>
+                            <h3>For example, the Star Chart Federation (星図院連邦)</h3>
+                            <p>Its trump: when you draw an Earth card, you may redraw every card you have drawn this round. You can use it only once per game.</p>
+                        </div>
+                    </div>
+                    <ul class="cd-kit" aria-label="The four starting cards">
+                        <li><img src="/images/minimum-journey/crew-dual/card-C057.webp" alt="子午線旗 (Meridian Banner)" width="420" height="587" loading="lazy"><span>Flag</span></li>
+                        <li><img src="/images/minimum-journey/crew-dual/card-C058.webp" alt="先読みの星図官 (Foresight Cartographer)" width="420" height="587" loading="lazy"><span>Crew</span></li>
+                        <li><img src="/images/minimum-journey/crew-dual/card-C059.webp" alt="天地測量士 (Zenith Surveyor)" width="420" height="587" loading="lazy"><span>Crew</span></li>
+                        <li><img src="/images/minimum-journey/crew-dual/card-C060.webp" alt="コンパス号 (Compass)" width="420" height="587" loading="lazy"><span>Ship</span></li>
+                    </ul>
+                </div>
+                <div class="cd-example cd-p">
+                    <div class="cd-example-head">
+                        <img src="/images/minimum-journey/crew-dual/card-C126.webp" alt="機械連邦メカニカ (Mechanica Federation)" width="420" height="587" loading="lazy">
+                        <div>
+                            <h3>For example, the Mechanica Federation (機械連邦メカニカ)</h3>
+                            <p>Its trump: give up one card you have drawn to gain a card that costs up to 4 more (except Unknown). This one also works once per game.</p>
+                        </div>
+                    </div>
+                    <ul class="cd-kit" aria-label="The four starting cards">
+                        <li><img src="/images/minimum-journey/crew-dual/card-C127.webp" alt="継ぎ接ぎの旗 (Patchwork Flag)" width="420" height="587" loading="lazy"><span>Flag</span></li>
+                        <li><img src="/images/minimum-journey/crew-dual/card-C128.webp" alt="解体ユニット (Teardown Unit)" width="420" height="587" loading="lazy"><span>Crew</span></li>
+                        <li><img src="/images/minimum-journey/crew-dual/card-C129.webp" alt="回収ユニット (Salvage Unit)" width="420" height="587" loading="lazy"><span>Crew</span></li>
+                        <li><img src="/images/minimum-journey/crew-dual/card-C130.webp" alt="スクラップ号 (Scrapper)" width="420" height="587" loading="lazy"><span>Ship</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="dual">
+        <div class="ab-wrap">
+            <h2>Sanctuary blesses. Forbidden curses.</h2>
+            <p class="ab-measure">DUAL gives most relics two or more affiliations, and adds two new ones: Sanctuary (聖域) and Forbidden (禁域).</p>
+        </div>
+        <div class="cd-dual">
+            <div class="cd-side cd-s">
+                <h3><span class="cd-icon"><img src="/images/minimum-journey/crew-dual/icon-sanctuary.svg" alt="" width="48" height="48"></span>Sanctuary</h3>
+                <p class="cd-lead">Sanctuary relics never betray their holder.</p>
+                <p>Their effects are modest, but they earn you fame at the relic appraisal that ends the journey.</p>
+                <div class="cd-pair"><img src="/images/minimum-journey/crew-dual/card-D053.webp" alt="瞑想カプセル (Meditation Pod)" width="420" height="587" loading="lazy"><img src="/images/minimum-journey/crew-dual/card-D184.webp" alt="アポトロパイオン (Apotropaion)" width="420" height="587" loading="lazy"></div>
+                <p class="cd-points-title">Fame at the relic appraisal</p>
+                <dl class="cd-points"><div><dt>1st</dt><dd>+1</dd></div><div><dt>2nd</dt><dd>+1</dd></div><div><dt>3rd</dt><dd>+2</dd></div><div><dt>4th</dt><dd>+2</dd></div></dl>
+            </div>
+            <div class="cd-side cd-p">
+                <h3><span class="cd-icon"><img src="/images/minimum-journey/crew-dual/icon-forbidden.svg" alt="" width="48" height="48"></span>Forbidden</h3>
+                <p class="cd-lead">Forbidden relics give you power, at a price.</p>
+                <p>Their effects are strong, but they cost you fame at the relic appraisal.</p>
+                <div class="cd-pair"><img src="/images/minimum-journey/crew-dual/card-D039.webp" alt="ペルセポネの柘榴 (Persephone's Pomegranate)" width="420" height="587" loading="lazy"><img src="/images/minimum-journey/crew-dual/card-D199.webp" alt="影の写本 (Shadow Codex)" width="420" height="587" loading="lazy"></div>
+                <p class="cd-points-title">Fame at the relic appraisal</p>
+                <dl class="cd-points"><div><dt>1st</dt><dd>−1</dd></div><div><dt>2nd</dt><dd>−2</dd></div><div><dt>3rd</dt><dd>−3</dd></div><div><dt>4th</dt><dd>−4</dd></div></dl>
+            </div>
+        </div>
+    </section>
+
+    <section id="appraisal">
+        <div class="ab-wrap">
+            <h2>At the journey’s end, one more game of chicken.</h2>
+            <p class="ab-measure">When the game ends, you appraise the relics in your deck. The more you draw, the more Sanctuary blessings you find, but the Forbidden curses turn up too.</p>
+            <ol class="ab-steps">
+                <li class="ab-step cd-step">
+                    <div class="ab-step-text">
+                        <h3>Three cards first, then DRAW or STOP</h3>
+                        <p>Everyone draws three cards from their deck. After that, everyone chooses at once whether to draw one more or stop. Having the most Sanctuary earns you extra fame.</p>
+                    </div>
+                    <div class="ab-table cd-table" role="img" aria-label="Four players have drawn three cards each; one chooses STOP and three choose DRAW. The fame gained or lost is shown above each Sanctuary and Forbidden card">
+                        <div class="ab-seat">
+                            <p class="ab-call ab-call-stop">STOP</p>
+                            <div class="cd-hand"><span class="cd-slot"><b class="cd-chip cd-s">+1</b><img src="/images/minimum-journey/crew-dual/card-D031.webp" alt="" width="280" height="391" loading="lazy"></span><span class="cd-slot"><img src="/images/minimum-journey/crew-dual/card-C058.webp" alt="" width="420" height="587" loading="lazy"></span><span class="cd-slot"><b class="cd-chip cd-s">+1</b><img src="/images/minimum-journey/crew-dual/card-D008.webp" alt="" width="280" height="391" loading="lazy"></span></div>
+                        </div>
+                        <div class="ab-seat">
+                            <p class="ab-call ab-call-draw">DRAW</p>
+                            <div class="cd-hand"><span class="cd-slot"><b class="cd-chip cd-p">−1</b><img src="/images/minimum-journey/crew-dual/card-D013.webp" alt="" width="280" height="391" loading="lazy"></span><span class="cd-slot"><b class="cd-chip cd-s">+1</b><img src="/images/minimum-journey/crew-dual/card-D053.webp" alt="" width="420" height="587" loading="lazy"></span><span class="cd-slot"><img src="/images/minimum-journey/crew-dual/card-D130.webp" alt="" width="280" height="391" loading="lazy"></span></div>
+                        </div>
+                        <div class="ab-seat">
+                            <p class="ab-call ab-call-draw">DRAW</p>
+                            <div class="cd-hand"><span class="cd-slot"><b class="cd-chip cd-s">+1</b><img src="/images/minimum-journey/crew-dual/card-D009.webp" alt="" width="280" height="391" loading="lazy"></span><span class="cd-slot"><b class="cd-chip cd-s">+1</b><img src="/images/minimum-journey/crew-dual/card-D032.webp" alt="" width="280" height="391" loading="lazy"></span><span class="cd-slot"><b class="cd-chip cd-s">+2</b><img src="/images/minimum-journey/crew-dual/card-D054.webp" alt="" width="280" height="391" loading="lazy"></span></div>
+                        </div>
+                        <div class="ab-seat">
+                            <p class="ab-call ab-call-draw">DRAW</p>
+                            <div class="cd-hand"><span class="cd-slot"><b class="cd-chip cd-p">−1</b><img src="/images/minimum-journey/crew-dual/card-D039.webp" alt="" width="420" height="587" loading="lazy"></span><span class="cd-slot"><b class="cd-chip cd-s">+1</b><img src="/images/minimum-journey/crew-dual/card-D012.webp" alt="" width="280" height="391" loading="lazy"></span><span class="cd-slot"><b class="cd-chip cd-p">−2</b><img src="/images/minimum-journey/crew-dual/card-D076.webp" alt="" width="280" height="391" loading="lazy"></span></div>
+                        </div>
+                    </div>
+                </li>
+                <li class="ab-step cd-step">
+                    <div class="ab-step-text">
+                        <h3>Draw alone, and Sanctuary is 0, Forbidden is doubled</h3>
+                        <p>If you draw when everyone else has stopped, your Sanctuary earns nothing and your Forbidden counts double. The last card you drew is turned sideways and does not count.</p>
+                    </div>
+                    <div class="ab-table cd-table cd-table-fail" role="img" aria-label="Three players stop and one draws alone and fails. Sanctuary goes from 2 to 0 and Forbidden from 2 to 4">
+                        <div class="ab-seat is-out">
+                            <p class="ab-call ab-call-stop">STOP</p>
+                            <div class="cd-hand"><span class="cd-slot"><b class="cd-chip cd-s">+1</b><img src="/images/minimum-journey/crew-dual/card-D031.webp" alt="" width="280" height="391" loading="lazy"></span><span class="cd-slot"><img src="/images/minimum-journey/crew-dual/card-C058.webp" alt="" width="420" height="587" loading="lazy"></span><span class="cd-slot"><b class="cd-chip cd-s">+1</b><img src="/images/minimum-journey/crew-dual/card-D008.webp" alt="" width="280" height="391" loading="lazy"></span></div>
+                        </div>
+                        <div class="ab-seat is-out">
+                            <p class="ab-call ab-call-stop">STOP</p>
+                            <div class="cd-hand"><span class="cd-slot"><b class="cd-chip cd-p">−1</b><img src="/images/minimum-journey/crew-dual/card-D013.webp" alt="" width="280" height="391" loading="lazy"></span><span class="cd-slot"><b class="cd-chip cd-s">+1</b><img src="/images/minimum-journey/crew-dual/card-D053.webp" alt="" width="420" height="587" loading="lazy"></span><span class="cd-slot"><img src="/images/minimum-journey/crew-dual/card-D130.webp" alt="" width="280" height="391" loading="lazy"></span><span class="cd-slot"><b class="cd-chip cd-s">+1</b><img src="/images/minimum-journey/crew-dual/card-D140.webp" alt="" width="280" height="391" loading="lazy"></span></div>
+                        </div>
+                        <div class="ab-seat is-out">
+                            <p class="ab-call ab-call-stop">STOP</p>
+                            <div class="cd-hand"><span class="cd-slot"><b class="cd-chip cd-s">+1</b><img src="/images/minimum-journey/crew-dual/card-D009.webp" alt="" width="280" height="391" loading="lazy"></span><span class="cd-slot"><b class="cd-chip cd-s">+1</b><img src="/images/minimum-journey/crew-dual/card-D032.webp" alt="" width="280" height="391" loading="lazy"></span><span class="cd-slot"><b class="cd-chip cd-s">+2</b><img src="/images/minimum-journey/crew-dual/card-D054.webp" alt="" width="280" height="391" loading="lazy"></span><span class="cd-slot"><b class="cd-chip cd-s">+2</b><img src="/images/minimum-journey/crew-dual/card-D073.webp" alt="" width="280" height="391" loading="lazy"></span></div>
+                        </div>
+                        <div class="ab-seat">
+                            <p class="ab-call ab-call-fail">DRAW</p>
+                            <div class="cd-hand"><span class="cd-slot"><b class="cd-chip cd-p">−1</b><img src="/images/minimum-journey/crew-dual/card-D039.webp" alt="" width="420" height="587" loading="lazy"></span><span class="cd-slot"><b class="cd-chip cd-s is-void">+1</b><img src="/images/minimum-journey/crew-dual/card-D012.webp" alt="" width="280" height="391" loading="lazy"></span><span class="cd-slot"><b class="cd-chip cd-p">−2</b><img src="/images/minimum-journey/crew-dual/card-D076.webp" alt="" width="280" height="391" loading="lazy"></span><span class="cd-slot"><b class="cd-chip cd-s is-void">+1</b><img src="/images/minimum-journey/crew-dual/card-D033.webp" alt="" width="280" height="391" loading="lazy"></span><span class="cd-slot is-side"><img src="/images/minimum-journey/crew-dual/card-D184.webp" alt="" width="420" height="587" loading="lazy"></span></div>
+                        </div>
+                        <p class="ab-output"><span class="cd-s">Sanctuary <s>2</s><b>0</b></span><span class="cd-p">Forbidden <s>2</s><b>4</b></span></p>
+                    </div>
+                </li>
+            </ol>
+        </div>
+    </section>
+
+    <section id="boxes">
+        <div class="ab-wrap">
+            <h2>Σ or Π, one box is all you need.</h2>
+            <div class="cd-boxes">
+                <div class="cd-box cd-s">
+                    <img src="/images/minimum-journey/crew-dual/box-sigma.webp" alt="The CREW &amp; DUAL Σ box" width="760" height="1052" loading="lazy">
+                    <h3>CREW &amp; DUAL Σ</h3>
+                    <p class="cd-lead">Come prepared, and even meteors are nothing to fear!?</p>
+                    <p>What you should fear is not the meteors but the other nations, who may yet betray you!</p>
+                    <dl class="ab-contents">
+                        <div><dt>Nation cards</dt><dd>18</dd></div>
+                        <div><dt>Drifting cards</dt><dd>175</dd></div>
+                        <div><dt>Amulet cards (double-sided)</dt><dd>2</dd></div>
+                        <div><dt>Turn order cards</dt><dd>6</dd></div>
+                        <div><dt>Summary cards</dt><dd>6</dd></div>
+                        <div><dt>Cubes</dt><dd>3</dd></div>
+                        <div><dt>Six-sided die</dt><dd>1</dd></div>
+                        <div><dt>Rulebook (Japanese)</dt><dd>1</dd></div>
+                    </dl>
+                </div>
+                <div class="cd-box cd-p">
+                    <img src="/images/minimum-journey/crew-dual/box-pi.webp" alt="The CREW &amp; DUAL Π box" width="760" height="1052" loading="lazy">
+                    <h3>CREW &amp; DUAL Π</h3>
+                    <p class="cd-lead">Get greedy, and you end up as space dust!?</p>
+                    <p>Outwit the other nations with forbidden power!</p>
+                    <dl class="ab-contents">
+                        <div><dt>Nation cards</dt><dd>16</dd></div>
+                        <div><dt>Drifting cards</dt><dd>172</dd></div>
+                        <div><dt>Amulet cards (double-sided)</dt><dd>3</dd></div>
+                        <div><dt>Event cards</dt><dd>10</dd></div>
+                        <div><dt>Summary cards</dt><dd>6</dd></div>
+                        <div><dt>Turn order tokens</dt><dd>6</dd></div>
+                        <div><dt>Nation tokens</dt><dd>22</dd></div>
+                        <div><dt>Rulebook (Japanese)</dt><dd>1</dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p>Each box has 207 cards, all 63 × 88 mm. Card text is printed in Japanese, and every effect is also shown with icons. The event cards in Π are for mixing with BLUR from the ABYSS &amp; BLUR second edition.</p>
+        </div>
+    </section>
+
+    <section id="mix">
+        <div class="ab-wrap ab-columns">
+            <div>
+                <h2>Mix the boxes</h2>
+                <p>You can mix Σ with Π, or mix either of them with the <a href="/minimum-journey/abyss-blur/index-en.html">ABYSS &amp; BLUR second edition</a>.</p>
+                <p>If you have both, we suggest playing Σ first, then Π, then the two together. Π has more of the complex cards.</p>
+            </div>
+            <div>
+                <h2>With two players</h2>
+                <p>Two players can play with a rule that adds one AI player.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="reservation">
+        <div class="ab-wrap ab-columns">
+            <div>
+                <h2>Pre-orders and sales</h2>
+                <p>We will announce pre-orders and sales on this page and on X (<a href="https://x.com/danjiriconcerto" target="_blank" rel="noopener">@danjiriconcerto</a>) once they are decided.</p>
+            </div>
+            <div>
+                <h2>If you are playing the game</h2>
+                <p>An English guide to CREW &amp; DUAL is in preparation on the <a href="https://minimum-journey.pages.dev/en/crew-dual/">players&#x27; site</a>. For other questions, use our <a href="/contact-en.html">contact page</a>.</p>
+            </div>
         </div>
     </section>
 

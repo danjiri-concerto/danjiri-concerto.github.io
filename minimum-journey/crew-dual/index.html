@@ -3,13 +3,25 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- 準備中なので検索に載せない。中身を載せるときに外す（CLAUDE.md「MINIMUM JOURNEY の旧版と新版」） -->
-    <meta name="robots" content="noindex">
-    <meta name="description" content="MINIMUM JOURNEY CREW &amp; DUAL | Coming soon.">
-    <title>MINIMUM JOURNEY CREW &amp; DUAL</title>
+    <meta name="description" content="MINIMUM JOURNEY（ミニマムジャーニー）CREW &amp; DUAL Σ・Π | 光があれば、影もある。34の国家から1つを選び、聖域と禁域の遺物で宇宙の果てを目指す、MINIMUM JOURNEY の独立拡張。Σ と Π の2箱。2〜6人・20〜30分・10歳以上。">
+    <title>MINIMUM JOURNEY CREW &amp; DUAL Σ・Π</title>
+    <!-- リンクを貼ったときの表示（OGP・X のカード）。画像は 1200×630 の JPEG。URL は絶対 URL で書く -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="だんじり協奏曲">
+    <meta property="og:title" content="MINIMUM JOURNEY CREW &amp; DUAL Σ・Π">
+    <meta property="og:description" content="光があれば、影もある。34の国家から1つを選び、聖域と禁域の遺物で宇宙の果てを目指す、MINIMUM JOURNEY の独立拡張。Σ と Π の2箱。2〜6人・20〜30分・10歳以上。">
+    <meta property="og:url" content="https://danjiri-concerto.github.io/minimum-journey/crew-dual/index.html">
+    <meta property="og:image" content="https://danjiri-concerto.github.io/images/minimum-journey/crew-dual/ogp.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="国家カードを並べた机に置いた、CREW &amp; DUAL Σ と Π の箱。光があれば、影もある。">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta name="twitter:card" content="summary_large_image">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=M+PLUS+2:wght@700;800&family=Noto+Sans+JP:wght@300;400;500;700&display=swap">
     <link rel="stylesheet" href="/css/style.css">
     <link rel="icon" href="/images/logos/favicon-192.png" type="image/png">
     <link rel="apple-touch-icon" href="/images/logos/apple-touch-icon.png">
@@ -18,15 +30,264 @@
     <script src="/loadHtml.js"></script>
     <script src="/device-detection.js"></script>
 </head>
-<body class="page-mj">
+<body class="page-ab page-cd">
     <div id="navbar-placeholder"></div>
 
-    <section id="hero-mj" class="page-hero">
-        <div class="hero-lore">
-            <p class="hero-lore-eyebrow">MINIMUM JOURNEY</p>
-            <h2 class="hero-lore-title">CREW &amp; DUAL</h2>
-            <div class="hero-lore-divider"></div>
-            <p class="mj-soon">Coming soon ...</p>
+    <section id="hero-cd">
+        <div class="cd-scene"><img src="/images/minimum-journey/crew-dual/desk.webp" srcset="/images/minimum-journey/crew-dual/desk-840.webp 840w, /images/minimum-journey/crew-dual/desk.webp 1500w" sizes="(max-width: 768px) 100vw, 66vw" alt="国家カードを並べた机に置いた、CREW &amp; DUAL Σ と Π の箱" width="1500" height="1060"></div>
+        <div class="ab-wrap">
+            <div class="cd-hero-text">
+                <h2><img src="/images/minimum-journey/crew-dual/logo.webp" alt="MINIMUM JOURNEY CREW &amp; DUAL Σ・Π（独立拡張）" width="1000" height="558"></h2>
+                <p class="ab-catch">光があれば、<br>影もある。</p>
+                <p class="ab-genre">デッキ構築 × チキンレース</p>
+                <dl class="ab-facts">
+                    <div><dt>人数</dt><dd>2〜6人</dd></div>
+                    <div><dt>時間</dt><dd>20〜30分</dd></div>
+                    <div><dt>年齢</dt><dd>10歳以上</dd></div>
+                    <div><dt>複雑度</dt><dd>2.3 / 5.0</dd></div>
+                </dl>
+                <p class="ab-actions"><a class="ab-button" href="#crew">国家と遺物を見る</a><a href="#reservation">予約・購入について</a></p>
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="ab-wrap ab-lead">
+            <h2>宇宙の果てには、何があるのか。</h2>
+            <p>国に尋ねれば、答えは国の数だけ返ってくる。神官国は、お告げだと言う。商会は、金脈だと言う。海賊は、獲物だと言う。確かめに行くのは、あなたの船だ。</p>
+            <p>CREW &amp; DUAL は、MINIMUM JOURNEY（ミニマムジャーニー）の独立拡張です。Σ（シグマ）と Π（パイ）の2箱があり、どちらも1箱で遊べます。</p>
+            <p>山札を引くか止まるかを全員で同時に選び、引いたカードの力で新しい遺物を獲得する。この基本の遊び方は ABYSS &amp; BLUR と同じです。図での説明は <a href="/minimum-journey/abyss-blur/index.html#rule">ABYSS &amp; BLUR 第二版のページ</a>にあります。</p>
+            <div class="ab-pv"><iframe src="https://www.youtube.com/embed/UbLM0Xqx51o" title="【PV】MINIMUM JOURNEY（ミニマムジャーニー）CREW &amp; DUAL Σ・Π｜デッキ構築×チキンレースの独立拡張" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+        </div>
+    </section>
+
+    <section id="crew">
+        <div class="ab-wrap">
+            <h2>34の国家から、1つを選ぶ。</h2>
+            <p class="ab-measure">CREW は、国家の要素です。切り札と初期カード4枚が、国ごとに違います。どの国で旅立つかで、戦い方が変わります。</p>
+            <h3 class="cd-from cd-s">Σ に18か国</h3>
+            <ul class="cd-nations">
+                <li><img src="/images/minimum-journey/crew-dual/nation-C001.webp" alt="" width="240" height="335" loading="lazy"><span>古代<wbr>恐竜王朝</span></li>
+                <li><img src="/images/minimum-journey/crew-dual/nation-C006.webp" alt="" width="240" height="335" loading="lazy"><span>朱雀皇国</span></li>
+                <li><img src="/images/minimum-journey/crew-dual/nation-C011.webp" alt="" width="240" height="335" loading="lazy"><span>青龍河盟</span></li>
+                <li><img src="/images/minimum-journey/crew-dual/nation-C016.webp" alt="" width="240" height="335" loading="lazy"><span>ウルティマ<wbr>開拓団</span></li>
+                <li><img src="/images/minimum-journey/crew-dual/nation-C021.webp" alt="" width="240" height="335" loading="lazy"><span>白翼教国</span></li>
+                <li><img src="/images/minimum-journey/crew-dual/nation-C026.webp" alt="" width="240" height="335" loading="lazy"><span>星詠み<wbr>神官国</span></li>
+                <li><img src="/images/minimum-journey/crew-dual/nation-C031.webp" alt="" width="240" height="335" loading="lazy"><span>RSP連合王国</span></li>
+                <li><img src="/images/minimum-journey/crew-dual/nation-C036.webp" alt="" width="240" height="335" loading="lazy"><span>黒翼書院</span></li>
+                <li><img src="/images/minimum-journey/crew-dual/nation-C041.webp" alt="" width="240" height="335" loading="lazy"><span>筋肉部隊</span></li>
+                <li><img src="/images/minimum-journey/crew-dual/nation-C046.webp" alt="" width="240" height="335" loading="lazy"><span>月桂帝国</span></li>
+                <li><img src="/images/minimum-journey/crew-dual/nation-C051.webp" alt="" width="240" height="335" loading="lazy"><span>アニマル・<wbr>キングダム</span></li>
+                <li><img src="/images/minimum-journey/crew-dual/nation-C056.webp" alt="" width="240" height="335" loading="lazy"><span>星図院連邦</span></li>
+                <li><img src="/images/minimum-journey/crew-dual/nation-C061.webp" alt="" width="240" height="335" loading="lazy"><span>からくり王国</span></li>
+                <li><img src="/images/minimum-journey/crew-dual/nation-C066.webp" alt="" width="240" height="335" loading="lazy"><span>蔵元連合</span></li>
+                <li><img src="/images/minimum-journey/crew-dual/nation-C071.webp" alt="" width="240" height="335" loading="lazy"><span>麒麟商会</span></li>
+                <li><img src="/images/minimum-journey/crew-dual/nation-C076.webp" alt="" width="240" height="335" loading="lazy"><span>セクトル同盟</span></li>
+                <li><img src="/images/minimum-journey/crew-dual/nation-C081.webp" alt="" width="240" height="335" loading="lazy"><span>リブラ王国</span></li>
+                <li><img src="/images/minimum-journey/crew-dual/nation-C086.webp" alt="" width="240" height="335" loading="lazy"><span>アレア公国</span></li>
+            </ul>
+            <h3 class="cd-from cd-p">Π に16か国</h3>
+            <ul class="cd-nations">
+                <li><img src="/images/minimum-journey/crew-dual/nation-C091.webp" alt="" width="240" height="335" loading="lazy"><span>櫻共和国</span></li>
+                <li><img src="/images/minimum-journey/crew-dual/nation-C096.webp" alt="" width="240" height="335" loading="lazy"><span>共鳴連邦<wbr>カデナ</span></li>
+                <li><img src="/images/minimum-journey/crew-dual/nation-C101.webp" alt="" width="240" height="335" loading="lazy"><span>船渠連邦</span></li>
+                <li><img src="/images/minimum-journey/crew-dual/nation-C106.webp" alt="" width="240" height="335" loading="lazy"><span>玄武公国</span></li>
+                <li><img src="/images/minimum-journey/crew-dual/nation-C111.webp" alt="" width="240" height="335" loading="lazy"><span>宇宙海賊<wbr>連合</span></li>
+                <li><img src="/images/minimum-journey/crew-dual/nation-C116.webp" alt="" width="240" height="335" loading="lazy"><span>天文観測国</span></li>
+                <li><img src="/images/minimum-journey/crew-dual/nation-C121.webp" alt="" width="240" height="335" loading="lazy"><span>鵲連邦</span></li>
+                <li><img src="/images/minimum-journey/crew-dual/nation-C126.webp" alt="" width="240" height="335" loading="lazy"><span>機械連邦<wbr>メカニカ</span></li>
+                <li><img src="/images/minimum-journey/crew-dual/nation-C131.webp" alt="" width="240" height="335" loading="lazy"><span>白虎衛国</span></li>
+                <li><img src="/images/minimum-journey/crew-dual/nation-C136.webp" alt="" width="240" height="335" loading="lazy"><span>星港<wbr>自由都市</span></li>
+                <li><img src="/images/minimum-journey/crew-dual/nation-C141.webp" alt="" width="240" height="335" loading="lazy"><span>時透皇国</span></li>
+                <li><img src="/images/minimum-journey/crew-dual/nation-C146.webp" alt="" width="240" height="335" loading="lazy"><span>プリウィレギウム<wbr>商会</span></li>
+                <li><img src="/images/minimum-journey/crew-dual/nation-C151.webp" alt="" width="240" height="335" loading="lazy"><span>クラウィス公国</span></li>
+                <li><img src="/images/minimum-journey/crew-dual/nation-C156.webp" alt="" width="240" height="335" loading="lazy"><span>ネビュラ協会</span></li>
+                <li><img src="/images/minimum-journey/crew-dual/nation-C161.webp" alt="" width="240" height="335" loading="lazy"><span>テッセラ同盟</span></li>
+                <li><img src="/images/minimum-journey/crew-dual/nation-C166.webp" alt="" width="240" height="335" loading="lazy"><span>ディオスクロイ<wbr>連邦</span></li>
+            </ul>
+            <div class="cd-examples">
+                <div class="cd-example cd-s">
+                    <div class="cd-example-head">
+                        <img src="/images/minimum-journey/crew-dual/card-C056.webp" alt="星図院連邦" width="420" height="587" loading="lazy">
+                        <div>
+                            <h3>たとえば、<br>星図院連邦</h3>
+                            <p>切り札は、地球のカードを引いたら、そのラウンドに引いたカードを全部引き直せる力。使えるのは、ゲーム中に1回だけです。</p>
+                        </div>
+                    </div>
+                    <ul class="cd-kit" aria-label="初期カード4枚">
+                        <li><img src="/images/minimum-journey/crew-dual/card-C057.webp" alt="子午線旗" width="420" height="587" loading="lazy"><span>国旗</span></li>
+                        <li><img src="/images/minimum-journey/crew-dual/card-C058.webp" alt="先読みの星図官" width="420" height="587" loading="lazy"><span>乗組員</span></li>
+                        <li><img src="/images/minimum-journey/crew-dual/card-C059.webp" alt="天地測量士" width="420" height="587" loading="lazy"><span>乗組員</span></li>
+                        <li><img src="/images/minimum-journey/crew-dual/card-C060.webp" alt="コンパス号" width="420" height="587" loading="lazy"><span>探査船</span></li>
+                    </ul>
+                </div>
+                <div class="cd-example cd-p">
+                    <div class="cd-example-head">
+                        <img src="/images/minimum-journey/crew-dual/card-C126.webp" alt="機械連邦メカニカ" width="420" height="587" loading="lazy">
+                        <div>
+                            <h3>たとえば、<br>機械連邦メカニカ</h3>
+                            <p>切り札は、引いたカード1枚を手放して、そのコスト＋4以下のカードを1枚獲得する力（Unknown は除く）。これも、ゲーム中に1回だけです。</p>
+                        </div>
+                    </div>
+                    <ul class="cd-kit" aria-label="初期カード4枚">
+                        <li><img src="/images/minimum-journey/crew-dual/card-C127.webp" alt="継ぎ接ぎの旗" width="420" height="587" loading="lazy"><span>国旗</span></li>
+                        <li><img src="/images/minimum-journey/crew-dual/card-C128.webp" alt="解体ユニット" width="420" height="587" loading="lazy"><span>乗組員</span></li>
+                        <li><img src="/images/minimum-journey/crew-dual/card-C129.webp" alt="回収ユニット" width="420" height="587" loading="lazy"><span>乗組員</span></li>
+                        <li><img src="/images/minimum-journey/crew-dual/card-C130.webp" alt="スクラップ号" width="420" height="587" loading="lazy"><span>探査船</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="dual">
+        <div class="ab-wrap">
+            <h2>聖域は祝福、禁域は呪い。</h2>
+            <p class="ab-measure">DUAL では、多くの遺物が2つ以上の場所に属します。そこに、新しい所属「聖域」と「禁域」が加わります。</p>
+        </div>
+        <div class="cd-dual">
+            <div class="cd-side cd-s">
+                <h3><span class="cd-icon"><img src="/images/minimum-journey/crew-dual/icon-sanctuary.svg" alt="" width="48" height="48"></span>聖域</h3>
+                <p class="cd-lead">聖域の遺物は、持つ者を裏切らない。</p>
+                <p>効果は控えめですが、旅の終わりの遺物鑑定で名声が増えます。</p>
+                <div class="cd-pair"><img src="/images/minimum-journey/crew-dual/card-D053.webp" alt="瞑想カプセル" width="420" height="587" loading="lazy"><img src="/images/minimum-journey/crew-dual/card-D184.webp" alt="アポトロパイオン" width="420" height="587" loading="lazy"></div>
+                <p class="cd-points-title">遺物鑑定での名声</p>
+                <dl class="cd-points"><div><dt>1個目</dt><dd>+1</dd></div><div><dt>2個目</dt><dd>+1</dd></div><div><dt>3個目</dt><dd>+2</dd></div><div><dt>4個目</dt><dd>+2</dd></div></dl>
+            </div>
+            <div class="cd-side cd-p">
+                <h3><span class="cd-icon"><img src="/images/minimum-journey/crew-dual/icon-forbidden.svg" alt="" width="48" height="48"></span>禁域</h3>
+                <p class="cd-lead">禁域の遺物は、力をくれる代わりに高くつく。</p>
+                <p>効果は強力ですが、遺物鑑定で名声が減ります。</p>
+                <div class="cd-pair"><img src="/images/minimum-journey/crew-dual/card-D039.webp" alt="ペルセポネの柘榴" width="420" height="587" loading="lazy"><img src="/images/minimum-journey/crew-dual/card-D199.webp" alt="影の写本" width="420" height="587" loading="lazy"></div>
+                <p class="cd-points-title">遺物鑑定での名声</p>
+                <dl class="cd-points"><div><dt>1個目</dt><dd>−1</dd></div><div><dt>2個目</dt><dd>−2</dd></div><div><dt>3個目</dt><dd>−3</dd></div><div><dt>4個目</dt><dd>−4</dd></div></dl>
+            </div>
+        </div>
+    </section>
+
+    <section id="appraisal">
+        <div class="ab-wrap">
+            <h2>旅の終わりに、もう一度チキンレース。</h2>
+            <p class="ab-measure">ゲームの最後に、デッキの遺物を鑑定します。引くほど聖域の祝福が増えますが、禁域の呪いも出てきます。</p>
+            <ol class="ab-steps">
+                <li class="ab-step cd-step">
+                    <div class="ab-step-text">
+                        <h3>まず3枚。そのあとは、ドローかストップ</h3>
+                        <p>全員がデッキから3枚引きます。そのあとは、もう1枚引くか、やめるかを、全員いっせいに選びます。聖域の数が1位なら、名声がさらに増えます。</p>
+                    </div>
+                    <div class="ab-table cd-table" role="img" aria-label="4人が3枚ずつ引き、1人がストップ、3人がドローを選んだところ。引いた聖域と禁域の上に、名声の増減が出ている">
+                        <div class="ab-seat">
+                            <p class="ab-call ab-call-stop">ストップ</p>
+                            <div class="cd-hand"><span class="cd-slot"><b class="cd-chip cd-s">+1</b><img src="/images/minimum-journey/crew-dual/card-D031.webp" alt="" width="280" height="391" loading="lazy"></span><span class="cd-slot"><img src="/images/minimum-journey/crew-dual/card-C058.webp" alt="" width="420" height="587" loading="lazy"></span><span class="cd-slot"><b class="cd-chip cd-s">+1</b><img src="/images/minimum-journey/crew-dual/card-D008.webp" alt="" width="280" height="391" loading="lazy"></span></div>
+                        </div>
+                        <div class="ab-seat">
+                            <p class="ab-call ab-call-draw">ドロー</p>
+                            <div class="cd-hand"><span class="cd-slot"><b class="cd-chip cd-p">−1</b><img src="/images/minimum-journey/crew-dual/card-D013.webp" alt="" width="280" height="391" loading="lazy"></span><span class="cd-slot"><b class="cd-chip cd-s">+1</b><img src="/images/minimum-journey/crew-dual/card-D053.webp" alt="" width="420" height="587" loading="lazy"></span><span class="cd-slot"><img src="/images/minimum-journey/crew-dual/card-D130.webp" alt="" width="280" height="391" loading="lazy"></span></div>
+                        </div>
+                        <div class="ab-seat">
+                            <p class="ab-call ab-call-draw">ドロー</p>
+                            <div class="cd-hand"><span class="cd-slot"><b class="cd-chip cd-s">+1</b><img src="/images/minimum-journey/crew-dual/card-D009.webp" alt="" width="280" height="391" loading="lazy"></span><span class="cd-slot"><b class="cd-chip cd-s">+1</b><img src="/images/minimum-journey/crew-dual/card-D032.webp" alt="" width="280" height="391" loading="lazy"></span><span class="cd-slot"><b class="cd-chip cd-s">+2</b><img src="/images/minimum-journey/crew-dual/card-D054.webp" alt="" width="280" height="391" loading="lazy"></span></div>
+                        </div>
+                        <div class="ab-seat">
+                            <p class="ab-call ab-call-draw">ドロー</p>
+                            <div class="cd-hand"><span class="cd-slot"><b class="cd-chip cd-p">−1</b><img src="/images/minimum-journey/crew-dual/card-D039.webp" alt="" width="420" height="587" loading="lazy"></span><span class="cd-slot"><b class="cd-chip cd-s">+1</b><img src="/images/minimum-journey/crew-dual/card-D012.webp" alt="" width="280" height="391" loading="lazy"></span><span class="cd-slot"><b class="cd-chip cd-p">−2</b><img src="/images/minimum-journey/crew-dual/card-D076.webp" alt="" width="280" height="391" loading="lazy"></span></div>
+                        </div>
+                    </div>
+                </li>
+                <li class="ab-step cd-step">
+                    <div class="ab-step-text">
+                        <h3>1人だけドローしたら、聖域は0、禁域は2倍</h3>
+                        <p>ほかの全員が止まったのに引いてしまった人は、聖域の名声がなくなり、禁域は2倍の数で数えます。最後に引いた1枚は横向きになり、数えません。</p>
+                    </div>
+                    <div class="ab-table cd-table cd-table-fail" role="img" aria-label="3人がストップし、1人だけがドローして失敗。聖域は2から0に、禁域は2から4になった">
+                        <div class="ab-seat is-out">
+                            <p class="ab-call ab-call-stop">ストップ</p>
+                            <div class="cd-hand"><span class="cd-slot"><b class="cd-chip cd-s">+1</b><img src="/images/minimum-journey/crew-dual/card-D031.webp" alt="" width="280" height="391" loading="lazy"></span><span class="cd-slot"><img src="/images/minimum-journey/crew-dual/card-C058.webp" alt="" width="420" height="587" loading="lazy"></span><span class="cd-slot"><b class="cd-chip cd-s">+1</b><img src="/images/minimum-journey/crew-dual/card-D008.webp" alt="" width="280" height="391" loading="lazy"></span></div>
+                        </div>
+                        <div class="ab-seat is-out">
+                            <p class="ab-call ab-call-stop">ストップ</p>
+                            <div class="cd-hand"><span class="cd-slot"><b class="cd-chip cd-p">−1</b><img src="/images/minimum-journey/crew-dual/card-D013.webp" alt="" width="280" height="391" loading="lazy"></span><span class="cd-slot"><b class="cd-chip cd-s">+1</b><img src="/images/minimum-journey/crew-dual/card-D053.webp" alt="" width="420" height="587" loading="lazy"></span><span class="cd-slot"><img src="/images/minimum-journey/crew-dual/card-D130.webp" alt="" width="280" height="391" loading="lazy"></span><span class="cd-slot"><b class="cd-chip cd-s">+1</b><img src="/images/minimum-journey/crew-dual/card-D140.webp" alt="" width="280" height="391" loading="lazy"></span></div>
+                        </div>
+                        <div class="ab-seat is-out">
+                            <p class="ab-call ab-call-stop">ストップ</p>
+                            <div class="cd-hand"><span class="cd-slot"><b class="cd-chip cd-s">+1</b><img src="/images/minimum-journey/crew-dual/card-D009.webp" alt="" width="280" height="391" loading="lazy"></span><span class="cd-slot"><b class="cd-chip cd-s">+1</b><img src="/images/minimum-journey/crew-dual/card-D032.webp" alt="" width="280" height="391" loading="lazy"></span><span class="cd-slot"><b class="cd-chip cd-s">+2</b><img src="/images/minimum-journey/crew-dual/card-D054.webp" alt="" width="280" height="391" loading="lazy"></span><span class="cd-slot"><b class="cd-chip cd-s">+2</b><img src="/images/minimum-journey/crew-dual/card-D073.webp" alt="" width="280" height="391" loading="lazy"></span></div>
+                        </div>
+                        <div class="ab-seat">
+                            <p class="ab-call ab-call-fail">ドロー</p>
+                            <div class="cd-hand"><span class="cd-slot"><b class="cd-chip cd-p">−1</b><img src="/images/minimum-journey/crew-dual/card-D039.webp" alt="" width="420" height="587" loading="lazy"></span><span class="cd-slot"><b class="cd-chip cd-s is-void">+1</b><img src="/images/minimum-journey/crew-dual/card-D012.webp" alt="" width="280" height="391" loading="lazy"></span><span class="cd-slot"><b class="cd-chip cd-p">−2</b><img src="/images/minimum-journey/crew-dual/card-D076.webp" alt="" width="280" height="391" loading="lazy"></span><span class="cd-slot"><b class="cd-chip cd-s is-void">+1</b><img src="/images/minimum-journey/crew-dual/card-D033.webp" alt="" width="280" height="391" loading="lazy"></span><span class="cd-slot is-side"><img src="/images/minimum-journey/crew-dual/card-D184.webp" alt="" width="420" height="587" loading="lazy"></span></div>
+                        </div>
+                        <p class="ab-output"><span class="cd-s">聖域 <s>2</s><b>0</b></span><span class="cd-p">禁域 <s>2</s><b>4</b></span></p>
+                    </div>
+                </li>
+            </ol>
+        </div>
+    </section>
+
+    <section id="boxes">
+        <div class="ab-wrap">
+            <h2>Σ も Π も、1箱で遊べる独立拡張。</h2>
+            <div class="cd-boxes">
+                <div class="cd-box cd-s">
+                    <img src="/images/minimum-journey/crew-dual/box-sigma.webp" alt="CREW &amp; DUAL Σ の箱" width="760" height="1052" loading="lazy">
+                    <h3>CREW &amp; DUAL Σ</h3>
+                    <p class="cd-lead">備えあれば、隕石も怖くない！？</p>
+                    <p>怖いのは隕石より、裏切るかもしれない他の国家！</p>
+                    <dl class="ab-contents">
+                        <div><dt>国家カード</dt><dd>18枚</dd></div>
+                        <div><dt>漂流カード</dt><dd>175枚</dd></div>
+                        <div><dt>お守りカード（両面）</dt><dd>2枚</dd></div>
+                        <div><dt>探査手番カード</dt><dd>6枚</dd></div>
+                        <div><dt>サマリーカード</dt><dd>6枚</dd></div>
+                        <div><dt>キューブ</dt><dd>3個</dd></div>
+                        <div><dt>6面ダイス</dt><dd>1個</dd></div>
+                        <div><dt>説明書</dt><dd>1冊</dd></div>
+                    </dl>
+                </div>
+                <div class="cd-box cd-p">
+                    <img src="/images/minimum-journey/crew-dual/box-pi.webp" alt="CREW &amp; DUAL Π の箱" width="760" height="1052" loading="lazy">
+                    <h3>CREW &amp; DUAL Π</h3>
+                    <p class="cd-lead">欲張ると、宇宙の藻屑！？</p>
+                    <p>禁ぜられた力で他の国家を出し抜け！</p>
+                    <dl class="ab-contents">
+                        <div><dt>国家カード</dt><dd>16枚</dd></div>
+                        <div><dt>漂流カード</dt><dd>172枚</dd></div>
+                        <div><dt>お守りカード（両面）</dt><dd>3枚</dd></div>
+                        <div><dt>イベントカード</dt><dd>10枚</dd></div>
+                        <div><dt>サマリーカード</dt><dd>6枚</dd></div>
+                        <div><dt>探査手番トークン</dt><dd>6枚</dd></div>
+                        <div><dt>国家のトークン</dt><dd>22枚</dd></div>
+                        <div><dt>説明書</dt><dd>1冊</dd></div>
+                    </dl>
+                </div>
+            </div>
+            <p>カードはどちらの箱も全207枚、すべて63×88mmです。Π のイベントカードは、ABYSS &amp; BLUR 第二版の BLUR と混ぜるときに使います。</p>
+        </div>
+    </section>
+
+    <section id="mix">
+        <div class="ab-wrap ab-columns">
+            <div>
+                <h2>混ぜても遊べます</h2>
+                <p>Σ と Π の2箱を混ぜても、<a href="/minimum-journey/abyss-blur/index.html">ABYSS &amp; BLUR 第二版</a>と混ぜても遊べます。</p>
+                <p>Σ と Π の両方があるときは、Σ、Π、2箱を混ぜる、の順で遊ぶのがおすすめです。Π の方が、複雑なカードが多めです。</p>
+            </div>
+            <div>
+                <h2>2人で遊ぶとき</h2>
+                <p>2人のときは、AI を1人足すルールを使います。</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="reservation">
+        <div class="ab-wrap ab-columns">
+            <div>
+                <h2>予約・購入</h2>
+                <p>予約と販売のご案内は、決まりしだい、このページと X（<a href="https://x.com/danjiriconcerto" target="_blank" rel="noopener">@danjiriconcerto</a>）でお知らせします。</p>
+            </div>
+            <div>
+                <h2>遊ぶ方へ</h2>
+                <p>CREW &amp; DUAL の Q&amp;A は、<a href="https://minimum-journey.pages.dev/crew-dual/">遊ぶ方のための特設サイト</a>で準備しています。そのほかのご質問は<a href="/contact.html">お問い合わせページ</a>からどうぞ。</p>
+            </div>
         </div>
     </section>
 

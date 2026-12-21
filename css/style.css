@@ -565,6 +565,7 @@ nav a:hover {
 #games > .content-container > .game-card {
   margin-bottom: 32px;
 }
+.game-group .game-card + .game-card { margin-top: 32px; }
 .game-group-note { margin: 14px 0 0; font-size: 0.95rem; text-align: right; }
 .game-card-img {
   position: relative;
@@ -1773,15 +1774,6 @@ body.page-mj .errata-group h4 {
   #hero-mj.page-hero.mj-sub-hero { min-height: 30vh; }
 }
 
-/* MINIMUM JOURNEY の準備中ページ (/minimum-journey/crew-dual/) */
-#hero-mj .mj-soon {
-  font-size: clamp(1rem, 2.4vw, 1.25rem);
-  font-weight: 300;
-  letter-spacing: 0.3em;
-  padding-left: 0.3em; /* 字間の分だけ左にずれるのを打ち消す */
-  margin: 0;
-}
-
 /* =====================================================
    ロゴ（103 巴太鼓・ダーク版）
    ===================================================== */
@@ -1998,8 +1990,6 @@ body.page-ab #hero-ab.ab-entry-hero { padding: 72px 0 96px; }
 .ab-boxcard > div { padding: 28px 32px 30px 0; }
 .ab-wrap .ab-boxcard-tag { margin-top: 8px; font-family: 'M PLUS 2', var(--font); font-weight: 700; color: var(--ab-cream); }
 .ab-wrap .ab-boxcard-go { margin-top: 24px; color: #9dc0ff; font-weight: 700; text-decoration: underline; text-underline-offset: 0.2em; }
-.ab-wrap .ab-boxcard-soon { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 24px; margin-top: 20px; padding: 26px 32px; background: transparent; }
-.ab-boxcard-soon p { margin: 0; }
 .ab-links { margin: 18px 0 0; padding-left: 1.2em; text-align: left; line-height: 2; }
 
 /* PV */
@@ -2121,5 +2111,114 @@ body.page-ab #reservation { background: #121a33; }
   body.page-ab #hero-ab.ab-entry-hero { padding: 48px 0 64px; }
   .ab-wrap .ab-boxcard { grid-template-columns: 1fr; }
   .ab-boxcard > div { padding: 22px 20px 26px; }
-  .ab-wrap .ab-boxcard-soon { padding: 20px; }
+}
+
+/* =====================================================
+   CREW & DUAL（Σ・Π）の紹介ページ (body.page-ab.page-cd)
+   部品は ABYSS & BLUR のページと同じ。色は箱・PV に合わせる: Σ・聖域 = 青緑、Π・禁域 = 紅
+   ===================================================== */
+body.page-cd { --ab-blue: #3fd0c9; --cd-s: #3fd0c9; --cd-p: #ff6fb3; }
+.page-cd .ab-wrap a { color: #8fe3de; }
+.page-cd .ab-wrap a:hover { color: #fff; }
+.page-cd .ab-wrap a.ab-button, .page-cd .ab-wrap a.ab-button:hover { color: #0a1024; }
+.page-cd .ab-wrap a.ab-button:hover { background: #7fe6e0; }
+.page-cd .ab-call-draw { background: var(--ab-cream); }        /* 青緑は聖域の色なので、札には使わない */
+/* 見出しは、読点・句点で折り返す */
+html[lang='ja'] .page-cd :is(h2, h3, .cd-lead) { word-break: keep-all; overflow-wrap: anywhere; }
+.cd-s { --k: var(--cd-s); }
+.cd-p { --k: var(--cd-p); }
+
+/* 入口のページの箱カード（絵はカードいっぱいに敷く） */
+.ab-boxcard + .ab-boxcard { margin-top: 28px; }
+.ab-wrap .cd-boxcard:hover { border-color: #3fd0c9; }
+.ab-boxcard.cd-boxcard > img { max-height: none; min-height: 100%; object-fit: cover; }
+
+/* ヒーロー: 右に、国家カードを並べた机と 2 箱（PV のサムネイルと同じ場面）。左と下は背景の色へ溶かす */
+#hero-cd { position: relative; overflow: hidden; display: flex; align-items: center; min-height: clamp(600px, 44vw, 820px); }
+body.page-ab #hero-cd { padding: 48px 0 64px; }
+.cd-scene { position: absolute; inset: 0 0 0 auto; width: min(66%, 1240px); }
+.cd-scene img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.cd-scene::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, var(--ab-navy) 0%, rgba(11,16,32,0.55) 16%, rgba(11,16,32,0) 34%), linear-gradient(0deg, var(--ab-navy) 0%, rgba(11,16,32,0) 22%); }
+#hero-cd .ab-wrap { position: relative; }
+.cd-hero-text { width: 40%; }
+.cd-hero-text h2 img { width: 100%; max-width: 400px; }
+
+/* 国家 */
+body.page-ab h3.cd-from { margin-top: 36px; color: var(--k); }
+.cd-nations { list-style: none; display: grid; grid-template-columns: repeat(9, minmax(0, 1fr)); gap: 16px 12px; margin: 16px 0 0; padding: 0; }
+.cd-nations li { margin: 0; }
+.cd-nations img { width: 100%; border-radius: 5%; box-shadow: 0 6px 16px rgba(0,0,0,0.45); }
+.cd-nations span { display: block; margin-top: 7px; font-size: 0.75rem; line-height: 1.35; text-align: center; word-break: keep-all; overflow-wrap: anywhere; }
+.cd-examples { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; margin-top: 64px; }
+.cd-example-head { display: grid; grid-template-columns: 2fr 3fr; gap: 24px; align-items: center; }
+.cd-example-head > img { width: 100%; border-radius: 5%; box-shadow: 0 0 0 2px var(--k), 0 10px 26px rgba(0,0,0,0.5); }
+.cd-kit { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 22px 0 0; padding: 0; }
+.cd-kit li { margin: 0; }
+.cd-kit img { width: 100%; border-radius: 5%; }
+.cd-kit span { display: block; margin-top: 6px; font-size: 0.8rem; text-align: center; }
+
+/* 聖域と禁域: 2 枚の表紙の絵を並べて、1 枚につなげる */
+.cd-dual { --edge: max(24px, calc(50vw - 536px)); display: grid; grid-template-columns: 1fr 1fr; margin: 40px 0 0; }
+/* 字の左右の端は、上下の節の列にそろえる */
+.cd-side { display: flex; flex-direction: column; padding: 44px 32px 48px var(--edge); background: linear-gradient(rgba(8,12,28,0.74), rgba(8,12,28,0.74)), var(--art) center / cover; }
+.cd-side.cd-s { --art: url('/images/minimum-journey/crew-dual/bg-sanctuary.webp'); }
+.cd-side.cd-p { padding-left: 32px; padding-right: var(--edge); --art: url('/images/minimum-journey/crew-dual/bg-forbidden.webp'); }
+body.page-ab .cd-side h3 { display: flex; align-items: center; gap: 14px; font-size: clamp(1.6rem, 3vw, 2.1rem); color: var(--k); }
+.cd-icon { display: grid; place-items: center; width: 1.7em; height: 1.7em; border-radius: 0.26em; background: var(--k); }
+.cd-icon img { width: 1.2em; height: 1.2em; }
+.cd-side p { margin: 14px 0 0; line-height: 1.8; text-align: left; }
+p.cd-lead, .ab-wrap p.cd-lead { font-family: 'M PLUS 2', var(--font); font-weight: 800; font-size: clamp(1.05rem, 1.7vw, 1.25rem); line-height: 1.6; color: var(--ab-cream); }
+.cd-pair { display: flex; gap: 20px; margin: auto 0 0; padding-top: 26px; }
+.cd-pair img { width: calc(50% - 10px); max-width: 230px; height: auto; border-radius: 5%; box-shadow: 0 12px 30px rgba(0,0,0,0.55); }
+.cd-side p.cd-points-title { margin-top: 26px; font-weight: 700; }
+.cd-points { display: flex; gap: 10px; margin: 8px 0 0; }
+.cd-points > div { flex: 0 1 84px; }
+.cd-points dt { font-size: 0.8rem; text-align: center; }
+.cd-points dd { margin: 4px 0 0; border-radius: 5px; background: var(--k); color: #0a1024; font-family: 'M PLUS 2', var(--font); font-weight: 800; font-size: 1.25rem; line-height: 1.7; text-align: center; }
+
+/* 遺物鑑定: 引いたカードを右へずらして重ね、見えている所の上に点を出す。--w = カードの幅、--s = ずらす幅（どちらも 1 人分の幅に対する %） */
+.cd-step { grid-template-columns: 1fr; gap: 28px; }
+.cd-step .ab-step-text p { max-width: 42em; }
+.cd-table { --w: 50; --s: 24; gap: 24px 28px; }
+.cd-table-fail { --w: 38; --s: 12; }
+.cd-hand { display: flex; padding-top: 32px; }
+.cd-slot { position: relative; flex: 0 0 calc(var(--s) * 1%); }
+.cd-slot img { width: calc(var(--w) / var(--s) * 100%); max-width: none; border-radius: 5%; box-shadow: 0 0 0 1px rgba(240,236,223,0.5), 0 6px 14px rgba(0,0,0,0.5); }
+.cd-chip { position: absolute; top: -30px; left: 0; width: calc(100% - 3px); border-radius: 4px; background: var(--k); color: #0a1024; font-family: 'M PLUS 2', var(--font); font-weight: 800; font-size: 0.9rem; line-height: 24px; text-align: center; }
+.cd-chip.is-void { background: rgba(240,236,223,0.24); color: var(--ab-cream); text-decoration: line-through; }
+/* 失敗した最後の 1 枚は横向き（数えないので、点を付けない） */
+.cd-slot.is-side { margin-left: 6%; }
+.cd-slot.is-side img { transform: rotate(90deg); box-shadow: 0 0 0 3px var(--ab-red), 0 0 26px 4px rgba(224,83,63,0.7); }
+.cd-table .ab-output { display: flex; justify-content: flex-end; gap: 32px; }
+.cd-table .ab-output span { color: var(--k); }
+.cd-table .ab-output b { font-size: 2rem; }
+
+/* 2 箱 */
+.cd-boxes { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; margin: 32px 0 28px; }
+.cd-box > img { width: min(100%, 330px); margin: 0 auto; }
+body.page-ab .cd-box h3 { margin-top: 12px; padding-top: 16px; border-top: 4px solid var(--k); color: var(--k); }
+.ab-wrap .cd-box p { margin-top: 8px; }
+
+@media (max-width: 1000px) {
+  .cd-table-fail { --w: 32; --s: 14; }
+  .cd-chip { font-size: 0.75rem; }
+}
+
+@media (max-width: 768px) {
+  #hero-cd { display: block; min-height: 0; }
+  body.page-ab #hero-cd { padding: 0 0 44px; }
+  .cd-scene { position: relative; width: 100%; aspect-ratio: 1.24; }
+  .cd-scene::after { background: linear-gradient(0deg, var(--ab-navy) 0%, rgba(11,16,32,0) 34%); }
+  .cd-hero-text { width: 100%; }
+  .cd-hero-text h2 img { max-width: 280px; }
+  .cd-nations { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px 10px; }
+  .cd-nations span { font-size: 0.7rem; }
+  .cd-examples { grid-template-columns: 1fr; gap: 48px; margin-top: 48px; }
+  .cd-example-head { gap: 18px; }
+  .cd-kit { gap: 8px; }
+  .cd-dual { grid-template-columns: 1fr; }
+  .cd-side, .cd-side.cd-p { padding: 34px 20px 38px; }
+  .cd-table { grid-template-columns: 1fr 1fr; gap: 26px 20px; }
+  .cd-boxes { grid-template-columns: 1fr; gap: 48px; }
+  .cd-box > img { width: min(74%, 290px); }
 }
