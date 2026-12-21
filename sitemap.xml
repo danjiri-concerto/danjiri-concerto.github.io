@@ -4,7 +4,7 @@
   <!-- サイトのホームページ -->
   <url>
     <loc>https://danjiri-concerto.github.io/</loc>
-    <lastmod>2024-11-13</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -19,7 +19,7 @@
 
   <url>
     <loc>https://danjiri-concerto.github.io/minimum-journey/</loc>
-    <lastmod>2024-11-13</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -61,9 +61,37 @@
 
   <url>
     <loc>https://danjiri-concerto.github.io/minimum-journey/index-en.html</loc>
-    <lastmod>2026-10-22</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://danjiri-concerto.github.io/minimum-journey/abyss-blur/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <url>
+    <loc>https://danjiri-concerto.github.io/minimum-journey/abyss-blur/index-en.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://danjiri-concerto.github.io/minimum-journey/v1/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
+    <loc>https://danjiri-concerto.github.io/minimum-journey/v1/index-en.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
 
   <url>

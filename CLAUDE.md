@@ -9,9 +9,11 @@ URL: `https://danjiri-concerto.github.io/`
 | タイトル | ジャンル | ページパス |
 |---|---|---|
 | PROJECT EDGEWORTH | 通信衛星網構築・同時アクション選択 | `/project-edgeworth/` |
-| MINIMUM JOURNEY | デッキ構築・宇宙開発競争 | `/minimum-journey/` |
-| MINIMUM JOURNEY -ABYSS- | MJ 拡張（5〜6人対応） | `/minimum-journey/v1/abyss/` |
-| MINIMUM JOURNEY -BLUR- | MJ 拡張（イベントカード） | `/minimum-journey/v1/blur/` |
+| MINIMUM JOURNEY（入口） | デッキ構築・宇宙開発競争 | `/minimum-journey/` |
+| MINIMUM JOURNEY ABYSS & BLUR 第二版 | 基本セット＋拡張 2 種の箱 | `/minimum-journey/abyss-blur/` |
+| MINIMUM JOURNEY（初版） | 初版の基本セット | `/minimum-journey/v1/` |
+| MINIMUM JOURNEY -ABYSS-（初版） | MJ 拡張（5〜6人対応） | `/minimum-journey/v1/abyss/` |
+| MINIMUM JOURNEY -BLUR-（初版） | MJ 拡張（イベントカード） | `/minimum-journey/v1/blur/` |
 | 我廻る、故に我あり (I Revolve, Therefore I Am) | エンジンビルド・ワーカープレイスメント | `/i-revolve-therefore-i-am/` |
 | 龍翔蛇尾（りゅうしょうだび。英語名は DRAKE。英語ページでは「龍翔蛇尾 DRAKE」） | 公開準備中（いまは Coming soon のページだけ。ナビ・トップページには未掲載）。遊ぶ人向けのサイトは `https://ryusho-dabi.pages.dev/` | `/ryusho-dabi/` |
 
@@ -19,18 +21,20 @@ URL: `https://danjiri-concerto.github.io/`
 
 `/minimum-journey/` の下を、旧版（`v1/`）と新版に分ける（2026-12-14）。
 
-| ページ | いまの場所 | 新版の発表後 |
-|---|---|---|
-| 旧版 本体 | `/minimum-journey/index.html` | `/minimum-journey/v1/index.html` に移す |
-| 旧版 ABYSS・BLUR | `/minimum-journey/v1/abyss/`・`/minimum-journey/v1/blur/` | そのまま |
-| 新版の入口（箱ごとのカード） | `/minimum-journey/v2/index.html`（Coming soon） | `/minimum-journey/index.html` に移す |
-| 新版の箱のページ（ABYSS & BLUR） | `/minimum-journey/abyss-blur/`（紹介ページ。2026-12-21） | そのまま（`noindex` を外す） |
-| 新版の箱のページ（CREW & DUAL） | `/minimum-journey/crew-dual/`（Coming soon） | そのまま（中身を書く） |
+| ページ | 場所 |
+|---|---|
+| 入口（箱ごとのカード・初版へのリンク・BGA の案内） | `/minimum-journey/index.html`（2026-12-21 に初版の本体から切り替えた） |
+| 新版の箱のページ（ABYSS & BLUR） | `/minimum-journey/abyss-blur/` |
+| 新版の箱のページ（CREW & DUAL） | `/minimum-journey/crew-dual/`（Coming soon・`noindex`） |
+| 旧版 本体・ABYSS・BLUR | `/minimum-journey/v1/`・`/minimum-journey/v1/abyss/`・`/minimum-journey/v1/blur/` |
+| 旧版 FAQ・エラッタ | `/minimum-journey/faq.html`・`errata.html`・`data/`（動かしていない） |
+| 転送だけ | `/minimum-journey/v2/`（→ 入口）・`/minimum-journey-abyss/`・`/minimum-journey-blur/`（→ `v1/`） |
 
 - **公式サイト（このサイト）と特設サイト（`https://minimum-journey.pages.dev/`。リポジトリ `../minimum-journey-homepage`）の分け方**（2026-12-21）。同じ内容を両方に書かない。
   - 公式サイト = 買う前の人向け: 新版の紹介（世界観・遊び方の概要・内容物・PV・予約と購入・価格）、イベントのお知らせ、旧版のページ・FAQ・エラッタ、QR の転送（`support.html`）。
   - 特設サイト = 買った人・遊んでいる人向け: 新版の Q&A・カード一覧・効果アイコンの読み方・優先度・用語・ルールの細目・英語の案内・新版のエラッタ。
-- **新版の 3 ページは、発表までナビ・トップページ・sitemap に載せず、`noindex` を付ける。** CREW & DUAL の内容（説明・絵）は、発表まで書かない。
+- **CREW & DUAL の内容（説明・絵）は、発表まで書かない。** いまは入口に名前と「Coming soon ...」のカードがあるだけ。ナビ・トップページ・sitemap に載せず、`crew-dual/` には `noindex` を付けておく。発表のときに、ページを書いて `noindex` を外し、入口のカード・ナビ・トップページ・sitemap に足す（日英とも）。
+- 入口の `#bga`（Board Game Arena の公式実装の証明）は、BGA に URL を伝えている可能性があるので、`/minimum-journey/index.html` から動かさない。
 - ABYSS & BLUR の紹介ページ（`body.page-ab`）: 文の元は `../minimum-journey-revision/`（説明書 = `ideas/rulebook/05-text-abyss-blur.md`、箱の裏の言葉 = `ideas/text/13-catchcopy.md`、PV = `ideas/promo/`）。内容物の枚数や人数が変わったら日英とも直す。遊び方の図は、カードの絵（`images/minimum-journey/abyss-blur/card-*.webp`）を HTML で並べたもので、図の中の字は HTML にある。価格と発売日は、決まるまで書かない。PV は `https://youtu.be/O7dW3vgqMj4`（日本語。英語ページにも同じ物を貼り、日本語だと添えてある）。カードの重ね方は PV に合わせてある（右へ幅の 27%・上へ高さの 15%）。
 - **説明書の QR に刷るパスは消さない・変えない:** `/minimum-journey/abyss-blur/support.html`・`/minimum-journey/crew-dual/support.html`・`/minimum-journey/crew-dual/support-en.html`（購入者向け。2026-12-17 に `index.html` から変えた）。箱を買った人はまずここに着くので、専用サイトのセットごとのページへ送る転送ページにする。
   - 送り先: `abyss-blur/support.html` → `https://minimum-journey.pages.dev/abyss-blur/`、`crew-dual/support.html` → `https://minimum-journey.pages.dev/crew-dual/`、`crew-dual/support-en.html` → `https://minimum-journey.pages.dev/en/crew-dual/`。Q&A などへのリンクは専用サイトの側に置く。
@@ -38,8 +42,6 @@ URL: `https://danjiri-concerto.github.io/`
   - 送り先を変えるときは、それぞれの canonical・noscript の refresh・本文のリンク（リンクの文字も）の 3 か所を直す。
 - `/minimum-journey/abyss-blur/index.html`・`/minimum-journey/crew-dual/index.html`・`/minimum-journey/crew-dual/index-en.html` は、買う前の人向けの紹介ページ（2026-12-17）。QR には刷らなくなったが、もう公開しているので消さない。
 - 前の URL `/minimum-journey-abyss/`・`/minimum-journey-blur/`（日英とも）は、`v1/` の下へ送る転送ページ。貼られたリンクがあるので消さない。ナビなどのサイト内リンクは新しい URL に向ける。sitemap には載せない。
-- 旧版の FAQ・エラッタ（`/minimum-journey/faq.html`・`errata.html`・`data/`）は、いまの場所のまま。
-- 発表のとき: 上の表のとおりに日英とも移す → `hreflang`・ナビ・トップページ・`game.html`・拡張のページの「本体が必要です」・FAQ とエラッタの「戻る」・sitemap のリンクを直す → 新版の `noindex` を外す → 新しい入口から旧版（`v1/`）へのリンクを置く（旧版の持ち主も `/minimum-journey/index.html` に来るため）→ `v2/` は転送ページにする。
 - `minimum-journey/data/faq-data.json` は旧版用なので、新版の Q&A で上書きしない。
 
 ### 龍翔蛇尾の転送
@@ -84,12 +86,13 @@ URL: `https://danjiri-concerto.github.io/`
 │   └── i-revolve-therefore-i-am/ # 我廻る用画像
 │
 ├── minimum-journey/
-│   ├── index.html                 # MJゲームページ
+│   ├── index.html                 # MJ の入口（箱ごとのカード）
 │   ├── index-en.html              # 英語版
 │   ├── errata.html / errata-en.html # 誤植訂正（ゲームページから分離）
-│   ├── faq.html                   # MJ FAQ（日本語のみ）
-│   ├── v1/abyss/ v1/blur/         # 旧版の拡張（それぞれ index.html / index-en.html）
-│   └── v2/ abyss-blur/ crew-dual/ # 新版（それぞれ日英。abyss-blur は紹介ページ、ほかは Coming soon）。abyss-blur/support.html・crew-dual/support(-en).html は説明書の QR の転送ページ
+│   ├── faq.html                   # 初版の FAQ（日本語のみ）
+│   ├── v1/ v1/abyss/ v1/blur/     # 旧版の本体と拡張（それぞれ index.html / index-en.html）
+│   ├── v2/                        # 入口への転送ページ
+│   └── abyss-blur/ crew-dual/     # 新版（それぞれ日英。abyss-blur は紹介ページ、crew-dual は Coming soon）。abyss-blur/support.html・crew-dual/support(-en).html は説明書の QR の転送ページ
 │
 ├── minimum-journey-abyss/         # v1/abyss/ への転送ページ（index.html / index-en.html）
 ├── minimum-journey-blur/          # v1/blur/ への転送ページ（同上）
