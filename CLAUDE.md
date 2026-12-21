@@ -32,8 +32,8 @@ URL: `https://danjiri-concerto.github.io/`
 
 - **公式サイト（このサイト）と特設サイト（`https://minimum-journey.pages.dev/`。リポジトリ `../minimum-journey-homepage`）の分け方**（2026-12-21）。同じ内容を両方に書かない。
   - 公式サイト = 買う前の人向け: 新版の紹介（世界観・遊び方の概要・内容物・PV・予約と購入・価格）、イベントのお知らせ、旧版のページ・FAQ・エラッタ、QR の転送（`support.html`）。
-  - 特設サイト = 買った人・遊んでいる人向け: 新版の Q&A・カード一覧・効果アイコンの読み方・優先度・用語・ルールの細目・英語の案内・新版のエラッタ。
-  - 特設サイトのパス（ABYSS & BLUR）: 入口 `/abyss-blur/`・Q&A `/qa/`・カード一覧 `/cards/`・用語とアイコン `/guide/`、英語は `/en/abyss-blur/`・`/en/cards/`。紹介ページからは入口（英語版からは `/en/abyss-blur/`）へリンクする。特設サイトからは `minimum-journey/abyss-blur/index.html`・`index-en.html` と `contact.html`・`contact-en.html` へリンクしているので、これらのパスを変えるときは向こうも直す。
+  - 特設サイト = 買った人・遊んでいる人向け: 新版の Q&A・効果アイコンの読み方・優先度・用語・ルールの細目・英語の案内・新版のエラッタ。
+  - 特設サイトのパス（ABYSS & BLUR）: 入口 `/abyss-blur/`・Q&A `/qa/`・用語とアイコン `/guide/`、英語は `/en/abyss-blur/`（`?c=A151` でカードを 1 枚引ける）。**カード一覧は作らない**（印刷して使われるのを防ぐため。2026-12-21）。紹介ページからは入口（英語版からは `/en/abyss-blur/`）へリンクする。特設サイトからは `minimum-journey/abyss-blur/index.html`・`index-en.html` と `contact.html`・`contact-en.html` へリンクしているので、これらのパスを変えるときは向こうも直す。
 - **CREW & DUAL の内容（説明・絵）は、発表まで書かない。** いまは入口に名前と「Coming soon ...」のカードがあるだけ。ナビ・トップページ・sitemap に載せず、`crew-dual/` には `noindex` を付けておく。発表のときに、ページを書いて `noindex` を外し、入口のカード・ナビ・トップページ・sitemap に足す（日英とも）。
 - 入口の `#bga`（Board Game Arena の公式実装の証明）は、BGA に URL を伝えている可能性があるので、`/minimum-journey/index.html` から動かさない。
 - ABYSS & BLUR の紹介ページ（`body.page-ab`）: 文の元は `../minimum-journey-revision/`（説明書 = `ideas/rulebook/05-text-abyss-blur.md`、箱の裏の言葉 = `ideas/text/13-catchcopy.md`、PV = `ideas/promo/`）。内容物の枚数や人数が変わったら日英とも直す。遊び方の図は、カードの絵（`images/minimum-journey/abyss-blur/card-*.webp`）を HTML で並べたもので、図の中の字は HTML にある。価格と発売日は、決まるまで書かない。PV は `https://youtu.be/O7dW3vgqMj4`（日本語。英語ページにも同じ物を貼り、日本語だと添えてある）。カードの重ね方は PV に合わせてある（右へ幅の 27%・上へ高さの 15%）。
