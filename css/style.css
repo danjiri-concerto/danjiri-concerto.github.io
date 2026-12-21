@@ -2011,6 +2011,10 @@ html[lang='en'] .ab-wrap .ab-catch { font-size: clamp(1.3rem, 2.3vw, 1.75rem); }
 .ab-wrap a.ab-button:hover { background: #7aabff; color: #0a1024; }
 .ab-box { width: 100%; }
 
+/* PV */
+.ab-pv { margin-top: 36px; }
+.ab-pv iframe { display: block; width: 100%; max-width: 880px; aspect-ratio: 16 / 9; height: auto; border: 0; border-radius: 8px; background: #000; }
+
 /* 遊び方: 1 ラウンドの流れ */
 .ab-steps { list-style: none; counter-reset: ab; margin: 20px 0 0; padding: 0; }
 .ab-step {
@@ -2048,17 +2052,18 @@ html[lang='en'] .ab-wrap .ab-catch { font-size: clamp(1.3rem, 2.3vw, 1.75rem); }
 .ab-call-draw { background: var(--ab-blue); color: #0a1024; }
 .ab-call-stop { background: rgba(240,236,223,0.16); color: var(--ab-cream); }
 .ab-call-fail { background: var(--ab-red); color: #1a0705; }
-/* 準備場: 引いたカードを、前のカードの右上に重ねる */
-.ab-rig { position: relative; aspect-ratio: 1 / 1.62; }
-.ab-rig-2 { aspect-ratio: 1 / 1.13; }
-.ab-rig-1 { aspect-ratio: 1 / 1; }
-.ab-rig > img { position: absolute; width: 70%; border-radius: 5%; box-shadow: 0 0 0 1px rgba(240,236,223,0.55), 0 6px 14px rgba(0,0,0,0.5); }
-.ab-rig > img:nth-child(1) { left: 0; top: 100%; transform: translateY(-100%); }
-.ab-rig > img:nth-child(2) { left: 14%; top: 100%; transform: translateY(-115%); }
-.ab-rig > img:nth-child(3) { left: 28%; top: 100%; transform: translateY(-130%); }
-.ab-burst { position: absolute; left: 34%; top: -4%; width: 66%; transform: rotate(90deg); border-radius: 5%; box-shadow: 0 0 0 3px var(--ab-red), 0 0 26px 4px rgba(224,83,63,0.7); }
+/* 準備場: 引いたカードを、前のカードの右上に重ねる。ずらす量は PV と同じ
+   （右へカードの幅の 27%・上へ高さの 15%。左の数字の列がいつも見える）。下の端は 4 人でそろえる */
+.ab-rig { --card: 56%; --dx: 15.1%; --dy: 15%; position: relative; aspect-ratio: 1 / var(--rig, 0.9); }
+.ab-table.has-fail { --rig: 1.018; }
+.ab-rig > img { position: absolute; top: 100%; width: var(--card); border-radius: 5%; box-shadow: 0 0 0 1px rgba(240,236,223,0.55), 0 6px 14px rgba(0,0,0,0.5); }
+.ab-rig > img:nth-child(1) { left: 0; transform: translateY(-100%); }
+.ab-rig > img:nth-child(2) { left: var(--dx); transform: translateY(calc(-100% - var(--dy))); }
+.ab-rig > img:nth-child(3) { left: calc(var(--dx) * 2); transform: translateY(calc(-100% - var(--dy) * 2)); }
+.ab-gain .ab-rig { --card: 64%; --dx: 17.3%; --rig: 1.164; }
+.ab-burst { position: absolute; left: 37%; top: -10.8%; width: var(--card); transform: rotate(90deg); border-radius: 5%; box-shadow: 0 0 0 3px var(--ab-red), 0 0 26px 4px rgba(224,83,63,0.7); }
 .ab-burst img { width: 100%; border-radius: 5%; }
-.ab-badge { position: absolute; right: -6%; bottom: 10%; padding: 2px 10px; border-radius: 4px; background: var(--ab-red); color: #1a0705; font-family: 'M PLUS 2', var(--font); font-weight: 800; font-size: 0.95rem; }
+.ab-badge { position: absolute; right: -4%; bottom: 6%; padding: 2px 10px; border-radius: 4px; background: var(--ab-red); color: #1a0705; font-family: 'M PLUS 2', var(--font); font-weight: 800; font-size: 0.95rem; }
 .ab-wrap .ab-output { grid-column: 1 / -1; margin: 0; text-align: right; font-family: 'M PLUS 2', var(--font); font-weight: 700; color: var(--ab-cream); }
 .ab-output s { margin-left: 0.3em; font-size: 1.5rem; opacity: 0.6; }
 .ab-output b { margin-left: 0.3em; font-size: 2rem; }
