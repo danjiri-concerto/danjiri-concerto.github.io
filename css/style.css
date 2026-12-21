@@ -1972,7 +1972,8 @@ html[lang='en'] .ab-wrap .ab-catch { font-size: clamp(1.3rem, 2.3vw, 1.75rem); }
   text-decoration: none;
 }
 .ab-wrap a.ab-button:hover { background: #7aabff; color: #0a1024; }
-.ab-box { width: 100%; }
+/* 絵のまわりに、箱の光（白いぼかし）が収まる余白がある。余白の分を打ち消して、箱とカードを列の幅にそろえる */
+.ab-wrap .ab-box { width: 111.105%; max-width: none; margin: -7.598% 0 -7.598% -7.598%; }
 
 /* MINIMUM JOURNEY の入口 (/minimum-journey/index.html): 箱ごとのカード */
 body.page-ab #hero-ab.ab-entry-hero { padding: 72px 0 96px; }
@@ -1993,7 +1994,7 @@ body.page-ab #hero-ab.ab-entry-hero { padding: 72px 0 96px; }
   transition: border-color var(--ease);
 }
 .ab-wrap .ab-boxcard:hover { border-color: var(--ab-blue); color: inherit; }
-.ab-boxcard > img { width: 100%; height: 100%; max-height: 420px; padding: 24px; box-sizing: border-box; object-fit: contain; background: url('/images/minimum-journey/abyss-blur/bg-pc.webp') center / cover; }
+.ab-boxcard > img { width: 100%; height: 100%; max-height: 420px; object-fit: contain; background: url('/images/minimum-journey/abyss-blur/bg-pc.webp') center / cover; }
 .ab-boxcard > div { padding: 28px 32px 30px 0; }
 .ab-wrap .ab-boxcard-tag { margin-top: 8px; font-family: 'M PLUS 2', var(--font); font-weight: 700; color: var(--ab-cream); }
 .ab-wrap .ab-boxcard-go { margin-top: 24px; color: #9dc0ff; font-weight: 700; text-decoration: underline; text-underline-offset: 0.2em; }
