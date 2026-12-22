@@ -1990,7 +1990,6 @@ body.page-ab #hero-ab.ab-entry-hero { padding: 72px 0 96px; }
 .ab-boxcard > div { padding: 28px 32px 30px 0; }
 .ab-wrap .ab-boxcard-tag { margin-top: 8px; font-family: 'M PLUS 2', var(--font); font-weight: 700; color: var(--ab-cream); }
 .ab-wrap .ab-boxcard-go { margin-top: 24px; color: #9dc0ff; font-weight: 700; text-decoration: underline; text-underline-offset: 0.2em; }
-.ab-links { margin: 18px 0 0; padding-left: 1.2em; text-align: left; line-height: 2; }
 
 /* PV */
 .ab-pv { margin-top: 36px; }
@@ -2222,3 +2221,46 @@ body.page-ab .cd-box h3 { margin-top: 12px; padding-top: 16px; border-top: 4px s
   .cd-boxes { grid-template-columns: 1fr; gap: 48px; }
   .cd-box > img { width: min(74%, 290px); }
 }
+
+/* =====================================================
+   本文のリンクのボタン（スマホで押しやすいように）
+   文の中のリンクは文字に戻し、段落の下に .link-btns の行を置いて並べる。
+   色は各ページのリンクの色（currentColor）をそのまま使う。
+   ===================================================== */
+.link-btns {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px 12px;
+}
+.ab-wrap .link-btns { justify-content: flex-start; }
+.game-group-note.link-btns { justify-content: flex-end; }
+a.link-btn, .ab-wrap a.link-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 8px 18px;
+  border: 1.5px solid currentColor;
+  border-radius: 6px;
+  font-weight: 700;
+  line-height: 1.4;
+  text-align: center;
+  text-decoration: none;
+  transition: background-color var(--ease), color var(--ease);
+}
+a.link-btn:hover, .ab-wrap a.link-btn:hover {
+  text-decoration: none;
+  background: color-mix(in srgb, currentColor 14%, transparent);
+}
+a.link-btn:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+/* ヒーローの「遊び方を見る」の横: 塗りのボタンと高さをそろえる */
+.ab-wrap .ab-actions a.link-btn { padding: 10.5px 24px; line-height: inherit; }
+/* 「※ 本拡張のプレイには…」の枠 */
+.base-game-note p { margin: 0; }
+.base-game-note .link-btns { margin-top: 12px; }
+/* リンクの一覧（説明つき） */
+.link-list { display: grid; justify-items: center; gap: 16px; margin: 16px 0 0; padding: 0; list-style: none; }
+.link-list li { display: grid; justify-items: center; gap: 6px; margin: 0; }
+.link-list li > span { font-size: 0.9rem; }

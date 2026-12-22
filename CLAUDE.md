@@ -178,6 +178,7 @@ URL: `https://danjiri-concerto.github.io/`
 - Google Fonts `Noto Sans JP` を `@import` で読み込み
 - `clamp()` でレスポンシブな文字サイズを実現
 - モバイルブレークポイントは `@media (max-width: 768px)`
+- **本文のリンクはボタンにする**（スマホで押しやすいように。2026-12-22）。文の中のリンクは文字に戻し、段落の下に `<p class="link-btns">` を置いて `<a class="link-btn">` を並べる。「通販（日本国内）」のような見出しの横に置くときは `<p class="link-btns"><span>見出し</span><a class="link-btn">…</a></p>`。色は各ページのリンクの色を使う。例外: `#bga` の段落（BGA の証明なので文を変えない）、目次（`.toc`）、ゲームや箱のカード、ナビ・フッター。
 
 ### セクション ID の命名規則
 
