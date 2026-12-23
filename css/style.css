@@ -935,7 +935,7 @@ footer p:last-child { margin-bottom: 0; }
    Hamburger Button
    ===================================================== */
 .hamburger {
-  display: none; /* PC では非表示 */
+  display: flex; /* navbar-mobile にだけある。スマホの横向き（768px 超）でも出す */
   flex-direction: column;
   justify-content: space-between;
   width: 28px;
@@ -972,14 +972,17 @@ footer p:last-child { margin-bottom: 0; }
 .mobile-nav {
   display: block;
   max-height: 0;
+  visibility: hidden; /* 閉じている間は、キー操作と読み上げの対象から外す */
   overflow: hidden;
-  transition: max-height 0.35s ease;
+  transition: max-height 0.35s ease, visibility 0.35s;
   background: var(--color-dark-soft);
   border-top: 1px solid rgba(255,255,255,0.06);
 }
 .mobile-nav.is-open {
-  max-height: 500px;
+  max-height: 800px;
+  visibility: visible;
 }
+.mobile-nav ul { display: block; } /* nav ul の横並びを打ち消す */
 .mobile-nav > ul {
   list-style: none;
   padding: 8px 0 16px;
@@ -1014,7 +1017,7 @@ footer p:last-child { margin-bottom: 0; }
   padding: 0;
   margin: 0;
 }
-.mobile-nav-sub li a {
+.mobile-nav .mobile-nav-sub li a { /* ページごとのリンクの色に負けないよう、詳しく書く */
   display: block;
   padding: 12px 24px 12px 40px;
   color: rgba(255,255,255,0.72);
@@ -1023,7 +1026,7 @@ footer p:last-child { margin-bottom: 0; }
   border-bottom: 1px solid rgba(255,255,255,0.04);
   transition: background var(--ease);
 }
-.mobile-nav-sub li a:hover {
+.mobile-nav .mobile-nav-sub li a:hover {
   background: rgba(255,255,255,0.07);
   text-decoration: none;
   color: #fff;
@@ -1249,16 +1252,6 @@ body.page-abyss .question, body.page-blur .question { color: #fff; }
     height: auto;
     padding: 14px 20px;
     gap: 0;
-  }
-
-  /* ハンバーガーボタンをモバイルで表示 */
-  .hamburger {
-    display: flex;
-  }
-
-  /* PC用ナビはモバイルでは非表示（mobile navが代替）*/
-  header > .header-container + nav {
-    display: none;
   }
 
   /* YouTube */
