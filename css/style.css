@@ -1991,6 +1991,22 @@ body.page-ab #hero-ab.ab-entry-hero { padding: 72px 0 96px; }
 .ab-wrap .ab-boxcard-tag { margin-top: 8px; font-family: 'M PLUS 2', var(--font); font-weight: 700; color: var(--ab-cream); }
 .ab-wrap .ab-boxcard-go { margin-top: 24px; color: #9dc0ff; font-weight: 700; text-decoration: underline; text-underline-offset: 0.2em; }
 
+/* 試遊の案内 (#trial): 左にカードの絵 4 枚、右に文とボタン。枠は入口の箱カードと同じ */
+.ab-trial {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 36px;
+  align-items: center;
+  border: 1px solid var(--ab-line);
+  border-radius: 10px;
+  overflow: hidden;
+  background: #121a33;
+}
+.ab-trial-art { display: grid; grid-template-columns: 1fr 1fr; gap: 3px; }
+.ab-trial-art img { width: 100%; }
+.ab-trial-text { padding: 28px 32px 30px 0; }
+.ab-trial-text p { text-wrap: pretty; }
+
 /* PV */
 .ab-pv { margin-top: 36px; }
 .ab-pv iframe { display: block; width: 100%; max-width: 880px; aspect-ratio: 16 / 9; height: auto; border: 0; border-radius: 8px; background: #000; }
@@ -2110,6 +2126,13 @@ body.page-ab #reservation { background: #121a33; }
   body.page-ab #hero-ab.ab-entry-hero { padding: 48px 0 64px; }
   .ab-wrap .ab-boxcard { grid-template-columns: 1fr; }
   .ab-boxcard > div { padding: 22px 20px 26px; }
+  .ab-trial { grid-template-columns: 1fr; }
+  .ab-trial-text { padding: 22px 20px 26px; }
+}
+/* 先頭のボタン 3 つが 1 行に入らない幅では、同じ幅で縦に並べる */
+@media (max-width: 640px) {
+  .ab-hero .ab-actions { display: grid; justify-content: start; }
+  .ab-hero .ab-actions a { text-align: center; }
 }
 
 /* =====================================================
