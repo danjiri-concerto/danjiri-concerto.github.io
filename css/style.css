@@ -2234,7 +2234,7 @@ body.page-ab .cd-box h3 { margin-top: 12px; padding-top: 16px; border-top: 4px s
   justify-content: center;
   gap: 10px 12px;
 }
-.ab-wrap .link-btns { justify-content: flex-start; }
+.ab-wrap .link-btns { justify-content: flex-start; max-width: none; }
 .game-group-note.link-btns { justify-content: flex-end; }
 a.link-btn, .ab-wrap a.link-btn {
   display: inline-flex;
