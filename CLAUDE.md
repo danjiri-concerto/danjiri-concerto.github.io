@@ -115,7 +115,8 @@ PROJECT EDGEWORTH・我廻る（`#bga` の下）と、MINIMUM JOURNEY 第二版�
 │   ├── logos/
 │   │   ├── danjiri-concerto/      # 団体ロゴ（103 巴太鼓）。元データは ../danjiri-concerto-logo/concepts/103-tomoe-ring-wa
 │   │   │   ├── lockup-dark.png    # トップページの先頭（横組み・暗い背景用）
-│   │   │   ├── mark-dark-160.png  # ヘッダーのアイコン
+│   │   │   ├── lockup-dark-nav.webp # ナビのロゴ（lockup-dark.png の余白を切った物。日英共通）
+│   │   │   ├── mark-dark-160.png  # 前のナビのアイコン（未使用）
 │   │   │   └── mark-*.png / lockup-*.png / *.svg  # その他の書き出し（SVG は文字がフォント依存なのでサイトでは PNG を使う）
 │   │   ├── flags/                 # 言語切り替えの丸い国旗（en.svg・ja.svg）
 │   │   ├── favicon-192.png / favicon-48.png / apple-touch-icon.png  # mark-on-black から作ったファビコン

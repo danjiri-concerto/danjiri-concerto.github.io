@@ -134,7 +134,6 @@ header a.lang-flag { display: block; flex-shrink: 0; padding: 8px; margin: -2px 
   box-shadow: 0 0 0 1.5px rgba(255,255,255,0.55);
   transition: box-shadow var(--ease);
 }
-@media (max-width: 360px) { header h1 { font-size: 1.1rem; } } /* 旗と三本線が収まるように */
 .lang-flag:hover img { box-shadow: 0 0 0 2.5px #fff; }
 .lang-flag:focus-visible { outline: 2px solid #fff; outline-offset: -2px; }
 
@@ -1611,20 +1610,10 @@ body.page-mj .errata-group h4 {
 /* =====================================================
    ロゴ（103 巴太鼓・ダーク版）
    ===================================================== */
-.site-logo {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-}
-.site-logo img {
-  width: 40px;
-  height: 40px;
-  display: block;
-}
-
-@media (max-width: 768px) {
-  .site-logo img { width: 34px; height: 34px; }
-}
+.site-lockup { display: block; }
+.site-lockup img { display: block; width: auto; height: 44px; } /* 団体名付きのロゴ 1 枚。印と字の高さは絵の中でそろっている */
+@media (max-width: 768px) { .site-lockup img { height: 42px; } }
+@media (max-width: 360px) { .site-lockup img { height: 38px; } } /* 旗と三本線が収まるように */
 
 /* =====================================================
    龍翔蛇尾 ページテーマ (body.page-ryusho)
