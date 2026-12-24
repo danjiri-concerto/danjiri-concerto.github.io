@@ -2207,7 +2207,7 @@ html[lang='en'] .page-pe .ab-wrap .ab-catch { font-weight: 700; font-size: clamp
 /* 3 つのアクションの図 */
 body.page-ab h2.pe-next { margin-top: 96px; }
 .pe-leo-more { margin-top: 56px; }
-.ab-wrap .pe-credits { margin-top: 48px; }
+.ab-wrap .ab-credits { margin-top: 48px; }
 .pe-stack { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4%; align-items: end; }
 .ab-wrap .pe-stack img { width: 100%; }
 .pe-launch { position: relative; }
@@ -2280,10 +2280,10 @@ body.page-ab .pe-buy h3 { margin-top: 36px; }
 .pe-events { display: flex; flex-wrap: wrap; gap: 18px 48px; margin: 14px 0 0; line-height: 1.8; }
 .pe-events dt { color: var(--ab-cream); font-weight: 700; }
 .pe-events dd { margin: 0; }
-.pe-credits > div { display: grid; grid-template-columns: 11em 1fr; gap: 4px 20px; padding: 10px 0; border-bottom: 1px solid var(--ab-line); line-height: 1.8; }
-.pe-credits dt { color: var(--ab-cream); font-weight: 700; }
-.pe-credits dd { margin: 0; }
-.ab-wrap .pe-credits-note { margin-top: 14px; font-size: 0.88rem; line-height: 1.8; }
+.ab-credits > div { display: grid; grid-template-columns: 11em 1fr; gap: 4px 20px; padding: 10px 0; border-bottom: 1px solid var(--ab-line); line-height: 1.8; }
+.ab-credits dt { color: var(--ab-cream); font-weight: 700; }
+.ab-credits dd { margin: 0; }
+.ab-wrap .ab-credits-note { margin-top: 14px; font-size: 0.88rem; line-height: 1.8; }
 
 @media (max-width: 768px) {
   body.page-ab #hero-pe { padding: 28px 0 0; }
@@ -2316,7 +2316,7 @@ body.page-ab .pe-buy h3 { margin-top: 36px; }
   .pe-kit img { max-height: 80px; }
   .pe-buy { grid-template-columns: 1fr; }
   .pe-buy > img { width: 210px; }
-  .pe-credits > div { grid-template-columns: 1fr; }
+  .ab-credits > div { grid-template-columns: 1fr; }
 }
 
 /* =====================================================
