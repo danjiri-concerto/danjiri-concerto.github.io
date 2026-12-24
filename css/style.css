@@ -2216,6 +2216,7 @@ p.cd-lead, .ab-wrap p.cd-lead { font-family: 'M PLUS 2', var(--font); font-weigh
 .cd-box > img { width: min(100%, 330px); margin: 0 auto; }
 body.page-ab .cd-box h3 { margin-top: 12px; padding-top: 16px; border-top: 4px solid var(--k); color: var(--k); }
 .ab-wrap .cd-box p { margin-top: 8px; }
+.ab-wrap .cd-box .link-btns { margin-top: 20px; }
 
 @media (max-width: 1000px) {
   .cd-table-fail { --w: 32; --s: 14; }
