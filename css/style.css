@@ -400,9 +400,6 @@ nav a:hover {
 /* =====================================================
    Game Cards (homepage)
    ===================================================== */
-.game-group {
-  margin-bottom: 48px;
-}
 
 #games .game-item {
   width: 100%;
@@ -523,93 +520,9 @@ nav a:hover {
   margin: 0;
 }
 
-.expansion-specs {
-  list-style: none;
-  padding: 0;
-  margin: 4px 0 0;
-  display: flex;
-  gap: 10px;
-  flex-wrap: wrap;
-}
-.expansion-specs li {
-  font-size: 0.78rem;
-  color: var(--color-muted);
-  background: var(--color-bg);
-  border: 1px solid #ddd;
-  border-radius: 20px;
-  padding: 2px 10px;
-  white-space: nowrap;
-}
-
 /* =====================================================
    Game Cards（メインゲーム用カード）
    ===================================================== */
-.game-card {
-  display: flex;
-  flex-direction: column;
-  background: var(--color-card);
-  border-radius: var(--radius);
-  overflow: hidden;
-  box-shadow: var(--shadow-md);
-  border: 1px solid #e4e4ec;
-  text-decoration: none;
-  color: var(--color-text);
-  transition: transform var(--ease), box-shadow var(--ease);
-}
-.game-card:hover {
-  transform: translateY(-4px);
-  box-shadow: var(--shadow-lg);
-  text-decoration: none;
-  color: var(--color-text);
-}
-#games > .content-container > .game-card {
-  margin-bottom: 32px;
-}
-.game-group .game-card + .game-card { margin-top: 32px; }
-.game-group-note { margin: 14px 0 0; font-size: 0.95rem; text-align: right; }
-.game-card-img {
-  position: relative;
-  width: 100%;
-  padding-bottom: 50%;
-  overflow: hidden;
-  background: #111;
-  flex-shrink: 0;
-}
-.game-card-img img {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
-}
-.game-card-body {
-  padding: 20px 24px 24px;
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-}
-.game-card h3 {
-  font-size: 1.3rem;
-  font-weight: 700;
-  color: var(--color-dark);
-  line-height: 1.3;
-  margin: 0;
-}
-.game-card-tagline {
-  font-size: 0.92rem;
-  color: var(--color-accent);
-  font-weight: 600;
-  font-style: italic;
-  margin: 0;
-}
-.game-card-desc {
-  font-size: 0.9rem;
-  color: #555;
-  line-height: 1.65;
-  margin: 0;
-}
 
 .hero-container {
   padding: 72px 24px;
@@ -1036,13 +949,12 @@ footer p:last-child { margin-bottom: 0; }
 }
 
 /* =====================================================
-   Game Page Theme  (body.page-mj / page-revolve / page-abyss / page-blur)
+   Game Page Theme  (body.page-mj / page-abyss / page-blur)
    背景画像をページ全体に敷き、コンテンツを半透明カードで乗せる
    ===================================================== */
 
 /* ── 共通: 固定背景（parallax） ── */
 body.page-mj,
-body.page-revolve,
 body.page-abyss,
 body.page-blur {
   background-size: cover;
@@ -1056,10 +968,6 @@ body.page-mj {
   background-image: url('/images/minimum-journey/background/bg_pc.png');
   background-color: #04081c;
 }
-body.page-revolve {
-  background-image: url('/images/i-revolve-therefore-i-am/background/bg_pc.png');
-  background-color: #080414;
-}
 body.page-abyss {
   background-image: url('/images/minimum-journey/background/bg_abyss_pc.png');
   background-color: #020408;
@@ -1071,7 +979,6 @@ body.page-blur {
 
 /* ── ヒーローは body の背景を透過して見せる ── */
 body.page-mj #hero-mj.page-hero,
-body.page-revolve #hero-revolve.page-hero,
 body.page-abyss #hero-abyss.page-hero,
 body.page-blur #hero-blur.page-hero {
   background-image: none;
@@ -1080,36 +987,35 @@ body.page-blur #hero-blur.page-hero {
 
 /* ── テキスト色（全ダークゲームページ共通） ── */
 body.page-mj h2, body.page-mj h3,
-body.page-revolve h2, body.page-revolve h3,
 body.page-abyss h2, body.page-abyss h3,
 body.page-blur h2, body.page-blur h3 {
   color: #fff;
 }
-body.page-mj h2::after, body.page-revolve h2::after,
+body.page-mj h2::after,
 body.page-abyss h2::after, body.page-blur h2::after {
   background: rgba(255,255,255,0.3);
 }
-body.page-mj h3, body.page-revolve h3,
+body.page-mj h3,
 body.page-abyss h3, body.page-blur h3 {
   color: rgba(255,255,255,0.78);
 }
-body.page-mj p, body.page-revolve p,
+body.page-mj p,
 body.page-abyss p, body.page-blur p {
   color: rgba(255,255,255,0.82);
 }
 
 /* ── リンク色（暗背景用） ── */
-body.page-mj a, body.page-revolve a,
+body.page-mj a,
 body.page-abyss a, body.page-blur a {
   color: #8fb4ff;
 }
-body.page-mj a:hover, body.page-revolve a:hover,
+body.page-mj a:hover,
 body.page-abyss a:hover, body.page-blur a:hover {
   color: #b8ccff;
 }
 
 /* ── コンテンツカード ── */
-body.page-mj .content-container, body.page-revolve .content-container,
+body.page-mj .content-container,
 body.page-abyss .content-container, body.page-blur .content-container {
   background: rgba(0,0,0,0.55);
   border-radius: var(--radius);
@@ -1119,21 +1025,21 @@ body.page-abyss .content-container, body.page-blur .content-container {
 }
 
 /* ── TOC ── */
-body.page-mj .toc, body.page-revolve .toc,
+body.page-mj .toc,
 body.page-abyss .toc, body.page-blur .toc {
   background: rgba(0,0,0,0.65);
   border-bottom-color: rgba(255,255,255,0.12);
 }
 
 /* ── ストーリーボックス ── */
-body.page-mj .rounded-box, body.page-revolve .rounded-box,
+body.page-mj .rounded-box,
 body.page-abyss .rounded-box, body.page-blur .rounded-box {
   background: rgba(255,255,255,0.04);
   border-left-color: var(--color-accent);
 }
 
 /* ── リストボックス ── */
-body.page-mj .rounded-box-text, body.page-revolve .rounded-box-text,
+body.page-mj .rounded-box-text,
 body.page-abyss .rounded-box-text, body.page-blur .rounded-box-text {
   background: rgba(255,255,255,0.07);
   border-color: rgba(255,255,255,0.18);
@@ -1141,26 +1047,26 @@ body.page-abyss .rounded-box-text, body.page-blur .rounded-box-text {
 }
 
 /* ── テーブル ── */
-body.page-mj table, body.page-revolve table,
+body.page-mj table,
 body.page-abyss table, body.page-blur table { background: transparent; }
-body.page-mj th, body.page-revolve th,
+body.page-mj th,
 body.page-abyss th, body.page-blur th {
   background: rgba(255,255,255,0.1);
   color: #fff;
   border-color: rgba(255,255,255,0.12);
 }
-body.page-mj td, body.page-revolve td,
+body.page-mj td,
 body.page-abyss td, body.page-blur td {
   color: rgba(255,255,255,0.82);
   border-color: rgba(255,255,255,0.08);
 }
-body.page-mj tr:hover, body.page-revolve tr:hover,
+body.page-mj tr:hover,
 body.page-abyss tr:hover, body.page-blur tr:hover {
   background-color: rgba(255,255,255,0.05);
 }
 
 /* ── トグルコンテンツ ── */
-body.page-mj .toggle-content, body.page-revolve .toggle-content,
+body.page-mj .toggle-content,
 body.page-abyss .toggle-content, body.page-blur .toggle-content {
   background: rgba(255,255,255,0.05);
   border-color: rgba(255,255,255,0.1);
@@ -1168,18 +1074,18 @@ body.page-abyss .toggle-content, body.page-blur .toggle-content {
 }
 
 /* ── FAQ カード ── */
-body.page-mj .faq-item, body.page-revolve .faq-item,
+body.page-mj .faq-item,
 body.page-abyss .faq-item, body.page-blur .faq-item {
   background: rgba(255,255,255,0.06);
   border-color: rgba(255,255,255,0.1);
   color: rgba(255,255,255,0.85);
 }
-body.page-mj .faq-item:hover, body.page-revolve .faq-item:hover,
+body.page-mj .faq-item:hover,
 body.page-abyss .faq-item:hover, body.page-blur .faq-item:hover {
   background: rgba(255,255,255,0.1);
   box-shadow: 0 4px 20px rgba(0,0,0,0.3);
 }
-body.page-mj .question, body.page-revolve .question,
+body.page-mj .question,
 body.page-abyss .question, body.page-blur .question { color: #fff; }
 
 /* =====================================================
@@ -1306,10 +1212,6 @@ body.page-abyss .question, body.page-blur .question { color: #fff; }
     background-image: url('/images/minimum-journey/background/bg_mobile.png');
     background-attachment: scroll;
   }
-  body.page-revolve {
-    background-image: url('/images/i-revolve-therefore-i-am/background/bg_mobile.png');
-    background-attachment: scroll;
-  }
   body.page-abyss {
     background-image: url('/images/minimum-journey/background/bg_abyss_mobile.png');
     background-attachment: scroll;
@@ -1324,8 +1226,7 @@ body.page-abyss .question, body.page-blur .question { color: #fff; }
   }
 
   /* モバイルのコンテンツカード余白を詰める */
-  body.page-mj .content-container,
-  body.page-revolve .content-container {
+  body.page-mj .content-container {
     padding: 32px 16px;
     border-radius: 10px;
   }
@@ -1337,8 +1238,7 @@ body.page-abyss .question, body.page-blur .question { color: #fff; }
   }
 
   /* ゲームカード: ホバーエフェクト無効（タッチ端末） */
-  #games .game-item:hover,
-  .game-card:hover {
+  #games .game-item:hover {
     transform: none;
     box-shadow: var(--shadow-md);
   }
@@ -1468,86 +1368,9 @@ body.page-edgeworth .faq-item:hover {
 body.page-edgeworth .question { color: #fff; }
 body.page-edgeworth strong { color: #fff; }
 
-/* 動画埋め込み */
-.video-embed {
-  position: relative;
-  width: 100%;
-  aspect-ratio: 16 / 9;
-  margin: 20px 0 0;
-  border-radius: 10px;
-  overflow: hidden;
-  box-shadow: var(--shadow-md);
-  background: #000;
-}
-.video-embed-vertical {
-  aspect-ratio: 9 / 16;
-  max-width: 340px;
-  margin-left: auto;
-  margin-right: auto;
-}
-.video-embed iframe {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  border: 0;
-}
-
-/* ルール解説スライド */
-.rule-steps {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 20px;
-  margin: 20px 0 0;
-}
-.rule-steps-2 {
-  grid-template-columns: repeat(2, 1fr);
-}
-.rule-figure {
-  margin: 20px 0 0;
-}
-.rule-steps .rule-figure {
-  margin: 0;
-}
-.rule-figure img {
-  width: 100%;
-  height: auto;
-  border-radius: 10px;
-  box-shadow: var(--shadow-md);
-  display: block;
-}
-.rule-figure figcaption {
-  margin-top: 12px;
-  font-size: 0.9rem;
-  line-height: 1.8;
-  color: var(--color-text);
-}
-body.page-edgeworth .rule-figure figcaption {
-  color: rgba(255,255,255,0.75);
-}
-.rule-figure figcaption strong {
-  display: block;
-  margin-bottom: 4px;
-  font-weight: 500;
-}
-
-/* 全体像などの単体画像 */
-.game-shot {
-  margin: 24px 0 0;
-}
-.game-shot img {
-  width: 100%;
-  height: auto;
-  border-radius: 10px;
-  box-shadow: var(--shadow-md);
-}
 
 @media (max-width: 768px) {
   #hero-edgeworth.page-hero { min-height: 90vh; }
-  .rule-steps,
-  .rule-steps-2 {
-    grid-template-columns: 1fr;
-  }
   body.page-edgeworth { background-attachment: scroll; }
   body.page-edgeworth .content-container {
     padding: 32px 16px;
@@ -1784,28 +1607,8 @@ body.page-mj .errata-group h4 {
   display: block;
 }
 
-/* トップページのバナー：横組みロゴを暗い背景に置く */
-#hero.hero-brand {
-  background-image: radial-gradient(ellipse at center, #2d2d3f 0%, var(--color-dark) 55%, #14141e 100%);
-  padding: 64px 24px 72px;
-}
-#hero.hero-brand::after { display: none; }
-#hero.hero-brand h2::after { display: none; }
-#hero.hero-brand h2 { display: block; margin-bottom: 8px; }
-.hero-lockup {
-  display: block;
-  width: min(760px, 100%);
-  height: auto;
-  margin: 0 auto;
-}
-#hero.hero-brand p {
-  color: #F5EEE1;
-  letter-spacing: 0.12em;
-  margin-top: 0;
-}
 @media (max-width: 768px) {
   .site-logo img { width: 34px; height: 34px; }
-  #hero.hero-brand { padding: 40px 16px 48px; }
 }
 
 /* =====================================================
@@ -1907,6 +1710,8 @@ body.page-ab {
   --ab-abyss: #d9935a;
   --ab-blur: #f5c518;
   --ab-line: rgba(240,236,223,0.2);
+  --ab-link: #9dc0ff;
+  --ab-display: 'M PLUS 2', var(--font);   /* 見出し・数字の字 */
   background: var(--ab-navy);
   color: rgba(240,236,223,0.86);
 }
@@ -1916,7 +1721,7 @@ body.page-ab h2, body.page-ab h3 {
   display: block;
   width: auto;
   margin: 0;
-  font-family: 'M PLUS 2', var(--font);
+  font-family: var(--ab-display);
   font-weight: 800;
   color: var(--ab-cream);
   text-align: left;
@@ -1926,7 +1731,7 @@ body.page-ab h2 { font-size: clamp(1.5rem, 3.4vw, 2.3rem); line-height: 1.4; let
 body.page-ab h2::after { display: none; }
 body.page-ab h3 { font-size: clamp(1.15rem, 2.2vw, 1.4rem); line-height: 1.45; }
 .ab-wrap p { margin: 16px 0 0; line-height: 1.9; text-align: left; }
-.ab-wrap a { color: #9dc0ff; text-decoration: underline; text-underline-offset: 0.2em; }
+.ab-wrap a { color: var(--ab-link); text-decoration: underline; text-underline-offset: 0.2em; }
 .ab-wrap a:hover { color: #fff; }
 .ab-wrap a:focus-visible { outline: 2px solid var(--ab-cream); outline-offset: 3px; }
 .ab-wrap img { display: block; height: auto; }
@@ -1939,17 +1744,17 @@ body.page-ab #hero-ab { padding: 56px 0 88px; }
 .ab-hero h2 img { width: 100%; max-width: 440px; }
 .ab-wrap .ab-catch {
   margin-top: 28px;
-  font-family: 'M PLUS 2', var(--font);
+  font-family: var(--ab-display);
   font-weight: 800;
   font-size: clamp(1.6rem, 3.3vw, 2.5rem);
   line-height: 1.35;
   color: var(--ab-cream);
 }
 html[lang='en'] .ab-wrap .ab-catch { font-size: clamp(1.3rem, 2.3vw, 1.75rem); }
-.ab-wrap .ab-genre { margin-top: 10px; font-family: 'M PLUS 2', var(--font); font-weight: 700; font-size: 1.05rem; color: var(--ab-cream); }
+.ab-wrap .ab-genre { margin-top: 10px; font-family: var(--ab-display); font-weight: 700; font-size: 1.05rem; color: var(--ab-cream); }
 .ab-facts { display: flex; flex-wrap: wrap; gap: 8px 28px; margin: 24px 0 0; }
 .ab-facts dt { font-size: 0.8rem; color: rgba(240,236,223,0.72); }
-.ab-facts dd { margin: 0; font-family: 'M PLUS 2', var(--font); font-weight: 700; font-size: 1.1rem; color: var(--ab-cream); }
+.ab-facts dd { margin: 0; font-family: var(--ab-display); font-weight: 700; font-size: 1.1rem; color: var(--ab-cream); }
 .ab-wrap .ab-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 24px; margin-top: 30px; }
 .ab-wrap a.ab-button {
   padding: 12px 26px;
@@ -1984,8 +1789,8 @@ body.page-ab #hero-ab.ab-entry-hero { padding: 72px 0 96px; }
 .ab-wrap .ab-boxcard:hover { border-color: var(--ab-blue); color: inherit; }
 .ab-boxcard > img { width: 100%; height: 100%; max-height: 420px; object-fit: contain; background: url('/images/minimum-journey/abyss-blur/bg-pc.webp') center / cover; }
 .ab-boxcard > div { padding: 28px 32px 30px 0; }
-.ab-wrap .ab-boxcard-tag { margin-top: 8px; font-family: 'M PLUS 2', var(--font); font-weight: 700; color: var(--ab-cream); }
-.ab-wrap .ab-boxcard-go { margin-top: 24px; color: #9dc0ff; font-weight: 700; text-decoration: underline; text-underline-offset: 0.2em; }
+.ab-wrap .ab-boxcard-tag { margin-top: 8px; font-family: var(--ab-display); font-weight: 700; color: var(--ab-cream); }
+.ab-wrap .ab-boxcard-go { margin-top: 24px; color: var(--ab-link); font-weight: 700; text-decoration: underline; text-underline-offset: 0.2em; }
 
 /* 試遊の案内 (#trial): 左にカードの絵 4 枚、右に文とボタン。枠は入口の箱カードと同じ */
 .ab-trial {
@@ -2035,7 +1840,7 @@ body.page-ab #hero-ab.ab-entry-hero { padding: 72px 0 96px; }
   margin: 0 0 14px;
   padding: 3px 4px;
   border-radius: 4px;
-  font-family: 'M PLUS 2', var(--font);
+  font-family: var(--ab-display);
   font-weight: 800;
   font-size: clamp(0.78rem, 1.4vw, 0.95rem);
   line-height: 1.6;
@@ -2055,13 +1860,13 @@ body.page-ab #hero-ab.ab-entry-hero { padding: 72px 0 96px; }
 .ab-gain .ab-rig { --card: 64%; --dx: 17.3%; --rig: 1.164; }
 .ab-burst { position: absolute; left: 37%; top: -10.8%; width: var(--card); transform: rotate(90deg); border-radius: 5%; box-shadow: 0 0 0 3px var(--ab-red), 0 0 26px 4px rgba(224,83,63,0.7); }
 .ab-burst img { width: 100%; border-radius: 5%; }
-.ab-badge { position: absolute; right: -4%; bottom: 6%; padding: 2px 10px; border-radius: 4px; background: var(--ab-red); color: #1a0705; font-family: 'M PLUS 2', var(--font); font-weight: 800; font-size: 0.95rem; }
-.ab-wrap .ab-output { grid-column: 1 / -1; margin: 0; text-align: right; font-family: 'M PLUS 2', var(--font); font-weight: 700; color: var(--ab-cream); }
+.ab-badge { position: absolute; right: -4%; bottom: 6%; padding: 2px 10px; border-radius: 4px; background: var(--ab-red); color: #1a0705; font-family: var(--ab-display); font-weight: 800; font-size: 0.95rem; }
+.ab-wrap .ab-output { grid-column: 1 / -1; margin: 0; text-align: right; font-family: var(--ab-display); font-weight: 700; color: var(--ab-cream); }
 .ab-output s { margin-left: 0.3em; font-size: 1.5rem; opacity: 0.6; }
 .ab-output b { margin-left: 0.3em; font-size: 2rem; }
 .ab-red { color: #ff7a66; }
 .ab-gain { display: grid; grid-template-columns: 4fr 4fr 3fr; gap: 20px; align-items: center; }
-.ab-wrap .ab-compare { display: grid; justify-items: center; gap: 2px; margin: 0; font-family: 'M PLUS 2', var(--font); font-weight: 700; line-height: 1.5; text-align: center; color: var(--ab-cream); }
+.ab-wrap .ab-compare { display: grid; justify-items: center; gap: 2px; margin: 0; font-family: var(--ab-display); font-weight: 700; line-height: 1.5; text-align: center; color: var(--ab-cream); }
 .ab-compare b { font-size: 1.7rem; }
 .ab-got img { width: 100%; border-radius: 5%; box-shadow: 0 0 0 3px var(--ab-blue), 0 0 30px 4px rgba(76,141,255,0.6); }
 .ab-wrap .ab-got .ab-call { margin: 14px 0 0; }
@@ -2071,7 +1876,7 @@ body.page-ab #hero-ab.ab-entry-hero { padding: 72px 0 96px; }
 .ab-rung { margin: 0; transform: translateY(calc(var(--up) * -40px + 200px)); }
 .ab-rung img { width: 100%; border-radius: 5%; box-shadow: 0 10px 26px rgba(0,0,0,0.55); }
 .ab-wrap .ab-rung p { margin-top: 12px; font-size: 0.9rem; line-height: 1.5; color: var(--c); }
-.ab-rung b { display: block; font-family: 'M PLUS 2', var(--font); font-weight: 800; font-size: 1.15rem; }
+.ab-rung b { display: block; font-family: var(--ab-display); font-weight: 800; font-size: 1.15rem; }
 .ab-r2 { --up: 0; --c: #ff7a66; }
 .ab-r4 { --up: 1; --c: #f5c518; }
 .ab-r6 { --up: 2; --c: #3fd39a; }
@@ -2185,14 +1990,14 @@ body.page-ab .cd-side h3 { display: flex; align-items: center; gap: 14px; font-s
 .cd-icon { display: grid; place-items: center; width: 1.7em; height: 1.7em; border-radius: 0.26em; background: var(--k); }
 .cd-icon img { width: 1.2em; height: 1.2em; }
 .cd-side p { margin: 14px 0 0; line-height: 1.8; text-align: left; }
-p.cd-lead, .ab-wrap p.cd-lead { font-family: 'M PLUS 2', var(--font); font-weight: 800; font-size: clamp(1.05rem, 1.7vw, 1.25rem); line-height: 1.6; color: var(--ab-cream); }
+p.cd-lead, .ab-wrap p.cd-lead { font-family: var(--ab-display); font-weight: 800; font-size: clamp(1.05rem, 1.7vw, 1.25rem); line-height: 1.6; color: var(--ab-cream); }
 .cd-pair { display: flex; gap: 20px; margin: auto 0 0; padding-top: 26px; }
 .cd-pair img { width: calc(50% - 10px); max-width: 230px; height: auto; border-radius: 5%; box-shadow: 0 12px 30px rgba(0,0,0,0.55); }
 .cd-side p.cd-points-title { margin-top: 26px; font-weight: 700; }
 .cd-points { display: flex; gap: 10px; margin: 8px 0 0; }
 .cd-points > div { flex: 0 1 84px; }
 .cd-points dt { font-size: 0.8rem; text-align: center; }
-.cd-points dd { margin: 4px 0 0; border-radius: 5px; background: var(--k); color: #0a1024; font-family: 'M PLUS 2', var(--font); font-weight: 800; font-size: 1.25rem; line-height: 1.7; text-align: center; }
+.cd-points dd { margin: 4px 0 0; border-radius: 5px; background: var(--k); color: #0a1024; font-family: var(--ab-display); font-weight: 800; font-size: 1.25rem; line-height: 1.7; text-align: center; }
 
 /* 遺物鑑定: 引いたカードを右へずらして重ね、見えている所の上に点を出す。--w = カードの幅、--s = ずらす幅（どちらも 1 人分の幅に対する %） */
 .cd-step { grid-template-columns: 1fr; gap: 28px; }
@@ -2202,7 +2007,7 @@ p.cd-lead, .ab-wrap p.cd-lead { font-family: 'M PLUS 2', var(--font); font-weigh
 .cd-hand { display: flex; padding-top: 32px; }
 .cd-slot { position: relative; flex: 0 0 calc(var(--s) * 1%); }
 .cd-slot img { width: calc(var(--w) / var(--s) * 100%); max-width: none; border-radius: 5%; box-shadow: 0 0 0 1px rgba(240,236,223,0.5), 0 6px 14px rgba(0,0,0,0.5); }
-.cd-chip { position: absolute; top: -30px; left: 0; width: calc(100% - 3px); border-radius: 4px; background: var(--k); color: #0a1024; font-family: 'M PLUS 2', var(--font); font-weight: 800; font-size: 0.9rem; line-height: 24px; text-align: center; }
+.cd-chip { position: absolute; top: -30px; left: 0; width: calc(100% - 3px); border-radius: 4px; background: var(--k); color: #0a1024; font-family: var(--ab-display); font-weight: 800; font-size: 0.9rem; line-height: 24px; text-align: center; }
 .cd-chip.is-void { background: rgba(240,236,223,0.24); color: var(--ab-cream); text-decoration: line-through; }
 /* 失敗した最後の 1 枚は横向き（数えないので、点を付けない） */
 .cd-slot.is-side { margin-left: 6%; }
@@ -2255,7 +2060,6 @@ body.page-ab .cd-box h3 { margin-top: 12px; padding-top: 16px; border-top: 4px s
   gap: 10px 12px;
 }
 .ab-wrap .link-btns { justify-content: flex-start; max-width: none; }
-.game-group-note.link-btns { justify-content: flex-end; }
 a.link-btn, .ab-wrap a.link-btn {
   display: inline-flex;
   align-items: center;
@@ -2280,7 +2084,454 @@ a.link-btn:focus-visible { outline: 2px solid currentColor; outline-offset: 3px;
 /* 「※ 本拡張のプレイには…」の枠 */
 .base-game-note p { margin: 0; }
 .base-game-note .link-btns { margin-top: 12px; }
-/* リンクの一覧（説明つき） */
-.link-list { display: grid; justify-items: center; gap: 16px; margin: 16px 0 0; padding: 0; list-style: none; }
-.link-list li { display: grid; justify-items: center; gap: 6px; margin: 0; }
-.link-list li > span { font-size: 0.9rem; }
+
+/* =====================================================
+   PROJECT EDGEWORTH の紹介ページ (body.page-ab.page-pe)
+   部品は MINIMUM JOURNEY のページ（.ab-*）と同じで、足した分は .pe-*。
+   色はコマと箱に合わせる: 夜の紺・黄の衛星（ボタン）・赤の「圏外」・白の「つながる」
+   FAQ・エラッタのページは、前からある body.page-edgeworth のまま
+   ===================================================== */
+body.page-pe {
+  --ab-navy: #050a18;
+  --ab-cream: #eaf1fb;
+  --ab-blue: #f5b82e;
+  --ab-line: rgba(159,214,255,0.22);
+  --ab-link: #9fd6ff;
+  --ab-display: 'Zen Kaku Gothic New', var(--font);
+  --pe-panel: #0b1530;
+  --pe-out: #e0102f;
+  color: rgba(223,233,247,0.88);
+}
+html[lang='en'] body.page-pe { --ab-display: 'Chakra Petch', var(--font); }
+body.page-pe h2, body.page-pe h3 { font-weight: 900; }
+html[lang='en'] body.page-pe h2, html[lang='en'] body.page-pe h3 { font-weight: 700; }
+html[lang='ja'] .page-pe :is(h2, h3, .ab-catch) { word-break: keep-all; overflow-wrap: anywhere; }
+.page-pe .ab-wrap a.ab-button:hover { background: #ffd066; }
+.ab-wrap:is(.page-pe *, .page-ir *, .page-top *) p { text-wrap: pretty; }
+
+/* 札（圏外・つながる） */
+.pe-signal {
+  display: inline-block;
+  padding: 0.18em 0.75em;
+  border-radius: 4px;
+  background: #fff;
+  color: #0a1430;
+  font-family: var(--ab-display);
+  font-weight: 900;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+.pe-signal.is-out { background: var(--pe-out); color: #fff; }
+
+/* ヒーロー: 上に題字とキャッチ、下に盤面。衛星が飛んだあとの区域が、圏外からつながるに変わる */
+#hero-pe {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(1.5px 1.5px at 12% 18%, #dcebff, transparent), radial-gradient(1px 1px at 27% 9%, #dcebff, transparent),
+    radial-gradient(1.5px 1.5px at 44% 22%, #a9c7f5, transparent), radial-gradient(1px 1px at 58% 7%, #dcebff, transparent),
+    radial-gradient(2px 2px at 71% 16%, #dcebff, transparent), radial-gradient(1px 1px at 83% 28%, #dcebff, transparent),
+    radial-gradient(1.5px 1.5px at 93% 11%, #a9c7f5, transparent), radial-gradient(1px 1px at 6% 37%, #dcebff, transparent),
+    radial-gradient(60% 46% at 74% 40%, rgba(52,98,200,0.42), transparent 72%),
+    var(--ab-navy);
+}
+body.page-ab #hero-pe { padding: 48px 0 0; }
+#hero-pe .ab-wrap { position: relative; z-index: 2; }
+.pe-logo { width: min(400px, 74%); }
+.page-pe .ab-wrap .ab-catch { margin-top: 18px; font-weight: 900; font-size: clamp(2rem, 7.1vw, 5.4rem); line-height: 1.2; letter-spacing: -0.01em; }
+html[lang='en'] .page-pe .ab-wrap .ab-catch { font-weight: 700; font-size: clamp(2rem, 6.4vw, 4.8rem); }
+.pe-hero-row { display: grid; grid-template-columns: 6fr 5fr; gap: 8px 56px; align-items: start; margin-top: 14px; }
+.ab-wrap .pe-hero-row p { margin-top: 0; font-size: 1.05rem; }
+.ab-wrap .pe-hero-row .ab-actions { margin-top: 20px; font-size: 1rem; }
+.pe-hero-row .ab-facts { margin: 0; }
+.pe-orbit { container-type: inline-size; position: relative; aspect-ratio: 1600 / 640; margin-top: -5.5%; }
+.pe-orbit > * { position: absolute; }
+.pe-orbit .pe-board, .pe-orbit > svg { inset: 0; width: 100%; height: 100%; }
+.pe-orbit::after { content: ''; position: absolute; inset: auto 0 0; height: 22%; background: linear-gradient(0deg, var(--ab-navy), transparent); }
+/* --x・--y は、盤面の区域の真ん中（絵に対する %） */
+.pe-orbit .pe-cube { left: calc(var(--x) * 1% - 3.5%); top: calc(var(--y) * 1% + 1.6%); width: 2.5%; height: auto; transform: translate(-50%, -50%); }
+.pe-orbit .pe-signal { left: calc(var(--x) * 1%); top: calc(var(--y) * 1% - 4%); transform: translate(-50%, -50%); font-size: clamp(0.8rem, 1.5cqw, 1.5rem); box-shadow: 0 4px 14px rgba(3,8,22,0.45); }
+.pe-orbit .pe-signal i { position: absolute; inset: 0; border-radius: inherit; background: var(--pe-out); color: #fff; font-style: normal; line-height: inherit; padding: inherit; text-align: center; opacity: 0; }
+.pe-orbit .pe-sat { left: calc(var(--x) * 1%); top: calc(var(--y) * 1% - 6%); width: 12.5%; height: auto; translate: -50% -50%; filter: drop-shadow(0 3.4cqw 1cqw rgba(3,8,22,0.55)); }
+.pe-sat.to-right { scale: -1 1; }
+@media (prefers-reduced-motion: no-preference) {
+  .pe-orbit .pe-sat { animation: pe-fly 3.4s cubic-bezier(0.22,0.61,0.36,1) var(--wait, 0s) backwards; }
+  .pe-orbit .pe-signal i { animation: pe-hide 0.25s linear var(--at) backwards; }
+  .pe-orbit .pe-cube { animation: pe-drop 0.35s ease-out var(--at) backwards; }
+  .pe-orbit > svg line { animation: pe-trail 3.4s cubic-bezier(0.22,0.61,0.36,1) var(--wait, 0s) backwards; }
+}
+@keyframes pe-fly { from { transform: translate(var(--fx), var(--fy)); } }
+@keyframes pe-hide { from { opacity: 1; } }
+@keyframes pe-drop { from { opacity: 0; transform: translate(-50%, -170%); } }
+@keyframes pe-trail { from { stroke-dashoffset: 1; } }
+
+/* 同時に選ぶ: アクション 5 種と、選んだ人の発射拠点コマ */
+.pe-actions { list-style: none; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 16px; margin: 40px 0 0; padding: 0; }
+.pe-actions li { display: grid; grid-template-rows: 84px auto auto; margin: 0; }
+.pe-picks { display: flex; justify-content: center; align-items: flex-end; gap: 6px; margin-bottom: -14px; position: relative; z-index: 1; }
+.pe-picks img { width: 44px; filter: drop-shadow(0 4px 5px rgba(0,0,0,0.6)); }
+.pe-tile {
+  display: flex; flex-direction: column; align-items: center; justify-content: space-between;
+  aspect-ratio: 5 / 7;
+  padding: 22px 10px 20px;
+  border-radius: 10px;
+  border: 2px solid var(--c1);
+  background: linear-gradient(160deg, var(--c1), var(--c2) 62%);
+  color: #fff;
+  font-family: var(--ab-display);
+  font-weight: 900;
+  text-align: center;
+}
+.pe-tile img { width: auto; height: clamp(44px, 6.4vw, 76px); }
+.pe-tile b { font-size: 1.35rem; line-height: 1; }
+.pe-tile span { min-height: 2.7em; display: grid; place-items: center; font-size: clamp(0.85rem, 1.5vw, 1.15rem); line-height: 1.35; }
+.ab-wrap .pe-state { margin-top: 12px; font-weight: 700; font-size: 0.95rem; line-height: 1.5; text-align: center; color: var(--ab-cream); }
+.pe-actions .is-off .pe-tile { filter: grayscale(0.85); opacity: 0.34; }
+.ab-wrap .pe-actions .is-off .pe-state { font-weight: 400; color: rgba(223,233,247,0.66); }
+
+/* 3 つのアクションの図 */
+body.page-ab h2.pe-next { margin-top: 96px; }
+.pe-leo-more { margin-top: 56px; }
+.ab-wrap .pe-credits { margin-top: 48px; }
+.pe-stack { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4%; align-items: end; }
+.ab-wrap .pe-stack img { width: 100%; }
+.pe-launch { position: relative; }
+.pe-launch > img:first-child { width: 100%; }
+.pe-launch svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.pe-launch .pe-base { position: absolute; left: 46.2%; top: 50%; width: 6%; transform: translate(-50%, -58%); }
+.pe-launch .pe-sat { position: absolute; left: 61.6%; top: 50%; width: 15%; translate: -50% -56%; filter: drop-shadow(0 8px 5px rgba(3,8,22,0.5)); }
+.pe-launch .pe-signal { position: absolute; top: 74%; left: 78%; transform: translate(-50%, -50%); font-size: clamp(0.75rem, 1.4vw, 1rem); }
+.pe-check { position: relative; overflow: hidden; aspect-ratio: 16 / 10; border-radius: 10px; background: radial-gradient(80% 60% at 50% 0, #17306e, var(--pe-panel)); }
+.ab-wrap .pe-check > .pe-board { position: absolute; width: 330%; max-width: none; left: -142.4%; top: -58%; }
+.pe-check svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.pe-check .pe-cube { position: absolute; z-index: 1; left: 39%; top: 73%; width: 8.6%; transform: translate(-50%, -50%); }
+.pe-check .pe-sat { position: absolute; left: 50%; top: 20%; width: 34%; translate: -50% -50%; }
+.pe-check .pe-signal { position: absolute; right: 7%; bottom: 9%; font-size: clamp(1rem, 1.9vw, 1.35rem); }
+
+/* 動画: 横長と縦長を、同じ高さで並べる（横の比 = 16/9 : 9/16） */
+.pe-videos { display: grid; grid-template-columns: 1778fr 563fr; gap: 24px; margin-top: 32px; }
+.pe-videos iframe { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: 8px; background: #000; }
+.pe-videos iframe.is-tall { aspect-ratio: 9 / 16; }
+
+/* 盤面の並べ替えと、99 枚のカード */
+.pe-split { display: grid; grid-template-columns: 5fr 7fr; gap: 32px 64px; align-items: center; }
+.pe-split > img { width: 100%; }
+.page-pe #cards { position: relative; background: linear-gradient(90deg, var(--ab-navy) 24%, rgba(5,10,24,0.72) 52%, rgba(5,10,24,0.2) 100%), linear-gradient(0deg, var(--ab-navy), transparent 26%, transparent 74%, var(--ab-navy)), url('/images/project-edgeworth/web/card-wall.webp') right center / cover; }
+body.page-pe #cards { padding: 130px 0; }
+.page-pe #cards .ab-wrap > * { max-width: 30em; }
+.pe-kinds { display: flex; flex-wrap: wrap; gap: 14px 30px; margin: 26px 0 0; padding: 0; list-style: none; }
+.pe-kinds li { display: flex; align-items: center; gap: 10px; margin: 0; font-family: var(--ab-display); font-weight: 900; color: var(--ab-cream); }
+.pe-kinds img { width: 42px; }
+
+/* 低軌道通信衛星網 */
+.pe-leo { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin: 36px 0 0; }
+.pe-leo figure { margin: 0; }
+.pe-leo svg { display: block; width: 100%; height: auto; border-radius: 10px; }
+.pe-leo text { font-family: var(--ab-display); font-weight: 900; }
+.pe-leo figcaption { margin-top: 12px; font-family: var(--ab-display); font-weight: 900; font-size: 1.1rem; color: var(--ab-cream); }
+.page-pe .pe-compare { width: 100%; margin: 36px 0 0; border: 0; border-collapse: collapse; border-radius: 0; background: none; box-shadow: none; line-height: 1.7; }
+.page-pe .pe-compare :is(th, td) { padding: 12px 24px 12px 0; border: 0; border-bottom: 1px solid var(--ab-line); background: none; color: inherit; font-size: 1rem; font-weight: 400; text-align: left; vertical-align: top; }
+.page-pe .pe-compare th { font-weight: 700; color: var(--ab-cream); }
+.pe-more { list-style: none; margin: 20px 0 0; padding: 0; display: grid; gap: 12px; }
+.pe-more li { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 16px; margin: 0; }
+
+/* ストーリー */
+.pe-story { background: var(--pe-panel); }
+.pe-story .pe-split { align-items: start; grid-template-columns: 7fr 5fr; }
+.pe-story .pe-split img { border-radius: 8px; }
+
+/* 内容物 */
+.pe-kit { list-style: none; display: grid; grid-template-columns: repeat(5, 1fr); gap: 36px 28px; margin: 36px 0 0; padding: 0; }
+.pe-kit li { display: grid; grid-template-rows: 118px auto; margin: 0; }
+.pe-kit img { width: auto; max-width: 100%; max-height: 104px; align-self: center; }
+.pe-kit span { line-height: 1.5; }
+.pe-kit b { display: block; font-family: var(--ab-display); font-weight: 900; font-size: 1.15rem; color: var(--ab-cream); }
+
+/* 購入・遊ぶ人へ */
+.pe-buy { display: grid; grid-template-columns: 4fr 7fr; gap: 40px 72px; align-items: start; }
+.pe-buy > img { width: min(100%, 360px); margin: 0 auto; }
+body.page-ab .pe-buy h3 { margin-top: 36px; }
+.pe-credits > div { display: grid; grid-template-columns: 11em 1fr; gap: 4px 20px; padding: 10px 0; border-bottom: 1px solid var(--ab-line); line-height: 1.8; }
+.pe-credits dt { color: var(--ab-cream); font-weight: 700; }
+.pe-credits dd { margin: 0; }
+
+@media (max-width: 768px) {
+  body.page-ab #hero-pe { padding: 28px 0 0; }
+  html[lang='ja'] .page-pe .ab-wrap .ab-catch { font-size: clamp(2.3rem, 12.6vw, 4rem); }
+  html[lang='en'] .page-pe .ab-wrap .ab-catch { font-size: clamp(2.1rem, 10.6vw, 3.6rem); }
+  .pe-hero-row { grid-template-columns: 1fr; gap: 20px; }
+  .ab-wrap .pe-hero-row p { font-size: 1rem; }
+  .pe-orbit { width: 240%; left: -80%; margin-top: -22%; }
+  .pe-orbit .pe-signal { font-size: 0.85rem; }
+  .pe-actions { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 7px; }
+  .pe-actions li { grid-template-rows: 58px auto auto; }
+  .pe-picks { gap: 2px; margin-bottom: -8px; }
+  .pe-picks img { width: 25px; }
+  .pe-tile { padding: 12px 3px 8px; border-radius: 6px; aspect-ratio: 5 / 8.4; }
+  .pe-tile b { font-size: 1rem; }
+  .pe-tile img { height: 32px; }
+  .pe-tile span { font-size: 0.68rem; }
+  .ab-wrap .pe-state { font-size: 0.7rem; }
+  .pe-videos { grid-template-columns: 1fr; }
+  .pe-videos iframe.is-tall { width: 62%; margin: 0 auto; }
+  .pe-split, .pe-story .pe-split { grid-template-columns: 1fr; }
+  .page-pe #cards { background: linear-gradient(0deg, var(--ab-navy) 34%, rgba(5,10,24,0.3) 78%, var(--ab-navy) 100%), url('/images/project-edgeworth/web/card-wall.webp') 78% top / auto 74% no-repeat; }
+  body.page-pe #cards { padding: 300px 0 56px; }
+  .pe-leo { grid-template-columns: 1fr; }
+  .page-pe .pe-compare :is(th, td) { padding: 10px 12px 10px 0; font-size: 0.88rem; }
+  .page-pe .pe-compare tbody th { min-width: 5.5em; }
+  .pe-kit { grid-template-columns: 1fr 1fr; gap: 28px 20px; }
+  .pe-kit li { grid-template-rows: 92px auto; }
+  .pe-kit img { max-height: 80px; }
+  .pe-buy { grid-template-columns: 1fr; }
+  .pe-buy > img { width: 210px; }
+  .pe-credits > div { grid-template-columns: 1fr; }
+}
+
+/* =====================================================
+   我廻る、故に我あり の紹介ページ (body.page-ab.page-ir)
+   部品は .ab-*（動画の並びだけ .pe-videos）で、足した分は .ir-*。
+   色は箱に合わせる: 灯りのともる迷宮の茶・クリームの題字・金
+   FAQ のページは、前からある部品のまま（.page-ir は使わない）
+   ===================================================== */
+body.page-ir {
+  --ab-navy: #140b05;
+  --ab-cream: #f8f0de;
+  --ab-blue: #d8b46a;
+  --ab-line: rgba(216,180,106,0.3);
+  --ab-link: #ecca86;
+  --ab-display: 'Shippori Mincho B1', 'Hiragino Mincho ProN', serif;
+  --ir-panel: #22140a;
+  color: rgba(248,240,222,0.87);
+}
+html[lang='en'] body.page-ir { --ab-display: 'EB Garamond', Georgia, serif; }
+html[lang='en'] body.page-ir h2 { font-size: clamp(1.8rem, 3.8vw, 2.7rem); line-height: 1.25; font-weight: 600; }
+html[lang='en'] body.page-ir h3 { font-size: clamp(1.3rem, 2.4vw, 1.6rem); font-weight: 600; }
+html[lang='ja'] .page-ir :is(h2, h3) { word-break: keep-all; overflow-wrap: anywhere; }
+.page-ir .ab-wrap a.ab-button { color: #1c0f06; }
+.page-ir .ab-wrap a.ab-button:hover { background: #f0d293; }
+
+/* ヒーロー: 迷宮と箱。::before = 明るい迷宮を、灯りの丸の中だけ見せる */
+#hero-ir { --mx: 32%; --my: 46%; position: relative; isolation: isolate; overflow: hidden; }
+body.page-ab #hero-ir { padding: 64px 0 88px; }
+#hero-ir::before, #hero-ir::after { content: ''; position: absolute; inset: 0; background: url('/images/i-revolve-therefore-i-am/web/maze-pc.webp') center / cover; }
+#hero-ir::after { z-index: -2; background-image: linear-gradient(180deg, rgba(20,11,5,0.35) 60%, var(--ab-navy)), url('/images/i-revolve-therefore-i-am/web/maze-pc.webp'); }
+#hero-ir::before { z-index: -1; filter: brightness(2.3) saturate(1.15); -webkit-mask-image: radial-gradient(circle 340px at var(--mx) var(--my), rgba(0,0,0,0.85), rgba(0,0,0,0.35) 45%, transparent); mask-image: radial-gradient(circle 340px at var(--mx) var(--my), rgba(0,0,0,0.85), rgba(0,0,0,0.35) 45%, transparent); }
+.ir-hero { display: grid; grid-template-columns: 5fr 7fr; gap: 32px 56px; align-items: center; }
+.ir-hero > .ir-box { order: -1; width: min(100%, 430px); margin: 0 auto; filter: drop-shadow(0 24px 30px rgba(0,0,0,0.65)); }
+.ab-wrap .ir-once { margin: 0; font-family: var(--ab-display); font-weight: 800; font-size: clamp(1rem, 2vw, 1.35rem); letter-spacing: 0.18em; color: var(--ab-blue); }
+/* 題字: 箱と同じく、廻と 2 つめの我を大きく、かなを小さく */
+body.page-ab .ir-title { margin-top: 14px; font-size: clamp(3.4rem, 9.6vw, 7.4rem); line-height: 1.24; letter-spacing: 0; text-shadow: 0 6px 30px rgba(0,0,0,0.7); white-space: nowrap; }
+.ir-title span { display: block; }
+.ir-title i { font-style: normal; font-size: 0.82em; }
+.ir-title b { font-weight: inherit; }
+.ir-l1 b { font-size: 1.3em; line-height: 1; }
+.ir-l2 b { font-size: 1.24em; line-height: 1; }
+.ir-l1 { margin-bottom: -0.12em; }
+.ab-wrap .ir-subtitle { margin-top: 12px; font-family: 'EB Garamond', Georgia, serif; font-style: italic; font-weight: 600; font-size: clamp(1.4rem, 3vw, 2.2rem); line-height: 1.3; color: var(--ab-blue); }
+html[lang='en'] body.page-ir .ir-title { font-style: italic; font-weight: 600; font-size: clamp(2.9rem, 7.6vw, 5.8rem); line-height: 1.05; }
+html[lang='en'] .ab-wrap .ir-once { font-style: italic; font-weight: 600; font-size: clamp(1.2rem, 2.2vw, 1.6rem); letter-spacing: 0.02em; }
+html[lang='en'] .ab-wrap .ir-subtitle { font-family: 'Shippori Mincho B1', serif; font-style: normal; font-weight: 800; font-size: clamp(1.1rem, 2.2vw, 1.5rem); }
+
+/* ストーリー: 日本語は、見出しを縦に組む */
+.page-ir #story { background: linear-gradient(90deg, rgba(20,11,5,0.72), rgba(20,11,5,0.9) 60%), linear-gradient(0deg, var(--ab-navy), transparent 30%, transparent 70%, var(--ab-navy)), url('/images/i-revolve-therefore-i-am/web/maze-pc.webp') center / cover; }
+body.page-ir #story { padding: 110px 0; }
+.ir-story { display: grid; grid-template-columns: 7fr 4fr; gap: 40px 72px; align-items: center; }
+.ir-story > h2 { order: 1; justify-self: center; }
+html[lang='ja'] body.page-ab .ir-story > h2 { writing-mode: vertical-rl; font-size: clamp(1.7rem, 3.3vw, 2.5rem); line-height: 1.75; letter-spacing: 0.08em; white-space: nowrap; }
+html[lang='en'] body.page-ir .ir-story > h2 { font-style: italic; font-size: clamp(2.2rem, 4.6vw, 3.4rem); }
+.ir-story p { max-width: 40em; }
+.ab-wrap .ir-way { margin: 12px 0 0; padding-left: 1.2em; font-family: var(--ab-display); font-weight: 800; font-size: 1.12rem; color: var(--ab-link); }
+.ir-way + p:not(.ir-way) { margin-top: 24px; }
+html[lang='en'] .ab-wrap .ir-way { font-weight: 600; font-size: 1.25rem; line-height: 1.5; }
+
+/* 1. 回廊: 12 の部屋の輪と、真ん中の場札 */
+.ir-ring { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; max-width: 560px; justify-self: center; width: 100%; }
+.ir-room { position: relative; }
+.ir-room > img:first-child { width: 100%; aspect-ratio: 1 / 1.06; object-fit: cover; object-position: center 72%; border-radius: 6px; }
+.ir-room.is-path > img:first-child { box-shadow: 0 0 0 4px var(--ab-blue), 0 0 26px 4px rgba(236,190,96,0.65); }
+.ir-room.is-path::before { content: ''; position: absolute; z-index: 1; left: -16px; top: 50%; width: 24px; height: 24px; translate: 0 -50%; background: var(--ab-blue); clip-path: polygon(20% 0, 100% 50%, 20% 100%, 42% 50%); filter: drop-shadow(0 0 3px #1c0f06); }
+.ir-room .ir-meeple { position: absolute; z-index: 1; right: 4%; bottom: -5%; width: 46%; filter: drop-shadow(0 5px 5px rgba(0,0,0,0.55)); }
+.ir-room .ir-pay { position: absolute; z-index: 1; left: 8%; top: -14%; width: auto; height: 62%; filter: drop-shadow(0 3px 3px rgba(0,0,0,0.5)); }
+.ir-open { grid-area: 2 / 2 / 4 / 4; align-self: center; display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; padding: 0 8px; }
+.ir-open img { width: 100%; border-radius: 5%; }
+
+/* 2. 床アクション */
+.ir-floors { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 24px 20px; margin: 0; padding: 0; }
+.ir-floors li { margin: 0; }
+.ir-floors img { width: 100%; border-radius: 4%; }
+.ir-floors span { display: block; margin-top: 8px; line-height: 1.5; color: var(--ab-cream); font-weight: 700; }
+
+/* 3. 想い出カードの見方。--y = カードの上からの位置（%） */
+.ir-card { position: relative; }
+.ir-card > img { width: 46%; margin: 0 auto; border-radius: 3.4%; box-shadow: 0 16px 36px rgba(0,0,0,0.6); }
+.ir-call { position: absolute; top: calc(var(--y) * 1%); width: 24%; padding-top: 6px; border-top: 2px solid var(--ab-blue); font-size: 0.85rem; line-height: 1.45; }
+.ir-call b { display: block; font-size: 0.95rem; color: var(--ab-cream); }
+.ir-call::after { content: ''; position: absolute; top: -2px; width: 22%; border-top: 2px solid var(--ab-blue); }
+.ir-call.is-l { left: 0; }
+.ir-call.is-l::after { left: 100%; }
+.ir-call.is-r { right: 0; }
+.ir-call.is-r::after { right: 100%; }
+
+/* 3 通りの勝ち方 */
+.ir-ways { display: grid; grid-template-columns: repeat(3, 1fr); gap: 48px; margin-top: 44px; }
+.ir-fig { height: 300px; margin-bottom: 26px; }
+.ir-fan { position: relative; }
+.ir-fan > img { position: absolute; left: 50%; bottom: 8px; width: 46%; border-radius: 3.4%; transform-origin: 50% 130%; transform: translateX(-50%) rotate(-15deg); box-shadow: 0 8px 20px rgba(0,0,0,0.55); }
+.ir-fan > img:nth-child(2) { transform: translateX(-50%); }
+.ir-fan > img:nth-child(3) { transform: translateX(-50%) rotate(15deg); }
+.ir-fan b { position: absolute; right: 2%; bottom: 0; display: flex; align-items: center; gap: 6px; padding: 2px 14px 2px 18px; border-radius: 40px; background: #1c0f06; box-shadow: 0 0 0 2px var(--ab-blue); font-family: var(--ab-display); font-size: 2.3rem; line-height: 1.4; color: var(--ab-cream); }
+.ir-fan b img { width: 34px; }
+.ir-lap { position: relative; display: grid; grid-template: repeat(4, 1fr) / repeat(4, 1fr); gap: 8px; width: min(100%, 270px); margin-inline: auto; }
+.ir-lap i { border-radius: 40% 40% 4px 4px; background: linear-gradient(180deg, #ffe2a0, #c98a35); box-shadow: 0 0 14px rgba(255,190,90,0.45); }
+.ir-lap img { grid-area: 2 / 2 / 4 / 4; place-self: center; width: 58%; }
+.ir-tower { display: grid; justify-items: center; align-content: center; gap: 5px; }
+.ir-tower img { width: 78px; border-radius: 4%; }
+.ir-tower > img:first-child { width: 128px; box-shadow: 0 0 0 3px var(--ab-blue), 0 0 26px 4px rgba(236,190,96,0.6); }
+.ir-tower span { display: flex; gap: 5px; }
+
+/* 8 つの人格: 迷宮の扉（アーチ）の灯りに、影が立つ */
+.page-ir #self { background: var(--ir-panel); }
+.ir-selves { list-style: none; display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 14px; margin: 40px 0 0; padding: 0; }
+.ir-selves li { margin: 0; font-family: var(--ab-display); font-weight: 800; color: var(--ab-cream); text-align: center; }
+html[lang='en'] .ir-selves li { font-weight: 600; font-size: 1.1rem; }
+.ir-selves span { display: flex; align-items: flex-end; justify-content: center; aspect-ratio: 5 / 10; margin-bottom: 12px; padding: 0 8%; border-radius: 80px 80px 4px 4px; background: radial-gradient(90% 60% at 50% 46%, #ffdf9a, #c98a35 62%, #6f4215); overflow: hidden; }
+.ir-selves img { width: auto; max-width: 100%; max-height: 82%; object-fit: contain; object-position: bottom; }
+
+/* 想い出の画廊: 横に送れる */
+body.page-ir #memories { padding-bottom: 60px; }
+.ir-gallery { --edge: max(24px, calc(50vw - 536px)); list-style: none; display: flex; gap: 34px; margin: 36px 0 0; padding: 6px var(--edge) 28px; overflow-x: auto; scrollbar-color: #6f4a22 transparent; }
+.ir-gallery:focus-visible { outline: 2px solid var(--ab-cream); outline-offset: -4px; }
+.ir-gallery li { flex: 0 0 236px; margin: 0; }
+.ir-gallery img { display: block; width: 100%; height: auto; box-shadow: 0 16px 26px rgba(0,0,0,0.6); }
+.ir-gallery span { display: block; margin-top: 16px; font-family: var(--ab-display); font-weight: 800; text-align: center; color: var(--ab-cream); }
+html[lang='en'] .ir-gallery span { font-weight: 600; font-size: 1.1rem; }
+
+body.page-ab .ir-contents { gap: 0 64px; }
+.page-ir #purchase { background: var(--ir-panel); }
+
+@media (max-width: 768px) {
+  #hero-ir::before { display: none; }
+  #hero-ir::after { background-image: linear-gradient(180deg, rgba(20,11,5,0.35) 60%, var(--ab-navy)), url('/images/i-revolve-therefore-i-am/web/maze-mobile.webp'); }
+  body.page-ab #hero-ir { padding: 36px 0 48px; }
+  .ir-hero { grid-template-columns: 1fr; gap: 32px; }
+  .ir-hero > .ir-box { order: 0; width: 62%; max-width: 270px; }
+  body.page-ab .ir-title { font-size: clamp(3.3rem, 18.5vw, 6rem); }
+  html[lang='en'] body.page-ir .ir-title { font-size: clamp(2.7rem, 14.5vw, 5rem); }
+  body.page-ir #story { padding: 64px 0; }
+  .page-ir #story { background: linear-gradient(rgba(20,11,5,0.8), rgba(20,11,5,0.86)), linear-gradient(0deg, var(--ab-navy), transparent 20%, transparent 80%, var(--ab-navy)), url('/images/i-revolve-therefore-i-am/web/maze-mobile.webp') center / cover; }
+  .ir-story { grid-template-columns: 1fr; }
+  .ir-story > h2 { order: 0; }
+  .ir-ring { gap: 5px; }
+  .ir-call { font-size: 0.72rem; }
+  .ir-call b { font-size: 0.78rem; }
+  .ir-ways { grid-template-columns: 1fr; gap: 52px; }
+  .ir-fig { height: 260px; }
+  .ir-fig.ir-tower { height: auto; }
+  .ir-fan { width: min(100%, 320px); margin-inline: auto; }
+  .ir-selves { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 22px 10px; }
+  html[lang='en'] .ir-selves li { font-size: clamp(0.8rem, 3.9vw, 1.1rem); }
+  .ir-gallery { gap: 22px; }
+  .ir-gallery li { flex-basis: 190px; }
+}
+
+/* =====================================================
+   トップページ (body.page-ab.page-top)
+   先頭 = 団体ロゴ（クリームと朱）と、箱の棚。下は、ゲーム 1 本ごとに、その世界の絵を幅いっぱいに見せる。
+   各ゲームの色と字は、そのゲームのページと同じ（.top-cd・.top-ab・.top-pe・.top-ir で変数を替える）
+   ===================================================== */
+body.page-top {
+  --ab-navy: #14121b;
+  --ab-cream: #f5eee1;
+  --ab-blue: #e0483a;
+  --ab-line: rgba(245,238,225,0.2);
+}
+html[lang='ja'] .page-top :is(h2, h3, .ab-catch) { word-break: keep-all; overflow-wrap: anywhere; }
+
+#hero-top { position: relative; overflow: hidden; background: radial-gradient(70% 60% at 50% 100%, #3a2430, transparent), var(--ab-navy); }
+body.page-ab #hero-top { padding: 56px 0 0; }
+/* ロゴの巴太鼓を、右上に大きく薄く敷く */
+#hero-top::before { content: ''; position: absolute; right: -170px; top: -210px; width: 720px; aspect-ratio: 1; background: url('/images/top/mark.webp') center / contain no-repeat; opacity: 0.1; }
+#hero-top .ab-wrap { position: relative; }
+/* 画像のまわりの余白（左 4.5%・上下 6%）の分だけ外へ出して、マークの左端を本文にそろえる */
+.top-lockup { --w: min(560px, 100%); width: var(--w); max-width: none; margin: calc(var(--w) * -0.05) 0 calc(var(--w) * -0.05) calc(var(--w) * -0.045); }
+.ab-wrap .top-what { margin-top: 18px; font-size: 1.1rem; font-weight: 500; letter-spacing: 0.06em; color: var(--ab-cream); }
+.top-shelf { display: flex; align-items: flex-end; justify-content: space-between; gap: 3%; margin-top: 44px; padding-bottom: 46px; }
+.ab-wrap .top-shelf a { position: relative; padding: 0; border-radius: 0; background: none; transition: translate var(--ease); }
+.ab-wrap .top-shelf a:hover { background: none; translate: 0 -10px; }
+.top-shelf img { width: 100%; }
+.top-shelf a::after { content: ''; position: absolute; z-index: -1; inset: auto -6% -16px; height: 32px; border-radius: 50%; background: radial-gradient(closest-side, rgba(0,0,0,0.85), transparent); }
+.top-shelf .is-sigma, .top-shelf .is-pi, .top-shelf .is-ab { flex: 0 1 183px; }
+.top-shelf .is-pe { flex: 0 1 212px; }
+.top-shelf .is-ir { flex: 0 1 220px; }
+/* 開いたときに 1 回だけ、箱が左から順に棚へ下りる（動きが止まる環境でも見えるように、透明にはしない） */
+@media (prefers-reduced-motion: no-preference) {
+  .top-shelf a { animation: top-land 0.5s cubic-bezier(0.3,1.3,0.5,1) backwards; }
+  .top-shelf a:nth-child(2) { animation-delay: 0.13s; }
+  .top-shelf a:nth-child(3) { animation-delay: 0.26s; }
+  .top-shelf a:nth-child(4) { animation-delay: 0.39s; }
+  .top-shelf a:nth-child(5) { animation-delay: 0.52s; }
+}
+@keyframes top-land { from { transform: translateY(-34px); } }
+
+.top-game { position: relative; isolation: isolate; overflow: hidden; background: var(--ab-navy); color: rgba(240,236,223,0.87); }
+body.page-ab .top-game { display: flex; align-items: center; min-height: clamp(560px, 48vw, 760px); padding: 72px 0; }
+.top-text { width: 46%; }
+.is-flip .top-text { margin-left: auto; }
+.is-flip .ab-wrap { position: relative; }
+.top-text h3 img { width: min(100%, 380px); }
+.page-top .ab-wrap .ab-catch { margin-top: 24px; font-size: clamp(1.45rem, 2.5vw, 2rem); }
+html[lang='en'] .page-top .ab-wrap .ab-catch { font-size: clamp(1.3rem, 2vw, 1.6rem); }
+.top-art { position: absolute; left: 24px; top: 50%; width: 44%; translate: 0 -50%; }
+.top-scene { position: absolute; z-index: -1; inset: 0; }
+
+.top-cd { --ab-navy: #0b1020; --ab-blue: #3fd0c9; --ab-link: #8fe3de; }
+.top-cd .top-scene { inset: 0 0 0 auto; width: 64%; }
+.top-cd .top-scene img { width: 100%; height: 100%; object-fit: cover; }
+.top-cd .top-scene::after { content: ''; position: absolute; inset: -1px; background: linear-gradient(90deg, var(--ab-navy), rgba(11,16,32,0.8) 17%, transparent 40%); }
+.page-top .top-cd a.ab-button:hover { background: #7fe6e0; }
+
+.top-ab { --ab-navy: #0b1020; --ab-blue: #4c8dff; background: linear-gradient(270deg, rgba(6,10,24,0.86) 30%, rgba(6,10,24,0.72) 52%, rgba(6,10,24,0.1) 74%), url('/images/minimum-journey/abyss-blur/bg-pc.webp') center / cover; }
+.top-ab .top-art { left: -2%; width: 52%; }
+.ab-wrap .top-text .link-btns { margin-top: 26px; }
+
+.top-pe { --ab-navy: #050a18; --ab-cream: #eaf1fb; --ab-blue: #f5b82e; --ab-link: #9fd6ff; --ab-display: 'Zen Kaku Gothic New', var(--font); background: radial-gradient(60% 70% at 78% 30%, rgba(52,98,200,0.45), transparent 72%), var(--ab-navy); }
+html[lang='en'] .top-pe { --ab-display: 'Chakra Petch', var(--font); }
+.top-pe .top-scene { container-type: inline-size; inset: auto 0 0; aspect-ratio: 1600 / 640; }
+.top-pe .top-scene img { position: absolute; height: auto; }
+.top-pe .pe-board { inset: 0; width: 100%; }
+.top-pe .pe-board { -webkit-mask-image: linear-gradient(90deg, transparent 6%, rgba(0,0,0,0.16) 42%, #000 66%); mask-image: linear-gradient(90deg, transparent 6%, rgba(0,0,0,0.16) 42%, #000 66%); }
+.top-pe .top-sat1 { z-index: 1; left: 68%; top: 18%; width: 17%; scale: -1 1; filter: drop-shadow(0 5cqw 1.2cqw rgba(3,8,22,0.6)); }
+.top-pe .top-sat2 { z-index: 1; left: 55%; top: 56%; width: 14%; filter: drop-shadow(0 4cqw 1cqw rgba(3,8,22,0.6)); }
+.page-top .top-pe a.ab-button:hover { background: #ffd066; }
+
+.top-ir { --ab-navy: #140b05; --ab-cream: #f8f0de; --ab-blue: #d8b46a; --ab-link: #ecca86; --ab-display: 'Shippori Mincho B1', 'Hiragino Mincho ProN', serif; background: linear-gradient(rgba(20,11,5,0.3), rgba(20,11,5,0.3)), url('/images/i-revolve-therefore-i-am/web/maze-pc.webp') center / cover; }
+html[lang='en'] .top-ir { --ab-display: 'EB Garamond', Georgia, serif; }
+body.page-top .top-ir .ir-title { margin-top: 0; font-size: clamp(3rem, 7vw, 5.4rem); }
+html[lang='en'] body.page-top .top-ir .ir-title { font-style: italic; font-weight: 600; font-size: clamp(2.6rem, 5vw, 4rem); line-height: 1.05; }
+.top-ir .top-art { left: 24px; width: 34%; margin-left: 4%; filter: drop-shadow(0 24px 30px rgba(0,0,0,0.65)); }
+.page-top .top-ir a.ab-button:hover { background: #f0d293; }
+.page-top #hero-top a:focus-visible { outline-offset: 6px; }
+
+@media (max-width: 768px) {
+  body.page-ab #hero-top { padding: 36px 0 0; }
+  #hero-top::before { right: -190px; top: -120px; width: 520px; }
+  .top-shelf { gap: 2%; margin-top: 34px; padding-bottom: 30px; }
+  .top-shelf a::after { height: 16px; bottom: -8px; }
+  body.page-ab .top-game { display: block; min-height: 0; padding: 0 0 52px; }
+  .top-text { width: 100%; }
+  .top-text h3 img { width: min(78%, 300px); }
+  .top-cd .top-scene { position: relative; width: 100%; aspect-ratio: 1.3; margin-bottom: -30px; }
+  .top-cd .top-scene::after { background: linear-gradient(0deg, var(--ab-navy), transparent 40%); }
+  .is-flip .ab-wrap { display: flex; flex-direction: column; }
+  .top-art { position: static; order: -1; translate: none; }
+  .top-ab { background: linear-gradient(rgba(6,10,24,0.5), rgba(6,10,24,0.72)), url('/images/minimum-journey/abyss-blur/bg-mobile.webp') center top / cover; }
+  .top-ab .top-art { width: 100%; margin: 0 0 -6px; }
+  .top-pe .top-scene { position: relative; width: 200%; left: -86%; margin-bottom: 14px; }
+  .top-pe .pe-board { -webkit-mask-image: linear-gradient(0deg, transparent, #000 32%); mask-image: linear-gradient(0deg, transparent, #000 32%); }
+  .top-pe .top-sat1 { left: 60%; }
+  .top-pe .top-sat2 { left: 47%; }
+  .top-ir { background-image: linear-gradient(rgba(20,11,5,0.3), rgba(20,11,5,0.55)), url('/images/i-revolve-therefore-i-am/web/maze-mobile.webp'); }
+  .top-ir .top-art { align-self: center; width: 58%; margin: 44px 0 30px; }
+  body.page-top .top-ir .ir-title { font-size: clamp(3rem, 16.5vw, 5rem); }
+}

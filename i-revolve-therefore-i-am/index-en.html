@@ -7,7 +7,7 @@
     <title>I Revolve, Therefore I Am</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,600;1,600&family=Noto+Sans+JP:wght@300;400;500;700&family=Shippori+Mincho+B1:wght@800&display=swap">
     <link rel="stylesheet" href="/css/style.css">
     <link rel="icon" href="/images/logos/favicon-192.png" type="image/png">
     <link rel="apple-touch-icon" href="/images/logos/apple-touch-icon.png">
@@ -16,113 +16,239 @@
     <script src="/loadHtml.js"></script>
     <script src="/device-detection.js"></script>
 </head>
-<body class="page-revolve">
+<body class="page-ab page-ir">
     <div id="navbar-placeholder"></div>
 
-    <section id="hero-revolve" class="page-hero">
-        <div class="hero-lore">
-            <p class="hero-lore-eyebrow">─── Once, you were someone ───</p>
-            <h2 class="hero-lore-title">I Revolve, Therefore I Am</h2>
-            <div class="hero-lore-divider"></div>
-            <p class="hero-lore-quote">This is the Psycho Cloister.<br>Only one ego can be established here.</p>
-            <p class="hero-lore-tagline">I am the primary personality! Reach the summit of the ego!</p>
+    <section id="hero-ir">
+        <div class="ab-wrap ir-hero">
+            <div class="ir-hero-text">
+                <p class="ir-once">Once, you were someone</p>
+                <h2 class="ir-title">I Revolve,<br>Therefore I Am</h2>
+                <p class="ir-subtitle" lang="ja">我廻る、故に我あり</p>
+                <dl class="ab-facts">
+                    <div><dt>Players</dt><dd>2–4</dd></div>
+                    <div><dt>Time</dt><dd>30–60 min</dd></div>
+                    <div><dt>Age</dt><dd>10+</dd></div>
+                    <div><dt>Weight (BGG)</dt><dd>2.6 / 5.0</dd></div>
+                    <div><dt>Price</dt><dd>4,200 JPY</dd></div>
+                    <div><dt>Released</dt><dd>Autumn 2025</dd></div>
+                </dl>
+                <p class="ab-actions"><a class="ab-button" href="#rule">How to play</a><a class="link-btn" href="#purchase">How to buy</a></p>
+            </div>
+            <img class="ir-box" src="/images/i-revolve-therefore-i-am/web/box.webp" alt="The box: a thinking statue sits in a pillared corridor" width="502" height="650">
         </div>
     </section>
 
-    <div class="toc">
-        <ul>
-            <li><a href="#about">About</a></li>
-            <li><a href="#rule">Rules</a></li>
-            <li><a href="#purchase">Buy</a></li>
-            <li><a href="#faq">FAQ</a></li>
-        </ul>
-    </div>
-
     <section id="about">
-        <div class="content-container">
-            <h2>About</h2>
+        <div class="ab-wrap ab-lead">
+            <h2>I am the primary personality!<br>Reach the summit of the ego!</h2>
             <p>I Revolve, Therefore I Am (我廻る、故に我あり) is an engine-building and circuit-style worker placement board game about a competition inside the mind.</p>
-            <div class="spec-list">
-                <div class="spec-item">
-                    <span class="spec-label">Players</span>
-                    <span class="spec-value">2–4</span>
-                </div>
-                <div class="spec-item">
-                    <span class="spec-label">Play time</span>
-                    <span class="spec-value">30–60 min</span>
-                </div>
-                <div class="spec-item">
-                    <span class="spec-label">Weight</span>
-                    <span class="spec-value">BGG 2.6/5.0</span>
-                </div>
-                <div class="spec-item">
-                    <span class="spec-label">Price</span>
-                    <span class="spec-value">4,200 JPY</span>
-                </div>
-                <div class="spec-item">
-                    <span class="spec-label">Released</span>
-                    <span class="spec-value">Autumn 2025</span>
-                </div>
+            <p>The video below is in Japanese.</p>
+            <div class="ab-pv"><iframe src="https://www.youtube.com/embed/8a5asdzGMEQ" title="【ゲームマーケット2025秋】我廻る、故に我あり プロモーションビデオ【ボードゲーム】" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+        </div>
+    </section>
+
+    <section id="story">
+        <div class="ab-wrap ir-story">
+            <h2>This is the Psycho Cloister.</h2>
+            <div>
+                <p>Your Psycho Cloister exists as a labyrinth, and that labyrinth is the place that defines you. Several personalities live in this labyrinth, each one making its rounds from room to room.</p>
+                <p>When thought reaches its peak, an ego is established and can escape this cycle of rebirth. In this space, a few "interpretations" are accepted as establishing an ego:</p>
+                <p class="ir-way">Assembling the countless scattered fragments of the self.</p>
+                <p class="ir-way">Recalling in an instant, and discovering what the self truly is.</p>
+                <p class="ir-way">Reaching the deepest layer of the subconscious and unifying the whole mind.</p>
+                <p>But remember: in this world, only one ego can be established. To establish an ego is to make every other ego disappear.</p>
+                <p>Will you remain here? Or will you cross over beyond perception? This is your one and only chance to prove that you are you.</p>
             </div>
         </div>
     </section>
 
     <section id="rule">
-        <div class="content-container">
-            <h2>Rules</h2>
-            <h3>Story</h3>
-            <div class="rounded-box">
-                <p>─── Once, you were someone ───</p>
-                <p>This is the Psycho Cloister.</p>
-                <p>Your Psycho Cloister exists as a labyrinth, and that labyrinth is the place that defines you. Several personalities live in this labyrinth, each one making its rounds from room to room.</p>
-                <p>When thought reaches its peak, an ego is established and can escape this cycle of rebirth. In this space, a few "interpretations" are accepted as establishing an ego:</p>
-                <p>- Assembling the countless scattered fragments of the self.</p>
-                <p>- Recalling in an instant, and discovering what the self truly is.</p>
-                <p>- Reaching the deepest layer of the subconscious and unifying the whole mind.</p>
-                <p>But remember: in this world, only one ego can be established. To establish an ego is to make every other ego disappear.</p>
-                <p>Will you remain here? Or will you cross over beyond perception? This is your one and only chance to prove that you are you.</p>
-            </div>
-
-            <h3>Videos</h3>
-            <p><iframe class="youtube-video-pc" src="https://www.youtube.com/embed/KagXeBKv4WM" title="How to Play I Revolve, Therefore I Am" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
+        <div class="ab-wrap">
+            <h2>Revolve, collect, and construct yourself.</h2>
+            <ol class="ab-steps">
+                <li class="ab-step">
+                    <div class="ab-step-text">
+                        <h3>Go around the rooms and collect memories</h3>
+                        <p>Move clockwise through a cloister of 12 rooms. Pay the key that matches the lock on each door, and keep going as long as your keys last. You gain the Memory card in the room where you stop.</p>
+                    </div>
+                    <div class="ir-ring" role="img" aria-label="Twelve rooms form a square ring with six open cards in the middle. The yellow meeple paid an Emotion key and a Wisdom key to move two rooms">
+                            <span class="ir-room is-from" style="grid-area: 1 / 1"><img src="/images/i-revolve-therefore-i-am/web/door-2f.webp" alt="" width="280" height="391" loading="lazy"></span>
+                            <span class="ir-room is-path" style="grid-area: 1 / 2"><img src="/images/i-revolve-therefore-i-am/web/door-1h.webp" alt="" width="280" height="390" loading="lazy"><img class="ir-pay" src="/images/i-revolve-therefore-i-am/web/key-heart.webp" alt="" width="85" height="200" loading="lazy"></span>
+                            <span class="ir-room is-path" style="grid-area: 1 / 3"><img src="/images/i-revolve-therefore-i-am/web/door-1b.webp" alt="" width="280" height="391" loading="lazy"><img class="ir-pay" src="/images/i-revolve-therefore-i-am/web/key-book.webp" alt="" width="88" height="200" loading="lazy"><img class="ir-meeple" src="/images/i-revolve-therefore-i-am/web/meeple-y.webp" alt="" width="186" height="250" loading="lazy"></span>
+                            <span class="ir-room" style="grid-area: 1 / 4"><img src="/images/i-revolve-therefore-i-am/web/door-2h.webp" alt="" width="280" height="390" loading="lazy"></span>
+                            <span class="ir-room" style="grid-area: 2 / 4"><img src="/images/i-revolve-therefore-i-am/web/door-1h.webp" alt="" width="280" height="390" loading="lazy"></span>
+                            <span class="ir-room" style="grid-area: 3 / 4"><img src="/images/i-revolve-therefore-i-am/web/door-1f.webp" alt="" width="280" height="391" loading="lazy"><img class="ir-meeple" src="/images/i-revolve-therefore-i-am/web/meeple-b.webp" alt="" width="186" height="250" loading="lazy"></span>
+                            <span class="ir-room" style="grid-area: 4 / 4"><img src="/images/i-revolve-therefore-i-am/web/door-2b.webp" alt="" width="280" height="391" loading="lazy"></span>
+                            <span class="ir-room" style="grid-area: 4 / 3"><img src="/images/i-revolve-therefore-i-am/web/door-1f.webp" alt="" width="280" height="391" loading="lazy"><img class="ir-meeple" src="/images/i-revolve-therefore-i-am/web/meeple-r.webp" alt="" width="186" height="250" loading="lazy"></span>
+                            <span class="ir-room" style="grid-area: 4 / 2"><img src="/images/i-revolve-therefore-i-am/web/door-1h.webp" alt="" width="280" height="390" loading="lazy"></span>
+                            <span class="ir-room" style="grid-area: 4 / 1"><img src="/images/i-revolve-therefore-i-am/web/door-2b.webp" alt="" width="280" height="391" loading="lazy"></span>
+                            <span class="ir-room" style="grid-area: 3 / 1"><img src="/images/i-revolve-therefore-i-am/web/door-1b.webp" alt="" width="280" height="391" loading="lazy"><img class="ir-meeple" src="/images/i-revolve-therefore-i-am/web/meeple-g.webp" alt="" width="186" height="250" loading="lazy"></span>
+                            <span class="ir-room" style="grid-area: 2 / 1"><img src="/images/i-revolve-therefore-i-am/web/door-1b.webp" alt="" width="280" height="391" loading="lazy"></span>
+                        <span class="ir-open"><img src="/images/i-revolve-therefore-i-am/web/memory-68.webp" alt="" width="520" height="724" loading="lazy"><img src="/images/i-revolve-therefore-i-am/web/memory-64.webp" alt="" width="520" height="724" loading="lazy"><img src="/images/i-revolve-therefore-i-am/web/memory-76.webp" alt="" width="520" height="724" loading="lazy"><img src="/images/i-revolve-therefore-i-am/web/memory-83.webp" alt="" width="520" height="725" loading="lazy"><img src="/images/i-revolve-therefore-i-am/web/memory-60.webp" alt="" width="520" height="724" loading="lazy"><img src="/images/i-revolve-therefore-i-am/web/memory-94.webp" alt="" width="520" height="724" loading="lazy"></span>
+                    </div>
+                </li>
+                <li class="ab-step">
+                    <div class="ab-step-text">
+                        <h3>Take the action of the room you stop in</h3>
+                        <p>Each room lets you do something different: draw cards, construct memories, or climb the Mind Track. How far to go and where to stop is the heart of every turn.</p>
+                    </div>
+                    <ul class="ir-floors">
+                        <li><img src="/images/i-revolve-therefore-i-am/web/floor-1.webp" alt="" width="360" height="258" loading="lazy"><span>Draw 3 Memory cards</span></li>
+                        <li><img src="/images/i-revolve-therefore-i-am/web/floor-5.webp" alt="" width="360" height="258" loading="lazy"><span>Take 1 open card and 1 Psychic Light</span></li>
+                        <li><img src="/images/i-revolve-therefore-i-am/web/floor-6.webp" alt="" width="360" height="258" loading="lazy"><span>Psychoanalysis action</span></li>
+                        <li><img src="/images/i-revolve-therefore-i-am/web/floor-12.webp" alt="" width="360" height="258" loading="lazy"><span>Construction action, or draw 2 cards</span></li>
+                    </ul>
+                </li>
+                <li class="ab-step">
+                    <div class="ab-step-text">
+                        <h3>Construct memories and grow stronger</h3>
+                        <p>Once you construct a Memory card, you can use its keys every turn, and its effect becomes yours. With more keys, you can travel even farther next time.</p>
+                    </div>
+                    <div class="ir-card"><img src="/images/i-revolve-therefore-i-am/web/memory-78.webp" alt="The Memory card “夕暮れの約束”" width="640" height="891" loading="lazy"><span class="ir-call is-l" style="--y: 9"><b>Energy</b>the cost to construct it</span><span class="ir-call is-l" style="--y: 68"><b>Effect</b>yours once constructed</span><span class="ir-call is-l" style="--y: 90"><b>Recall effect</b>triggers when you stop in its room</span><span class="ir-call is-r" style="--y: 10"><b>Score</b>reach 20 to win</span><span class="ir-call is-r" style="--y: 27"><b>Key</b>opens the doors</span></div>
+                </li>
+            </ol>
+            <p class="link-btns"><span>Full rules</span><a class="link-btn" href="https://www.dropbox.com/scl/fi/nqy4mjsayrhvmont88egp/I-Revolve-Therefore-I-Am-Rulebook-EN.pdf?rlkey=enqu0nu1kjqges594x1rfdyux&dl=0" target="_blank" rel="noopener">Rulebook (PDF, English)</a><a class="link-btn" href="https://www.dropbox.com/scl/fi/pwz8kr5cij0nat00suuff/rulebook_web.pdf?rlkey=xuimlfgetq3h8ligst38p1v12&st=huz3xhgg&dl=0" target="_blank" rel="noopener">Rulebook (PDF, Japanese)</a></p>
+            <div class="ab-pv"><iframe src="https://www.youtube.com/embed/KagXeBKv4WM" title="How to Play I Revolve, Therefore I Am" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
             <p>The videos below are in Japanese.</p>
-            <p><iframe class="youtube-video-pc" src="https://www.youtube.com/embed/8a5asdzGMEQ?si=tT8qUFz_xvJ8YsKd" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
-            <p><iframe class="youtube-shorts-pc" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" frameborder="0" referrerpolicy="strict-origin-when-cross-origin" src="https://youtube.com/embed/k_673J0Jczo" title="我廻る、故に我あり 【 #ゲムマ2025秋 新作】  #shorts"></iframe></p>
-            <p><iframe class="youtube-video-pc" src="https://www.youtube.com/embed/tVnxdz-PxrA?si=YPhUFaMruLUNvOWs" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
+            <div class="pe-videos"><iframe src="https://www.youtube.com/embed/tVnxdz-PxrA" title="【ゲームマーケット2025秋】我廻る、故に我あり ルール解説【ボードゲーム】" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><iframe class="is-tall" src="https://www.youtube.com/embed/k_673J0Jczo" title="我廻る、故に我あり 【 #ゲムマ2025秋 新作】 #shorts" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+        </div>
+    </section>
 
-            <h3>Full rules</h3>
-            <p>The full rules are in the rulebook. A Japanese rulebook is also available.</p>
-            <p class="link-btns"><a class="link-btn" href="https://www.dropbox.com/scl/fi/nqy4mjsayrhvmont88egp/I-Revolve-Therefore-I-Am-Rulebook-EN.pdf?rlkey=enqu0nu1kjqges594x1rfdyux&dl=0" target="_blank" rel="noopener">Rulebook (PDF, English)</a><a class="link-btn" href="https://www.dropbox.com/scl/fi/pwz8kr5cij0nat00suuff/rulebook_web.pdf?rlkey=xuimlfgetq3h8ligst38p1v12&st=huz3xhgg&dl=0" target="_blank" rel="noopener">Rulebook (PDF, Japanese)</a></p>
+    <section id="victory">
+        <div class="ab-wrap">
+            <h2>There are three ways to establish your ego.</h2>
+            <p class="ab-measure">The first player to meet any one of them wins on the spot. But if the Memory deck runs out, everyone loses.</p>
+            <div class="ir-ways">
+                <div>
+                    <div class="ir-fig ir-fan"><img src="/images/i-revolve-therefore-i-am/web/memory-83.webp" alt="" width="520" height="725" loading="lazy"><img src="/images/i-revolve-therefore-i-am/web/memory-60.webp" alt="" width="520" height="724" loading="lazy"><img src="/images/i-revolve-therefore-i-am/web/memory-94.webp" alt="" width="520" height="724" loading="lazy"><b>20<img src="/images/i-revolve-therefore-i-am/web/score.webp" alt="" width="117" height="162" loading="lazy"></b></div>
+                    <h3>Gathered Fragments</h3>
+                    <p>Reach a Construction Score of 20 or more.</p>
+                </div>
+                <div>
+                    <div class="ir-fig ir-lap">
+                        <i style="grid-area: 1 / 1"></i>
+                        <i style="grid-area: 1 / 2"></i>
+                        <i style="grid-area: 1 / 3"></i>
+                        <i style="grid-area: 1 / 4"></i>
+                        <i style="grid-area: 2 / 4"></i>
+                        <i style="grid-area: 3 / 4"></i>
+                        <i style="grid-area: 4 / 4"></i>
+                        <i style="grid-area: 4 / 3"></i>
+                        <i style="grid-area: 4 / 2"></i>
+                        <i style="grid-area: 4 / 1"></i>
+                        <i style="grid-area: 3 / 1"></i>
+                        <i style="grid-area: 2 / 1"></i>
+                        <img src="/images/i-revolve-therefore-i-am/web/meeple-y.webp" alt="" width="186" height="250" loading="lazy">
+                    </div>
+                    <h3>Fleeting Recollection</h3>
+                    <p>Enter all 12 rooms in a single turn.</p>
+                </div>
+                <div>
+                    <div class="ir-fig ir-tower"><img src="/images/i-revolve-therefore-i-am/web/mind-r5.webp" alt="" width="420" height="302" loading="lazy"><img src="/images/i-revolve-therefore-i-am/web/mind-r4.webp" alt="" width="420" height="302" loading="lazy"><span><img src="/images/i-revolve-therefore-i-am/web/mind-r3a.webp" alt="" width="420" height="302" loading="lazy"><img src="/images/i-revolve-therefore-i-am/web/mind-r3b.webp" alt="" width="420" height="302" loading="lazy"></span><img src="/images/i-revolve-therefore-i-am/web/mind-r2.webp" alt="" width="420" height="302" loading="lazy"><span><img src="/images/i-revolve-therefore-i-am/web/mind-r1a.webp" alt="" width="420" height="302" loading="lazy"><img src="/images/i-revolve-therefore-i-am/web/mind-r1b.webp" alt="" width="420" height="302" loading="lazy"></span></div>
+                    <h3>Pinnacle of the Mind</h3>
+                    <p>Reach tier 5 of the Mind Track.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="self">
+        <div class="ab-wrap">
+            <h2>Eight personalities roam the labyrinth.</h2>
+            <p class="ab-measure">You choose your personality at the start. All eight have different abilities, so the way you aim to win changes too.</p>
+            <ul class="ir-selves">
+                <li><span><img src="/images/i-revolve-therefore-i-am/web/self-virtuoso.webp" alt="" width="320" height="520" loading="lazy"></span>Maestro</li>
+                <li><span><img src="/images/i-revolve-therefore-i-am/web/self-consul.webp" alt="" width="326" height="520" loading="lazy"></span>Consul</li>
+                <li><span><img src="/images/i-revolve-therefore-i-am/web/self-architect.webp" alt="" width="339" height="520" loading="lazy"></span>Architect</li>
+                <li><span><img src="/images/i-revolve-therefore-i-am/web/self-logician.webp" alt="" width="376" height="520" loading="lazy"></span>Logician</li>
+                <li><span><img src="/images/i-revolve-therefore-i-am/web/self-entrepreneur.webp" alt="" width="386" height="520" loading="lazy"></span>Entrepreneur</li>
+                <li><span><img src="/images/i-revolve-therefore-i-am/web/self-protector.webp" alt="" width="271" height="520" loading="lazy"></span>Advocate</li>
+                <li><span><img src="/images/i-revolve-therefore-i-am/web/self-adventurer.webp" alt="" width="212" height="520" loading="lazy"></span>Adventurer</li>
+                <li><span><img src="/images/i-revolve-therefore-i-am/web/self-protagonist.webp" alt="" width="317" height="520" loading="lazy"></span>Protagonist</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="memories">
+        <div class="ab-wrap">
+            <h2>99 different memories, 36 different effects.</h2>
+        </div>
+        <ul class="ir-gallery" tabindex="0" aria-label="Memory card art">
+            <li><img src="/images/i-revolve-therefore-i-am/web/frame-34.webp" alt="" width="400" height="400" loading="lazy"><span>Key of Thought</span></li>
+            <li><img src="/images/i-revolve-therefore-i-am/web/frame-48.webp" alt="" width="400" height="400" loading="lazy"><span>Beyond Existence</span></li>
+            <li><img src="/images/i-revolve-therefore-i-am/web/frame-3.webp" alt="" width="400" height="400" loading="lazy"><span>Desolation</span></li>
+            <li><img src="/images/i-revolve-therefore-i-am/web/frame-92.webp" alt="" width="400" height="400" loading="lazy"><span>Moment of Victory</span></li>
+            <li><img src="/images/i-revolve-therefore-i-am/web/frame-65.webp" alt="" width="400" height="400" loading="lazy"><span>Deep in Thought</span></li>
+            <li><img src="/images/i-revolve-therefore-i-am/web/frame-62.webp" alt="" width="400" height="400" loading="lazy"><span>Self-Contradiction</span></li>
+            <li><img src="/images/i-revolve-therefore-i-am/web/frame-56.webp" alt="" width="400" height="400" loading="lazy"><span>Line of Justice</span></li>
+            <li><img src="/images/i-revolve-therefore-i-am/web/frame-88.webp" alt="" width="400" height="400" loading="lazy"><span>Ark of Knowledge</span></li>
+            <li><img src="/images/i-revolve-therefore-i-am/web/frame-36.webp" alt="" width="400" height="400" loading="lazy"><span>Endless Routine</span></li>
+            <li><img src="/images/i-revolve-therefore-i-am/web/frame-99.webp" alt="" width="400" height="400" loading="lazy"><span>Inherited Wishes</span></li>
+            <li><img src="/images/i-revolve-therefore-i-am/web/frame-29.webp" alt="" width="400" height="400" loading="lazy"><span>Ancient Beauty</span></li>
+            <li><img src="/images/i-revolve-therefore-i-am/web/frame-66.webp" alt="" width="400" height="400" loading="lazy"><span>Great Leader</span></li>
+        </ul>
+    </section>
+
+    <section id="contents">
+        <div class="ab-wrap">
+            <h2>Components</h2>
+            <div class="ab-columns ir-contents">
+                <dl class="ab-contents">
+                    <div><dt>Memory cards (120 level 1, 24 level 2)</dt><dd>144</dd></div>
+                    <div><dt>Floor cards</dt><dd>12</dd></div>
+                    <div><dt>Initial Ego cards</dt><dd>8</dd></div>
+                    <div><dt>Enhanced Ego cards</dt><dd>5</dd></div>
+                    <div><dt>Goal cards</dt><dd>7</dd></div>
+                </dl>
+                <dl class="ab-contents">
+                    <div><dt>Mind Track cards</dt><dd>9</dd></div>
+                    <div><dt>Tokens</dt><dd>60</dd></div>
+                    <div><dt>Meeples</dt><dd>4</dd></div>
+                    <div><dt>Cubes</dt><dd>4</dd></div>
+                </dl>
+            </div>
+            <p>Card text is printed in Japanese. You can read the rulebook in English as a PDF.</p>
         </div>
     </section>
 
     <section id="purchase">
-        <div class="content-container">
-            <h2>Buy</h2>
-            <p class="link-btns"><span>Online store (shipping within Japan)</span><a class="link-btn" href="https://danjiriconcerto.booth.pm/" target="_blank" rel="noopener">BOOTH</a></p>
-            <p>Reservations for Game Market 2026 Spring are now closed. Thank you to everyone who reserved a copy!</p>
+        <div class="ab-wrap ab-columns">
+            <div>
+                <h2>Buy</h2>
+                <p class="link-btns"><span>Online store (shipping within Japan)</span><a class="link-btn" href="https://danjiriconcerto.booth.pm/" target="_blank" rel="noopener">BOOTH</a></p>
+                <p>Reservations for Game Market 2026 Spring are now closed. Thank you to everyone who reserved a copy!</p>
+            </div>
+            <div id="faq">
+                <h2>FAQ</h2>
+                <p>Our FAQ page is currently available in Japanese only.</p>
+                <p>If your question is not covered, please reach us through the contact page.</p>
+                <p class="link-btns"><a class="link-btn" href="/i-revolve-therefore-i-am/faq.html">FAQ page (Japanese)</a><a class="link-btn" href="/contact-en.html">Contact page</a></p>
+            </div>
         </div>
     </section>
 
     <section id="bga">
-        <div class="content-container">
+        <div class="ab-wrap">
             <h2>Online version (Board Game Arena)</h2>
             <p>Official Board Game Arena adaptation: I Revolve, Therefore I Am is designed and published by Danjiri Concerto, and we are adapting it for <a href="https://boardgamearena.com/" target="_blank" rel="noopener">Board Game Arena</a> ourselves. The BGA Studio project "irevolvethereforeiam", developed by our member Zone (BGA username: ZoneTsuyoshi), is the official implementation, and we authorize Board Game Arena to publish it. We contact Board Game Arena from the email address on our <a href="/contact-en.html">contact page</a>. BoardGameGeek: <a href="https://boardgamegeek.com/boardgame/481968/i-revolve-therefore-i-am" target="_blank" rel="noopener">I Revolve, Therefore I Am</a> / <a href="https://boardgamegeek.com/boardgamepublisher/64662/danjiri-concerto" target="_blank" rel="noopener">Danjiri Concerto</a>.</p>
-        </div>
-    </section>
-
-    <section id="faq">
-        <div class="content-container">
-            <h2>FAQ</h2>
-            <p>Our FAQ page is currently available in Japanese only.</p>
-            <p>If your question is not covered, please reach us through the contact page.</p>
-            <p class="link-btns"><a class="link-btn" href="/i-revolve-therefore-i-am/faq.html">FAQ page (Japanese)</a><a class="link-btn" href="/contact-en.html">Contact page</a></p>
         </div>
     </section>
 
     <div id="footer-placeholder"></div>
     <script>
         loadHtml("footer-placeholder", "/footer-en.html");
+
+        // ヒーローの灯り: マウスのあるところだけ、迷宮が明るく見える（位置は CSS の --mx・--my）
+        (function () {
+            var hero = document.getElementById("hero-ir");
+            if (!window.matchMedia("(hover: hover)").matches) return;
+            hero.addEventListener("pointermove", function (e) {
+                var r = hero.getBoundingClientRect();
+                hero.style.setProperty("--mx", (e.clientX - r.left) + "px");
+                hero.style.setProperty("--my", (e.clientY - r.top) + "px");
+            });
+        })();
     </script>
 </body>
 </html>

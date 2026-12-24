@@ -1,107 +1,103 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
+    <meta name="google-site-verification" content="Pi44q8qMI93649FodMcUiID0i6rDOn7qTEnQZ6qggtM" />
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="だんじり協奏曲 — ボードゲーム制作サークル。MINIMUM JOURNEY・我廻る、故に我ありを制作。">
+    <meta name="description" content="だんじり協奏曲 — ボードゲーム制作サークル。MINIMUM JOURNEY・PROJECT EDGEWORTH・我廻る、故に我ありを制作。">
     <title>だんじり協奏曲</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&display=swap">
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@1,600&family=M+PLUS+2:wght@700;800&family=Noto+Sans+JP:wght@300;400;500;700&family=Shippori+Mincho+B1:wght@800&family=Zen+Kaku+Gothic+New:wght@900&display=swap">
+    <link rel="stylesheet" href="/css/style.css">
     <link rel="icon" href="/images/logos/favicon-192.png" type="image/png">
     <link rel="apple-touch-icon" href="/images/logos/apple-touch-icon.png">
     <link rel="alternate" hreflang="ja" href="/index.html">
     <link rel="alternate" hreflang="en" href="/index-en.html">
-    <meta name="google-site-verification" content="Pi44q8qMI93649FodMcUiID0i6rDOn7qTEnQZ6qggtM" />
     <script src="/loadHtml.js"></script>
     <script src="/device-detection.js"></script>
 </head>
-<body>
+<body class="page-ab page-top">
     <div id="navbar-placeholder"></div>
 
-    <section id="hero" class="hero-brand">
-        <div class="content-container">
-            <h2><img src="/images/logos/danjiri-concerto/lockup-dark.png" alt="だんじり協奏曲 DANJIRI CONCERTO" width="1500" height="480" class="hero-lockup"></h2>
-            <p>ボードゲーム制作サークル</p>
+    <section id="hero-top">
+        <div class="ab-wrap">
+            <h2><img class="top-lockup" src="/images/logos/danjiri-concerto/lockup-dark.png" alt="だんじり協奏曲 DANJIRI CONCERTO" width="1500" height="480"></h2>
+            <p class="top-what">ボードゲーム制作サークル</p>
+            <!-- 箱の棚。押すと、下のそのゲームの所へ飛ぶ。箱を足すときは、左から新しい順 -->
+            <nav class="top-shelf" aria-label="ゲーム一覧">
+                <a class="is-sigma" href="#crew-dual"><img src="/images/top/box-sigma.webp" alt="MINIMUM JOURNEY CREW &amp; DUAL Σ" width="407" height="620"></a>
+                <a class="is-pi" href="#crew-dual"><img src="/images/top/box-pi.webp" alt="MINIMUM JOURNEY CREW &amp; DUAL Π" width="406" height="620"></a>
+                <a class="is-ab" href="#abyss-blur"><img src="/images/top/box-ab.webp" alt="MINIMUM JOURNEY ABYSS &amp; BLUR 第二版" width="423" height="620"></a>
+                <a class="is-pe" href="#project-edgeworth"><img src="/images/top/box-pe.webp" alt="PROJECT EDGEWORTH" width="492" height="740"></a>
+                <a class="is-ir" href="#i-revolve"><img src="/images/i-revolve-therefore-i-am/web/box.webp" alt="我廻る、故に我あり" width="502" height="650"></a>
+            </nav>
         </div>
     </section>
 
-    <section id="games">
-        <div class="content-container">
-            <h2>ゲーム一覧</h2>
+    <!-- ゲーム 1 本ごとに、その世界の絵を画面の幅いっぱいに見せる。新しいものを上に置く -->
+    <div id="games">
+        <section id="crew-dual" class="top-game top-cd">
+            <div class="top-scene"><img src="/images/minimum-journey/crew-dual/desk.webp" alt="" width="1500" height="1060" loading="lazy"></div>
+            <div class="ab-wrap"><div class="top-text">
+                <h3><img src="/images/minimum-journey/crew-dual/logo.webp" alt="MINIMUM JOURNEY CREW &amp; DUAL Σ・Π" width="1000" height="558" loading="lazy"></h3>
+                <p class="ab-catch">光があれば、影もある。</p>
+                <p>1箱で遊べる独立拡張が2箱。34の国家から1つを選び、祝福の「聖域」と呪いの「禁域」の遺物を集めて、宇宙の果てを目指すゲーム。</p>
+                <dl class="ab-facts">
+                    <div><dt>人数</dt><dd>2〜6人</dd></div>
+                    <div><dt>時間</dt><dd>20〜30分</dd></div>
+                    <div><dt>複雑度（BGG）</dt><dd>2.3 / 5.0</dd></div>
+                </dl>
+                <p class="ab-actions"><a class="ab-button" href="/minimum-journey/crew-dual/index.html">くわしく見る</a></p>
+            </div></div>
+        </section>
 
-            <!-- MINIMUM JOURNEY（CREW & DUAL と第二版） -->
-            <div class="game-group">
-                <a href="/minimum-journey/crew-dual/index.html" class="game-card">
-                    <div class="game-card-img">
-                        <img src="/images/minimum-journey/crew-dual/thumbnail.webp" alt="MINIMUM JOURNEY CREW &amp; DUAL Σ・Π" width="1600" height="800">
-                    </div>
-                    <div class="game-card-body">
-                        <h3>MINIMUM JOURNEY CREW &amp; DUAL Σ・Π</h3>
-                        <p class="game-card-tagline">光があれば、影もある。</p>
-                        <p class="game-card-desc">1箱で遊べる独立拡張が2箱。34の国家から1つを選び、祝福の「聖域」と呪いの「禁域」の遺物を集めて、宇宙の果てを目指すゲーム。</p>
-                        <ul class="expansion-specs">
-                            <li>2〜6人</li>
-                            <li>20〜30分</li>
-                            <li>BGG複雑度 2.3/5.0</li>
-                        </ul>
-                    </div>
-                </a>
-                <a href="/minimum-journey/abyss-blur/index.html" class="game-card">
-                    <div class="game-card-img">
-                        <img src="/images/minimum-journey/abyss-blur/thumbnail.webp" alt="MINIMUM JOURNEY ABYSS &amp; BLUR 第二版" width="1600" height="800">
-                    </div>
-                    <div class="game-card-body">
-                        <h3>MINIMUM JOURNEY ABYSS &amp; BLUR 第二版</h3>
-                        <p class="game-card-tagline">宇宙探査も、コスパの時代！？</p>
-                        <p class="game-card-desc">デッキ構築×チキンレースの基本セットに、拡張2種（ABYSS・BLUR）を同梱。引くほど強くなり、1人だけ引いたら失敗する、宇宙開発競争のゲーム。</p>
-                        <ul class="expansion-specs">
-                            <li>2〜6人</li>
-                            <li>20〜30分</li>
-                            <li>BGG複雑度 2.2/5.0</li>
-                        </ul>
-                    </div>
-                </a>
-                <p class="link-btns game-group-note"><a class="link-btn" href="/minimum-journey/index.html">MINIMUM JOURNEY の箱の一覧</a><a class="link-btn" href="/minimum-journey/v1/index.html">初版のページ</a></p>
+        <section id="abyss-blur" class="top-game top-ab is-flip">
+            <div class="ab-wrap"><div class="top-text">
+                <h3><img src="/images/minimum-journey/abyss-blur/logo.webp" alt="MINIMUM JOURNEY ABYSS &amp; BLUR 第二版" width="1000" height="475" loading="lazy"></h3>
+                <p class="ab-catch">宇宙探査も、コスパの時代！？</p>
+                <p>デッキ構築×チキンレースの基本セットに、拡張2種（ABYSS・BLUR）を同梱。引くほど強くなり、1人だけ引いたら失敗する、宇宙開発競争のゲーム。</p>
+                <dl class="ab-facts">
+                    <div><dt>人数</dt><dd>2〜6人</dd></div>
+                    <div><dt>時間</dt><dd>20〜30分</dd></div>
+                    <div><dt>複雑度（BGG）</dt><dd>2.2 / 5.0</dd></div>
+                </dl>
+                <p class="ab-actions"><a class="ab-button" href="/minimum-journey/abyss-blur/index.html">くわしく見る</a></p>
+                <p class="link-btns"><a class="link-btn" href="/minimum-journey/index.html">MINIMUM JOURNEY の箱の一覧</a><a class="link-btn" href="/minimum-journey/v1/index.html">初版のページ</a></p>
             </div>
+            <img class="top-art" src="/images/minimum-journey/abyss-blur/box-glow.webp" alt="" width="1550" height="1352" loading="lazy"></div>
+        </section>
 
-            <!-- PROJECT EDGEWORTH -->
-            <a href="/project-edgeworth/index.html" class="game-card">
-                <div class="game-card-img">
-                    <img src="/images/project-edgeworth/thumbnails/thumbnail_web.png" alt="PROJECT EDGEWORTH" width="2000" height="1125">
-                </div>
-                <div class="game-card-body">
-                    <h3>PROJECT EDGEWORTH</h3>
-                    <p class="game-card-tagline">現場の精度と実行力で、軌道の覇者となれ！</p>
-                    <p class="game-card-desc">軌道に自分だけの通信衛星網を築き上げる、同時アクション選択と軌道設計がアツい通信衛星網構築ゲーム。</p>
-                    <ul class="expansion-specs">
-                        <li>2〜4人</li>
-                        <li>40〜60分</li>
-                        <li>BGG複雑度 2.8/5</li>
-                    </ul>
-                </div>
-            </a>
+        <section id="project-edgeworth" class="top-game top-pe">
+            <div class="top-scene"><img class="pe-board" src="/images/project-edgeworth/web/board.webp" alt="" width="2400" height="960" loading="lazy"><img class="top-sat1" src="/images/project-edgeworth/web/sat-concorde.webp" alt="" width="360" height="209" loading="lazy"><img class="top-sat2" src="/images/project-edgeworth/web/sat-hammer.webp" alt="" width="360" height="191" loading="lazy"></div>
+            <div class="ab-wrap"><div class="top-text">
+                <h3><img src="/images/project-edgeworth/web/logo.webp" alt="PROJECT EDGEWORTH" width="1000" height="221" loading="lazy"></h3>
+                <p class="ab-catch">現場の精度と実行力で、軌道の覇者となれ！</p>
+                <p>軌道に自分だけの通信衛星網を築き上げる、同時アクション選択と軌道設計がアツい通信衛星網構築ゲーム。</p>
+                <dl class="ab-facts">
+                    <div><dt>人数</dt><dd>2〜4人</dd></div>
+                    <div><dt>時間</dt><dd>40〜60分</dd></div>
+                    <div><dt>複雑度（BGG）</dt><dd>2.8 / 5.0</dd></div>
+                </dl>
+                <p class="ab-actions"><a class="ab-button" href="/project-edgeworth/index.html">くわしく見る</a></p>
+            </div></div>
+        </section>
 
-            <!-- 我廻る、故に我あり -->
-            <a href="/i-revolve-therefore-i-am/index.html" class="game-card">
-                <div class="game-card-img">
-                    <img src="/images/i-revolve-therefore-i-am/thumbnail/thumbnail.png" alt="我廻る、故に我あり" width="992" height="496">
-                </div>
-                <div class="game-card-body">
-                    <h3>我廻る、故に我あり</h3>
-                    <p class="game-card-tagline">我こそが第一人格！自我の境地に達せよ！</p>
-                    <p class="game-card-desc">精神世界での競争をテーマにしたエンジンビルドと周遊型ワーカープレイスメントのボードゲーム。</p>
-                    <ul class="expansion-specs">
-                            <li>2〜4人</li>
-                            <li>30〜60分</li>
-                            <li>BGG複雑度 2.6/5.0</li>
-                        </ul>
-                </div>
-            </a>
-
-        </div>
-    </section>
+        <section id="i-revolve" class="top-game top-ir is-flip">
+            <div class="ab-wrap"><div class="top-text">
+                <h3 class="ir-title" aria-label="我廻る、故に我あり"><span class="ir-l1">我<b>廻</b><i>る、</i></span> <span class="ir-l2">故<i>に</i><b>我</b><i>あり</i></span></h3>
+                <p class="ab-catch">我こそが第一人格！<br>自我の境地に達せよ！</p>
+                <p>精神世界での競争をテーマにしたエンジンビルドと周遊型ワーカープレイスメントのボードゲーム。</p>
+                <dl class="ab-facts">
+                    <div><dt>人数</dt><dd>2〜4人</dd></div>
+                    <div><dt>時間</dt><dd>30〜60分</dd></div>
+                    <div><dt>複雑度（BGG）</dt><dd>2.6 / 5.0</dd></div>
+                </dl>
+                <p class="ab-actions"><a class="ab-button" href="/i-revolve-therefore-i-am/index.html">くわしく見る</a></p>
+            </div>
+            <img class="top-art" src="/images/i-revolve-therefore-i-am/web/box.webp" alt="" width="502" height="650" loading="lazy"></div>
+        </section>
+    </div>
 
     <div id="footer-placeholder"></div>
     <script>

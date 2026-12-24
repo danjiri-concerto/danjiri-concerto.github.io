@@ -51,6 +51,23 @@ URL: `https://danjiri-concerto.github.io/`
 - 前の URL `/minimum-journey-abyss/`・`/minimum-journey-blur/`（日英とも）は、`v1/` の下へ送る転送ページ。貼られたリンクがあるので消さない。ナビなどのサイト内リンクは新しい URL に向ける。sitemap には載せない。
 - `minimum-journey/data/faq-data.json` は旧版用なので、新版の Q&A で上書きしない。
 
+### トップ・PROJECT EDGEWORTH・我廻る の作り（2026-12-24 に作り直し）
+
+3 つとも `body.page-ab`（MINIMUM JOURNEY の新版と同じ部品 `.ab-*`）に、ページごとのクラスを足した形。色と見出しの字は CSS 変数（`--ab-navy`・`--ab-cream`・`--ab-blue`＝ボタン・`--ab-link`・`--ab-display`）で替える。目次は置かない。
+
+| ページ | クラス | 見た目 | 足した部品 |
+|---|---|---|---|
+| トップ | `page-top` | ロゴと箱の棚（`.top-shelf`。押すと下のゲームへ飛ぶ）→ ゲームごとに画面の幅いっぱいの帯（`.top-game`） | `.top-*` |
+| PROJECT EDGEWORTH | `page-pe` | 夜の紺。先頭は、盤の上を衛星が飛び「圏外」が「つながる」に変わる | `.pe-*` |
+| 我廻る | `page-ir` | 灯りのともる迷宮と箱。PC ではマウスのまわりだけ迷宮が明るくなる | `.ir-*` |
+
+- ルールの図は、カードやコマの絵を HTML で並べたもの。図の中の字は HTML にあるので、直すときは日英とも HTML を直す。英語ページのカードは日本語版の絵で、日本語だと添えてある。
+- **FAQ・エラッタのページは作り直していない**（前からある `body.page-edgeworth` など）。`.pe-chip` と `.pe-faq-*` は FAQ の部品なので、紹介ページでは使わない（札は `.pe-signal`）。
+- `#cards`・`#story`・`#purchase` などの ID はほかのページにもあるので、CSS では必ず `.page-pe`・`.page-ir` を付けて書く。
+- 画像は `images/top/`・`images/project-edgeworth/web/`・`images/i-revolve-therefore-i-am/web/`。元の絵は `../project-edgeworth-movie`（盤・コマは `work/thumbs/art.py` で描く）と `../i-revolve-therefore-i-am-movie/materials/`。
+- 我廻るの英語の用語は、英語ルールブックと `../i-revolve-threfore-i-am-bga/docs/specs/002-card-data.md` に合わせる。
+- `#bga` の段落は、BGA の証明なので文を変えない。
+
 ### 龍翔蛇尾の転送
 
 龍翔蛇尾の遊ぶ人向けのウェブ（段ごとのページ・Q&A など）は、このサイトではなく Cloudflare の専用サイト `https://ryusho-dabi.pages.dev/` で作る（リポジトリ `../drake`）。箱の QR は `https://danjiri-concerto.github.io/ryusho-dabi/...` で刷り、`/ryusho-dabi/` の下のパスは、このサイトから専用サイトの**同じパス**へ転送する。パスの正本は `../drake/docs/urls.md`（★ = QR に刷る）。
@@ -84,13 +101,15 @@ URL: `https://danjiri-concerto.github.io/`
 │   ├── header.webp                # 旧トップページヒーロー画像（現在は game.html のみ）
 │   ├── logos/
 │   │   ├── danjiri-concerto/      # 団体ロゴ（103 巴太鼓）。元データは ../danjiri-concerto-logo/concepts/103-tomoe-ring-wa
-│   │   │   ├── lockup-dark.png    # トップページのバナー（横組み・暗い背景用）
+│   │   │   ├── lockup-dark.png    # トップページの先頭（横組み・暗い背景用）
 │   │   │   ├── mark-dark-160.png  # ヘッダーのアイコン
 │   │   │   └── mark-*.png / lockup-*.png / *.svg  # その他の書き出し（SVG は文字がフォント依存なのでサイトでは PNG を使う）
 │   │   ├── favicon-192.png / favicon-48.png / apple-touch-icon.png  # mark-on-black から作ったファビコン
 │   │   └── danjiri.png            # 旧ロゴ（未使用）
+│   ├── top/                       # トップページ用（箱の切り抜き・薄く敷く紋）
 │   ├── minimum-journey/           # MJ用画像
-│   └── i-revolve-therefore-i-am/ # 我廻る用画像
+│   ├── project-edgeworth/         # EDGEWORTH用画像（web/ = 紹介ページ用）
+│   └── i-revolve-therefore-i-am/  # 我廻る用画像（web/ = 紹介ページ用）
 │
 ├── minimum-journey/
 │   ├── index.html                 # MJ の入口（箱ごとのカード）
@@ -187,9 +206,9 @@ URL: `https://danjiri-concerto.github.io/`
 
 | ID | 用途 |
 |---|---|
-| `#hero` | トップページヒーロー |
+| `#hero-top` / `#hero-pe` / `#hero-ir` | トップページ・PROJECT EDGEWORTH・我廻る のヒーロー |
 | `#hero-mj` | MINIMUM JOURNEY ヒーロー |
-| `#hero-revolve` | 我廻るヒーロー |
+| `#hero-edgeworth` / `#hero-revolve` | EDGEWORTH・我廻る の FAQ などのヒーロー |
 | `#games` | トップページのゲーム一覧 |
 | `#about` / `#rule` / `#reservation` / `#error` / `#faq` | 各ゲームページ内セクション |
 
@@ -207,7 +226,7 @@ URL: `https://danjiri-concerto.github.io/`
    `navbar-desktop.html`・`navbar-mobile.html` と、その `-en` 版のゲームリストに `<li>` を追加
 
 4. **トップページに追加**  
-   `index.html` と `index-en.html` の `#games` セクションに `.game-card` ブロックを追加（新しいものを上に置く）
+   `index.html` と `index-en.html` の `#games` に `.top-game` の帯を、先頭の `.top-shelf` に箱を追加（帯は新しいものを上、棚は左）
 
 5. **sitemap.xml を更新**  
    新ページの URL を日英とも追加

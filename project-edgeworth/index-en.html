@@ -7,7 +7,7 @@
     <title>PROJECT EDGEWORTH</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@700&family=Noto+Sans+JP:wght@300;400;500;700&display=swap">
     <link rel="stylesheet" href="/css/style.css">
     <link rel="icon" href="/images/logos/favicon-192.png" type="image/png">
     <link rel="apple-touch-icon" href="/images/logos/apple-touch-icon.png">
@@ -16,206 +16,251 @@
     <script src="/loadHtml.js"></script>
     <script src="/device-detection.js"></script>
 </head>
-<body class="page-edgeworth">
+<body class="page-ab page-pe">
     <div id="navbar-placeholder"></div>
 
-    <section id="hero-edgeworth" class="page-hero">
-        <div class="hero-lore">
-            <p class="hero-lore-eyebrow">International agreement PROJECT EDGEWORTH ── the race for orbital supremacy</p>
-            <h2 class="hero-lore-title">PROJECT<br>EDGEWORTH</h2>
-            <div class="hero-lore-divider"></div>
-            <p class="hero-lore-quote">Orbit is no longer empty space.<br>Over limited orbital slots and limited frequency bands, nations and companies around the world were locked in a quiet but fierce competition.</p>
-            <p class="hero-lore-tagline">A satellite network-building game</p>
+    <section id="hero-pe">
+        <div class="ab-wrap">
+            <h2><img class="pe-logo" src="/images/project-edgeworth/web/logo.webp" alt="PROJECT EDGEWORTH" width="1000" height="221"></h2>
+            <p class="ab-catch">Leave no place on Earth without a signal.</p>
+            <div class="pe-hero-row">
+                <p>Launch satellites and bring a signal from the sky to the mountains and the sea.<br>A board game about building a satellite network.</p>
+                <div>
+                    <dl class="ab-facts">
+                        <div><dt>Players</dt><dd>2–4</dd></div>
+                        <div><dt>Time</dt><dd>40–60 min</dd></div>
+                        <div><dt>Weight</dt><dd>2.8 / 5</dd></div>
+                    </dl>
+                    <p class="ab-actions"><a class="ab-button" href="#rule">How to play</a><a class="link-btn" href="#purchase">How to buy</a></p>
+                </div>
+            </div>
+        </div>
+        <!-- 盤面の区域の位置（--x・--y）は、board.webp に対する % -->
+        <div class="pe-orbit" role="img" aria-label="A board of hexagonal regions. As satellites fly over, regions change from no signal to connected">
+            <img class="pe-board" src="/images/project-edgeworth/web/board.webp" alt="" width="2400" height="960">
+            <svg viewBox="0 0 1600 640" preserveAspectRatio="none" fill="none" stroke-width="7" stroke-linecap="round">
+                <defs>
+                    <linearGradient id="pe-ty" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1008" y2="0"><stop offset="0" stop-color="#f5b82e" stop-opacity="0"/><stop offset="1" stop-color="#ffd35f"/></linearGradient>
+                    <linearGradient id="pe-tr" gradientUnits="userSpaceOnUse" x1="1600" y1="0" x2="663" y2="0"><stop offset="0" stop-color="#e0102f" stop-opacity="0"/><stop offset="1" stop-color="#ff5a6e"/></linearGradient>
+                </defs>
+                <line x1="-82" y1="298" x2="1008" y2="259" stroke="url(#pe-ty)" pathLength="1" stroke-dasharray="1"/>
+                <line x1="1792" y1="398" x2="663" y2="441" stroke="url(#pe-tr)" pathLength="1" stroke-dasharray="1" style="--wait: 0.5s"/>
+            </svg>
+            <img class="pe-cube" src="/images/project-edgeworth/web/cube-y.webp" alt="" width="72" height="84" style="--x: 17.8; --y: 50.5; --at: 0.8s"><img class="pe-cube" src="/images/project-edgeworth/web/cube-y.webp" alt="" width="72" height="84" style="--x: 40.51; --y: 48.48; --at: 1.6s"><img class="pe-cube" src="/images/project-edgeworth/web/cube-r.webp" alt="" width="72" height="84" style="--x: 88.7; --y: 70.41; --at: 1s"><img class="pe-cube" src="/images/project-edgeworth/web/cube-r.webp" alt="" width="72" height="84" style="--x: 65.17; --y: 72.62; --at: 1.9s">
+            <span class="pe-signal" style="--x: 17.8; --y: 50.5; --at: 0.8s">Connected<i>No signal</i></span><span class="pe-signal" style="--x: 40.51; --y: 48.48; --at: 1.6s">Connected<i>No signal</i></span><span class="pe-signal" style="--x: 88.7; --y: 70.41; --at: 1s">Connected<i>No signal</i></span><span class="pe-signal" style="--x: 65.17; --y: 72.62; --at: 1.9s">Connected<i>No signal</i></span><span class="pe-signal is-out" style="--x: 11.79; --y: 63.98">No signal</span><span class="pe-signal is-out" style="--x: 92.68; --y: 56.59">No signal</span>
+            <img class="pe-sat to-right" src="/images/project-edgeworth/web/sat-concorde.webp" alt="" width="360" height="209" style="--x: 63.03; --y: 46.48; --fx: 70cqw; --fy: 2.45cqw">
+            <img class="pe-sat" src="/images/project-edgeworth/web/sat-hammer.webp" alt="" width="360" height="191" style="--x: 41.44; --y: 74.85; --fx: 62cqw; --fy: -2.2cqw; --wait: 0.5s">
         </div>
     </section>
-
-    <div class="toc">
-        <ul>
-            <li><a href="#about">About</a></li>
-            <li><a href="#story">Story</a></li>
-            <li><a href="#leo">What is a LEO network?</a></li>
-            <li><a href="#contents">Components</a></li>
-            <li><a href="#purchase">Buy / Rulebook</a></li>
-            <li><a href="/project-edgeworth/faq.html">FAQ (Japanese)</a></li>
-            <li><a href="/project-edgeworth/errata.html">Errata (Japanese)</a></li>
-        </ul>
-    </div>
 
     <section id="about">
-        <div class="content-container">
-            <h2>About</h2>
-            <p>PROJECT EDGEWORTH is a satellite operations board game in which you build your very own communication satellite network in orbit.</p>
+        <div class="ab-wrap ab-lead">
+            <h2>Build your own satellite network in orbit.</h2>
             <p>You are the commander of an organization selected by the international body OCC (Orbital Communications Council). You equip your satellites with crew (CREW), devices (DEVICE), and software (SOFTWARE), launch them, and send them around the Earth, establishing communications (proving communication stability) in regions all over the world.</p>
-            <p>Each round, all players secretly choose an action at the same time and reveal them together. <strong>Actions nobody chose are not carried out that round, and you can join in on actions other players chose.</strong> So it is not only about what you want to do, but also about reading what the others are likely to pick.</p>
+            <p>The goal of the game is to build a better communication satellite network than any other organization.</p>
+            <p>The video below is in Japanese.</p>
+            <div class="ab-pv"><iframe src="https://www.youtube-nocookie.com/embed/rqmTDy8NKSo" title="【PV】PROJECT EDGEWORTH ｜ 通信衛星網を構築し、軌道の覇者となれ！" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+        </div>
+    </section>
 
-            <div class="spec-list">
-                <div class="spec-item">
-                    <span class="spec-label">Players</span>
-                    <span class="spec-value">2–4</span>
-                </div>
-                <div class="spec-item">
-                    <span class="spec-label">Play time</span>
-                    <span class="spec-value">40–60 min</span>
-                </div>
-                <div class="spec-item">
-                    <span class="spec-label">Weight</span>
-                    <span class="spec-value">2.8/5</span>
-                </div>
-            </div>
+    <section id="rule">
+        <div class="ab-wrap">
+            <h2>It is always your turn.</h2>
+            <p class="ab-measure">Each round, all players secretly choose an action at the same time and reveal them together. Actions nobody chose are not carried out that round, and you can join in on actions other players chose. So it is not only about what you want to do, but also about reading what the others are likely to pick.</p>
+            <ul class="pe-actions" aria-label="Example with four players: Budget, Launch / Turn and Link were chosen; Deploy and Proposal were not">
+                <li>
+                    <div class="pe-picks"><img src="/images/project-edgeworth/web/base-r.webp" alt="" width="100" height="139" loading="lazy"></div>
+                    <div class="pe-tile" style="--c1: #a8841f; --c2: #4a4412"><b>Ⅰ</b><img src="/images/project-edgeworth/web/icon-budget.webp" alt="" width="117" height="116" loading="lazy"><span>Budget</span></div>
+                    <p class="pe-state">Everyone does it</p>
+                </li>
+                <li class="is-off">
+                    <div class="pe-picks"></div>
+                    <div class="pe-tile" style="--c1: #8a2b8c; --c2: #33113a"><b>Ⅱ</b><img src="/images/project-edgeworth/web/icon-deploy.webp" alt="" width="96" height="97" loading="lazy"><span>Deploy</span></div>
+                    <p class="pe-state">Skipped</p>
+                </li>
+                <li>
+                    <div class="pe-picks"><img src="/images/project-edgeworth/web/base-b.webp" alt="" width="100" height="138" loading="lazy"><img src="/images/project-edgeworth/web/base-g.webp" alt="" width="100" height="138" loading="lazy"></div>
+                    <div class="pe-tile" style="--c1: #a34c42; --c2: #43200f"><b>Ⅲ</b><img src="/images/project-edgeworth/web/icon-launch.webp" alt="" width="84" height="98" loading="lazy"><span>Launch / Turn</span></div>
+                    <p class="pe-state">Everyone does it</p>
+                </li>
+                <li>
+                    <div class="pe-picks"><img src="/images/project-edgeworth/web/base-y.webp" alt="" width="100" height="138" loading="lazy"></div>
+                    <div class="pe-tile" style="--c1: #5e9b3a; --c2: #0f4a22"><b>Ⅳ</b><img src="/images/project-edgeworth/web/icon-link.webp" alt="" width="102" height="75" loading="lazy"><span>Link</span></div>
+                    <p class="pe-state">Everyone does it</p>
+                </li>
+                <li class="is-off">
+                    <div class="pe-picks"></div>
+                    <div class="pe-tile" style="--c1: #a26a48; --c2: #452c12"><b>Ⅴ</b><img src="/images/project-edgeworth/web/icon-plan.webp" alt="" width="107" height="106" loading="lazy"><span>Proposal</span></div>
+                    <p class="pe-state">Skipped</p>
+                </li>
+            </ul>
 
-            <div class="game-shot">
-                <img src="/images/project-edgeworth/thumbnails/thumbnail_web.png" alt="PROJECT EDGEWORTH overview" width="2000" height="1125">
-            </div>
-
-            <h3>Videos</h3>
-            <div class="video-embed">
-                <iframe src="https://www.youtube-nocookie.com/embed/Fik4noHm1Tc"
-                        title="PROJECT EDGEWORTH | How to Play: Setup &amp; Complete Rules"
-                        loading="lazy"
-                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                        referrerpolicy="strict-origin-when-cross-origin"
-                        allowfullscreen></iframe>
-            </div>
+            <h2 class="pe-next">Upgrade, launch, connect.</h2>
+            <ol class="ab-steps">
+                <li class="ab-step">
+                    <div class="ab-step-text">
+                        <h3>Upgrade your satellites</h3>
+                        <p>Deploy project cards onto your satellite cards, and turn each satellite into something uniquely yours with crew, devices, and software. The more cards you add, the taller the rocket grows.</p>
+                    </div>
+                    <div class="pe-stack" role="img" aria-label="A satellite card with 0, 1, 2 and 4 project cards stacked on it"><img src="/images/project-edgeworth/web/rocket-0.webp" alt="" width="420" height="303" loading="lazy"><img src="/images/project-edgeworth/web/rocket-1.webp" alt="" width="420" height="624" loading="lazy"><img src="/images/project-edgeworth/web/rocket-2.webp" alt="" width="420" height="868" loading="lazy"><img src="/images/project-edgeworth/web/rocket-4.webp" alt="" width="420" height="1355" loading="lazy"></div>
+                </li>
+                <li class="ab-step">
+                    <div class="ab-step-text">
+                        <h3>Launch your satellites</h3>
+                        <p>Launch a satellite from the region that holds your launch site, choosing the direction you want it to travel. It then keeps moving one region per round in that direction.</p>
+                    </div>
+                    <div class="pe-launch" role="img" aria-label="From the launch site, one of six directions is chosen; the satellite moves one region to the right each round">
+                        <img src="/images/project-edgeworth/web/region-ab.webp" alt="" width="1200" height="534" loading="lazy">
+                        <svg viewBox="0 0 1200 534"><path d="M590 267 H1108" stroke="#f5b82e" stroke-width="7" stroke-dasharray="2 18" stroke-linecap="round"/><circle cx="923" cy="267" r="13" fill="#f5b82e" stroke="#0a1430" stroke-width="3"/><circle cx="1108" cy="267" r="13" fill="#f5b82e" stroke="#0a1430" stroke-width="3"/><path d="M-13 -12 L17 0 L-13 12 L-6 0 Z" transform="translate(630 267) rotate(0)" fill="#f5b82e" opacity="1" stroke="#0a1430" stroke-width="3"/><path d="M-13 -12 L17 0 L-13 12 L-6 0 Z" transform="translate(592 194) rotate(-60)" fill="#fff" opacity="0.85" stroke="#0a1430" stroke-width="3"/><path d="M-13 -12 L17 0 L-13 12 L-6 0 Z" transform="translate(516 194) rotate(-120)" fill="#fff" opacity="0.85" stroke="#0a1430" stroke-width="3"/><path d="M-13 -12 L17 0 L-13 12 L-6 0 Z" transform="translate(478 267) rotate(180)" fill="#fff" opacity="0.85" stroke="#0a1430" stroke-width="3"/><path d="M-13 -12 L17 0 L-13 12 L-6 0 Z" transform="translate(516 340) rotate(120)" fill="#fff" opacity="0.85" stroke="#0a1430" stroke-width="3"/><path d="M-13 -12 L17 0 L-13 12 L-6 0 Z" transform="translate(592 340) rotate(60)" fill="#fff" opacity="0.85" stroke="#0a1430" stroke-width="3"/></svg>
+                        <img class="pe-base" src="/images/project-edgeworth/web/base-b.webp" alt="" width="100" height="138" loading="lazy"><img class="pe-sat to-right" src="/images/project-edgeworth/web/sat-hammer-b.webp" alt="" width="360" height="192" loading="lazy">
+                        <span class="pe-signal">1 region per round</span>
+                    </div>
+                </li>
+                <li class="ab-step">
+                    <div class="ab-step-text">
+                        <h3>Prove communication stability</h3>
+                        <p>Run a communication check in the region directly below one of your satellites, and place a cube there as proof of your achievement.</p>
+                    </div>
+                    <div class="pe-check" role="img" aria-label="A satellite sends a signal to the region directly below, where a cube has been placed">
+                        <img class="pe-board" src="/images/project-edgeworth/web/board.webp" alt="" width="2400" height="960" loading="lazy">
+                        <svg viewBox="0 0 1000 625"><defs><linearGradient id="pe-beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.75"/><stop offset="1" stop-color="#9fd6ff" stop-opacity="0.12"/></linearGradient></defs><path d="M470 150 H530 L692 366 V478 L502 534 L308 486 V374 Z" fill="url(#pe-beam)"/><path d="M498 316 L692 366 V478 L502 534 L308 486 V374 Z" stroke="#fff" stroke-width="6" stroke-linejoin="round" fill="none"/></svg>
+                        <img class="pe-cube" src="/images/project-edgeworth/web/cube-b.webp" alt="" width="72" height="84" loading="lazy"><img class="pe-sat" src="/images/project-edgeworth/web/sat-hammer-b.webp" alt="" width="360" height="192" loading="lazy">
+                        <span class="pe-signal">Connected</span>
+                    </div>
+                </li>
+            </ol>
+            <p class="link-btns"><span>Full rules</span><a class="link-btn" href="https://www.dropbox.com/scl/fi/tvvmt8yepzkjlczs69vqz/PROJECT-EDGEWORTH-Rulebook-EN.pdf?rlkey=inkbyjqf124ccr9faelk7bhgy&dl=0" target="_blank" rel="noopener">Rulebook (PDF, English)</a></p>
+            <div class="ab-pv"><iframe src="https://www.youtube-nocookie.com/embed/Fik4noHm1Tc" title="PROJECT EDGEWORTH | How to Play: Setup &amp; Complete Rules" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
             <p>The videos below are in Japanese.</p>
-            <div class="video-embed">
-                <iframe src="https://www.youtube-nocookie.com/embed/rqmTDy8NKSo"
-                        title="【PV】PROJECT EDGEWORTH ｜ 通信衛星網を構築し、軌道の覇者となれ！"
-                        loading="lazy"
-                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                        referrerpolicy="strict-origin-when-cross-origin"
-                        allowfullscreen></iframe>
-            </div>
-            <div class="video-embed">
-                <iframe src="https://www.youtube-nocookie.com/embed/4eCIUmQ_ot8"
-                        title="7分でわかる！通信衛星網構築ボードゲーム『PROJECT EDGEWORTH』ゲーム紹介【ずんだもん・四国めたん解説】"
-                        loading="lazy"
-                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                        referrerpolicy="strict-origin-when-cross-origin"
-                        allowfullscreen></iframe>
-            </div>
-            <div class="video-embed video-embed-vertical">
-                <iframe src="https://www.youtube-nocookie.com/embed/uWnmP7WTEdY"
-                        title="【#ゲムマ2026秋】PROJECT EDGEWORTH"
-                        loading="lazy"
-                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                        referrerpolicy="strict-origin-when-cross-origin"
-                        allowfullscreen></iframe>
-            </div>
+            <div class="pe-videos"><iframe src="https://www.youtube-nocookie.com/embed/4eCIUmQ_ot8" title="7分でわかる！通信衛星網構築ボードゲーム『PROJECT EDGEWORTH』ゲーム紹介【ずんだもん・四国めたん解説】" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><iframe class="is-tall" src="https://www.youtube-nocookie.com/embed/uWnmP7WTEdY" title="【#ゲムマ2026秋】PROJECT EDGEWORTH" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+        </div>
+    </section>
 
-            <h3>Goal of the game</h3>
-            <p>Build a better communication satellite network than any other organization.</p>
-
-            <h3>The three key actions</h3>
-            <div class="rounded-box-text">
-                <ol>
-                    <li><strong>Upgrade your satellites.</strong> Deploy project cards onto your satellite cards, and turn each satellite into something uniquely yours with crew, devices, and software.</li>
-                    <li><strong>Launch your satellites.</strong> Launch a satellite from a region that holds one of your launch sites, choosing the direction you want it to travel.</li>
-                    <li><strong>Prove communication stability.</strong> Run a communication check in the region directly below one of your satellites, and place a cube there as proof of your achievement.</li>
-                </ol>
+    <section id="replay">
+        <div class="ab-wrap pe-split">
+            <div>
+                <h2>A different orbit every game.</h2>
+                <p>The region boards are modular and double-sided. How you lay out the 8 boards, and which side you use, changes the spread of land and sea every time. A new map means a new place and direction to launch.</p>
             </div>
+            <img src="/images/project-edgeworth/web/orbits.webp" alt="Three different board layouts, each with its own satellite path" width="1300" height="1175" loading="lazy">
+        </div>
+    </section>
 
-            <h3>What makes it fun</h3>
-            <div class="rounded-box-text">
-                <ul>
-                    <li><strong>High replayability.</strong> Double-sided modular boards and project cards whose effects are all unique. Every game brings a completely different map and different combinations.</li>
-                    <li><strong>A near-future setting.</strong> Low Earth orbit satellite networks, the technology behind Starlink. Experience building one as a commander.</li>
-                </ul>
+    <section id="cards">
+        <div class="ab-wrap">
+            <h2>99 project cards, 99 different effects.</h2>
+            <p>Project cards come in three types: crew, devices, and software. Every effect is unique, so every game brings completely different combinations.</p>
+            <ul class="pe-kinds"><li><img src="/images/project-edgeworth/web/icon-crew.webp" alt="" width="98" height="103" loading="lazy">CREW</li><li><img src="/images/project-edgeworth/web/icon-device.webp" alt="" width="94" height="95" loading="lazy">DEVICE</li><li><img src="/images/project-edgeworth/web/icon-software.webp" alt="" width="90" height="90" loading="lazy">SOFTWARE</li></ul>
+            <p>The cards shown on this page are the Japanese edition.</p>
+        </div>
+    </section>
+
+    <section id="leo">
+        <div class="ab-wrap">
+            <h2>What is a LEO satellite network?</h2>
+            <p class="ab-measure">PROJECT EDGEWORTH is based on something being built around the world right now: low Earth orbit (LEO) communication satellite networks. SpaceX&#x27;s Starlink is the best-known example. In Japan, the mobile carrier au offers &quot;au Starlink Direct&quot;, a service that connects smartphones directly to satellites.</p>
+            <div class="pe-leo">
+                <figure>
+                    <svg viewBox="0 0 560 320" role="img" aria-label="Only the area around the base station in the city is connected; mountains, sea and islands have no signal"><rect width="560" height="320" fill="#0d1d47"/><circle cx="128" cy="150" r="132" fill="#9fd6ff" opacity="0.16"/><circle cx="128" cy="150" r="88" fill="#9fd6ff" opacity="0.18"/><path d="M0 260 H220 L262 206 L286 224 L318 162 L356 218 L374 260 H560 V320 H0 Z" fill="#1c5a43"/><path d="M366 260 H560 V320 H392 Q372 292 366 260 Z" fill="#1f6fb8"/><path d="M448 262 Q492 206 540 262 Z" fill="#2f8a5b"/><path d="M384 250 h40 l-8 14 h-24 Z M398 250 v-12 h12 v12" fill="#eaf1fb"/><g fill="#5f7bb5"><rect x="58" y="196" width="26" height="64"/><rect x="88" y="172" width="22" height="88"/><rect x="146" y="184" width="28" height="76"/><rect x="178" y="206" width="24" height="54"/></g><path d="M128 146 L114 260 M128 146 L142 260 M118 226 H138 M121 200 H135" stroke="#eaf1fb" stroke-width="4" fill="none"/><circle cx="128" cy="142" r="7" fill="#f5b82e"/><rect x="80.0" y="81" width="96" height="30" rx="4" fill="#fff"/><text x="128" y="102.5" font-size="16" text-anchor="middle" fill="#0a1430">Connected</text><rect x="256.0" y="123" width="88" height="30" rx="4" fill="#e0102f"/><text x="300" y="144.5" font-size="16" text-anchor="middle" fill="#fff">No signal</text><rect x="358.0" y="199" width="88" height="30" rx="4" fill="#e0102f"/><text x="402" y="220.5" font-size="16" text-anchor="middle" fill="#fff">No signal</text><rect x="452.0" y="159" width="88" height="30" rx="4" fill="#e0102f"/><text x="496" y="180.5" font-size="16" text-anchor="middle" fill="#fff">No signal</text></svg>
+                    <figcaption>Conventional mobile networks</figcaption>
+                    <p>Base stations built on the ground transmit radio waves and cover the area around them. In cities this gives fast, stable connections, but in mountains, on remote islands, or at sea, where there are no base stations, there is no signal.</p>
+                </figure>
+                <figure>
+                    <svg viewBox="0 0 560 320" role="img" aria-label="Satellites overhead connect the city, mountains, sea and islands"><rect width="560" height="320" fill="#0d1d47"/><path d="M110 52 L18 262 H202 Z" fill="#9fd6ff" opacity="0.2"/><path d="M240 52 L148 262 H332 Z" fill="#9fd6ff" opacity="0.2"/><path d="M370 52 L278 262 H462 Z" fill="#9fd6ff" opacity="0.2"/><path d="M480 52 L388 262 H572 Z" fill="#9fd6ff" opacity="0.2"/><path d="M0 260 H220 L262 206 L286 224 L318 162 L356 218 L374 260 H560 V320 H0 Z" fill="#1c5a43"/><path d="M366 260 H560 V320 H392 Q372 292 366 260 Z" fill="#1f6fb8"/><path d="M448 262 Q492 206 540 262 Z" fill="#2f8a5b"/><path d="M384 250 h40 l-8 14 h-24 Z M398 250 v-12 h12 v12" fill="#eaf1fb"/><g fill="#5f7bb5"><rect x="58" y="196" width="26" height="64"/><rect x="88" y="172" width="22" height="88"/><rect x="146" y="184" width="28" height="76"/><rect x="178" y="206" width="24" height="54"/></g><g transform="translate(110 46)"><rect x="-34" y="-8" width="22" height="16" fill="#4c8dff"/><rect x="12" y="-8" width="22" height="16" fill="#4c8dff"/><rect x="-10" y="-10" width="20" height="20" rx="3" fill="#f5b82e"/></g><g transform="translate(240 46)"><rect x="-34" y="-8" width="22" height="16" fill="#4c8dff"/><rect x="12" y="-8" width="22" height="16" fill="#4c8dff"/><rect x="-10" y="-10" width="20" height="20" rx="3" fill="#f5b82e"/></g><g transform="translate(370 46)"><rect x="-34" y="-8" width="22" height="16" fill="#4c8dff"/><rect x="12" y="-8" width="22" height="16" fill="#4c8dff"/><rect x="-10" y="-10" width="20" height="20" rx="3" fill="#f5b82e"/></g><g transform="translate(480 46)"><rect x="-34" y="-8" width="22" height="16" fill="#4c8dff"/><rect x="12" y="-8" width="22" height="16" fill="#4c8dff"/><rect x="-10" y="-10" width="20" height="20" rx="3" fill="#f5b82e"/></g><rect x="80.0" y="125" width="96" height="30" rx="4" fill="#fff"/><text x="128" y="146.5" font-size="16" text-anchor="middle" fill="#0a1430">Connected</text><rect x="252.0" y="123" width="96" height="30" rx="4" fill="#fff"/><text x="300" y="144.5" font-size="16" text-anchor="middle" fill="#0a1430">Connected</text><rect x="354.0" y="199" width="96" height="30" rx="4" fill="#fff"/><text x="402" y="220.5" font-size="16" text-anchor="middle" fill="#0a1430">Connected</text><rect x="448.0" y="159" width="96" height="30" rx="4" fill="#fff"/><text x="496" y="180.5" font-size="16" text-anchor="middle" fill="#0a1430">Connected</text></svg>
+                    <figcaption>LEO satellite networks</figcaption>
+                    <p>A large number of satellites circle the Earth at high speed only about 340–550 km up, working together to cover the planet. Devices talk directly to whichever satellite is passing overhead, so as long as you can see the sky, you may be able to connect even where there are no base stations. LEO networks are also expected to serve as a backup when disasters knock out ground infrastructure.</p>
+                </figure>
+            </div>
+            <table class="pe-compare">
+                <thead><tr><td></td><th scope="col">Conventional</th><th scope="col">LEO</th></tr></thead>
+                <tbody>
+                    <tr><th scope="row">Coverage</th><td>Strong in cities and populated areas</td><td>Strong over wide and remote areas</td></tr>
+                    <tr><th scope="row">Main infrastructure</th><td>Base stations plus a ground network</td><td>Satellites plus ground stations</td></tr>
+                    <tr><th scope="row">Best suited for</th><td>Everyday calls and data</td><td>Disaster backup, remote islands, ships, and mountains</td></tr>
+                    <tr><th scope="row">In a picture</th><td>Covers points from the ground</td><td>Covers whole areas from the sky</td></tr>
+                </tbody>
+            </table>
+            <p class="ab-measure">Neither is simply better. LEO networks provide “communication that reaches far”, and conventional mobile networks provide “communication that supports everyday life”. They compete, but they also complement each other.</p>
+
+            <div class="ab-columns pe-leo-more">
+                <div>
+                    <h3>How it works in the game</h3>
+                    <p>This system translates directly into the rules. Once launched, a satellite keeps moving one region per round in the direction it was launched, and the left and right edges of the board connect, representing one trip around the Earth. You can establish communications only in the region directly below one of your satellites. That is why deciding where, in which direction, and when to launch becomes the design of your satellite network.</p>
+                </div>
+                <div>
+                    <h3>Learn more (in Japanese)</h3>
+                    <ul class="pe-more">
+                        <li><a class="link-btn" href="https://www.au.com/brand/tsunagu/starlink/tech/" target="_blank" rel="noopener">au Starlink Direct: How it connects (au official)</a><span>How smartphones connect directly to satellites at about 340 km altitude</span></li>
+                        <li><a class="link-btn" href="https://www.youtube.com/playlist?list=PLS7azqUNoh8uUgymsdeUaywy1ZGJmjYoz" target="_blank" rel="noopener">au Starlink Direct video guide (au official YouTube playlist)</a></li>
+                        <li><a class="link-btn" href="https://www.au.com/mobile/service/starlink-direct/" target="_blank" rel="noopener">au Starlink Direct service page (au official)</a></li>
+                    </ul>
+                </div>
             </div>
         </div>
     </section>
 
-    <section id="story">
-        <div class="content-container">
-            <h2>Story</h2>
-            <div class="rounded-box">
+    <section id="story" class="pe-story">
+        <div class="ab-wrap pe-split">
+            <div class="ab-measure">
+                <h2>Story</h2>
                 <p>Orbit is no longer empty space. Low Earth orbit is already crowded with countless communication satellites. Some belong to giant state-led projects, others to ambitious ventures backed by private capital. Over limited orbital slots and limited frequency bands, nations and companies around the world were locked in a quiet but fierce competition.</p>
                 <p>Then an international agreement was born: PROJECT EDGEWORTH, a communication infrastructure project shared by the whole world and owned by no single nation or company. Under the leadership of the international body OCC (Orbital Communications Council), organizations selected from around the world take part, each building and proving its own satellite network and competing on the results.</p>
                 <p>The rules are simple. Launching satellites alone means nothing. You must put the right people in the field, choose equipment you can trust, and build robustness into every line of software. Then you must run real communication checks at sites all over the world, from ground stations in the Arctic to relay stations in deserts on the equator, and show results no one can dispute.</p>
                 <p>Only by building up those results can you meet the international certification standards set by PROJECT EDGEWORTH, and only that way can you win the trust and acclaim of the world.</p>
                 <p>Only one question matters: how precisely and how reliably can you run things in the field? You are the commander leading one of these organizations. With precision and execution in the field, become the master of orbit.</p>
             </div>
-        </div>
-    </section>
-
-    <section id="leo">
-        <div class="content-container">
-            <h2>What is a LEO satellite network?</h2>
-            <p>PROJECT EDGEWORTH is based on something being built around the world right now: <strong>low Earth orbit (LEO) communication satellite networks</strong>. SpaceX's Starlink is the best-known example. In Japan, the mobile carrier au offers "au Starlink Direct", a service that connects smartphones directly to satellites.</p>
-
-            <h3>Connecting from the sky, not from towers on the ground</h3>
-            <p>Conventional mobile networks rely on base stations built on the ground. Each one transmits radio waves and covers the area around it. In cities this gives fast, stable connections, but in mountains, on remote islands, or at sea, where there are no base stations, there is no signal.</p>
-            <p>In a LEO network, a large number of satellites circle the Earth at high speed only about 340–550 km up, working together to cover the planet. Devices talk directly to whichever satellite is passing overhead, so <strong>as long as you can see the sky, you may be able to connect even where there are no base stations</strong>. LEO networks are also expected to serve as a backup when disasters knock out ground infrastructure.</p>
-
-            <div class="rounded-box-text">
-                <ul>
-                    <li><strong>Coverage</strong>: LEO is strong over wide and remote areas; conventional mobile networks are strong in cities and populated areas.</li>
-                    <li><strong>Main infrastructure</strong>: LEO uses satellites plus ground stations; conventional networks use base stations plus a ground network.</li>
-                    <li><strong>Best suited for</strong>: LEO for disaster backup, remote islands, ships, and mountains; conventional networks for everyday calls and data.</li>
-                    <li><strong>In a picture</strong>: LEO covers whole areas from the sky; conventional networks cover points from the ground.</li>
-                </ul>
-            </div>
-            <p>Neither is simply better. LEO networks provide "communication that reaches far", and conventional mobile networks provide "communication that supports everyday life". They compete, but they also complement each other.</p>
-
-            <h3>How it works in the game</h3>
-            <p>This system translates directly into the rules. Once launched, a satellite <strong>keeps moving one region per round</strong> in the direction it was launched, and the left and right edges of the board connect, representing one trip around the Earth. You can establish communications <strong>only in the region directly below one of your satellites</strong>. That is why deciding where, in which direction, and when to launch becomes the design of your satellite network.</p>
-
-            <h3>Learn more (in Japanese)</h3>
-            <ul class="link-list">
-                <li><a class="link-btn" href="https://www.au.com/brand/tsunagu/starlink/tech/" target="_blank" rel="noopener">au Starlink Direct: How it connects (au official)</a><span>How smartphones connect directly to satellites at about 340 km altitude</span></li>
-                <li><a class="link-btn" href="https://www.youtube.com/playlist?list=PLS7azqUNoh8uUgymsdeUaywy1ZGJmjYoz" target="_blank" rel="noopener">au Starlink Direct video guide (au official YouTube playlist)</a></li>
-                <li><a class="link-btn" href="https://www.au.com/mobile/service/starlink-direct/" target="_blank" rel="noopener">au Starlink Direct service page (au official)</a></li>
-            </ul>
+            <img src="/images/project-edgeworth/web/keyart.webp" alt="" width="1200" height="1672" loading="lazy">
         </div>
     </section>
 
     <section id="contents">
-        <div class="content-container">
+        <div class="ab-wrap">
             <h2>Components</h2>
+            <ul class="pe-kit">
+                <li><img src="/images/project-edgeworth/web/part-region.webp" alt="" width="544" height="220" loading="lazy"><span>Region boards (double-sided)<b>8</b></span></li>
+                <li><img src="/images/project-edgeworth/web/part-track.webp" alt="" width="292" height="220" loading="lazy"><span>Track board (front: budget, back: prestige)<b>1</b></span></li>
+                <li><img src="/images/project-edgeworth/web/part-project.webp" alt="" width="326" height="220" loading="lazy"><span>Project cards<b>99</b></span></li>
+                <li><img src="/images/project-edgeworth/web/part-satcard.webp" alt="" width="454" height="158" loading="lazy"><span>Satellite cards (5 in each of 4 colors, double-sided)<b>20</b></span></li>
+                <li><img src="/images/project-edgeworth/web/part-mission.webp" alt="" width="327" height="220" loading="lazy"><span>Mission cards<b>10</b></span></li>
+                <li><img src="/images/project-edgeworth/web/part-reward.webp" alt="" width="327" height="220" loading="lazy"><span>Reward cards (double-sided)<b>12</b></span></li>
+                <li><img src="/images/project-edgeworth/web/part-action.webp" alt="" width="496" height="220" loading="lazy"><span>Action cards (5 × 4)<b>20</b></span></li>
+                <li><img src="/images/project-edgeworth/web/part-maya.webp" alt="" width="452" height="110" loading="lazy"><span>Maya chips<b>66</b></span></li>
+                <li><img src="/images/project-edgeworth/web/part-base.webp" alt="" width="462" height="150" loading="lazy"><span>Launch site pieces<b>4</b></span></li>
+                <li><img src="/images/project-edgeworth/web/part-satellite.webp" alt="" width="518" height="92" loading="lazy"><span>Satellite pieces (5 in each of 4 colors)<b>20</b></span></li>
+                <li><img src="/images/project-edgeworth/web/part-cube.webp" alt="" width="374" height="100" loading="lazy"><span>Cubes (16 in each of 4 colors)<b>64</b></span></li>
+                <li><img src="/images/project-edgeworth/web/part-disk.webp" alt="" width="504" height="70" loading="lazy"><span>Disc pieces<b>4</b></span></li>
+                <li><img src="/images/project-edgeworth/web/part-fuel.webp" alt="" width="392" height="110" loading="lazy"><span>Fuel pieces (5 in each of 4 colors)<b>20</b></span></li>
+                <li><img src="/images/project-edgeworth/web/part-rulebook.webp" alt="" width="156" height="220" loading="lazy"><span>Rulebook<b>1</b></span></li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="purchase" class="pe-story">
+        <div class="ab-wrap pe-buy">
+            <img src="/images/project-edgeworth/web/box.webp" alt="The PROJECT EDGEWORTH box" width="760" height="1144" loading="lazy">
             <div>
-            <div class="rounded-box-text">
-                <ul>
-                    <li>8 region boards (double-sided)</li>
-                    <li>1 track board (front: budget track / back: prestige track)</li>
-                    <li>99 project cards</li>
-                    <li>20 satellite cards (5 in each of 4 colors, double-sided)</li>
-                    <li>10 mission cards</li>
-                    <li>12 reward cards (double-sided)</li>
-                    <li>20 action cards (5 × 4)</li>
-                    <li>66 Maya chips</li>
-                    <li>4 launch site pieces</li>
-                    <li>20 satellite pieces (5 in each of 4 colors)</li>
-                    <li>64 cubes (16 in each of 4 colors)</li>
-                    <li>4 disc pieces</li>
-                    <li>20 fuel pieces (5 in each of 4 colors)</li>
-                    <li>1 rulebook</li>
-                </ul>
-            </div>
+                <h2>Buy</h2>
+                <p class="link-btns"><span>Online store (shipping within Japan)</span><a class="link-btn" href="https://danjiriconcerto.booth.pm/items/9001468" target="_blank" rel="noopener">BOOTH</a></p>
+                <p>Reservations for Game Market 2026 Autumn are now closed.</p>
+
+                <h3>For players</h3>
+                <p class="link-btns"><a class="link-btn" href="https://www.dropbox.com/scl/fi/tvvmt8yepzkjlczs69vqz/PROJECT-EDGEWORTH-Rulebook-EN.pdf?rlkey=inkbyjqf124ccr9faelk7bhgy&dl=0" target="_blank" rel="noopener">Rulebook (PDF, English)</a><a class="link-btn" href="https://www.dropbox.com/scl/fi/zinihtqju1uajx8xlkgoy/rulebook.pdf?rlkey=ls362jm5p178jg48bfjrjf8jy&dl=0" target="_blank" rel="noopener">Rulebook (PDF, Japanese)</a><a class="link-btn" href="https://www.dropbox.com/scl/fi/hx3rvg4e1205kgk3ui0pg/introduction_slide.pdf?rlkey=7ffu38p39g5enhwpracffrujg&dl=0">Introduction slides (Japanese)</a></p>
+                <p>Every project card has a unique effect, so questions may come up during play. The FAQ page (Japanese) can be searched by card number or card name, and corrections to the printed components are on the errata page (Japanese). If the FAQ does not answer your question, please reach us through the contact page or by DM on X (formerly Twitter).</p>
+                <p class="link-btns"><a class="link-btn" href="/project-edgeworth/faq.html">FAQ page (Japanese)</a><a class="link-btn" href="/project-edgeworth/errata.html">Errata page (Japanese)</a><a class="link-btn" href="/contact-en.html">Contact page</a><a class="link-btn" href="https://x.com/danjiriconcerto">X (formerly Twitter)</a></p>
             </div>
         </div>
     </section>
 
-    <section id="purchase">
-        <div class="content-container">
-            <h2>Buy / Full rules</h2>
-            <h3>Buy</h3>
-            <p class="link-btns"><span>Online store (shipping within Japan)</span><a class="link-btn" href="https://danjiriconcerto.booth.pm/items/9001468" target="_blank" rel="noopener">BOOTH</a></p>
-            <p>Reservations for Game Market 2026 Autumn are now closed.</p>
-
-            <h3>Full rules</h3>
-            <p class="link-btns"><span>Full rules</span><a class="link-btn" href="https://www.dropbox.com/scl/fi/tvvmt8yepzkjlczs69vqz/PROJECT-EDGEWORTH-Rulebook-EN.pdf?rlkey=inkbyjqf124ccr9faelk7bhgy&dl=0" target="_blank" rel="noopener">Rulebook (PDF, English)</a><a class="link-btn" href="https://www.dropbox.com/scl/fi/zinihtqju1uajx8xlkgoy/rulebook.pdf?rlkey=ls362jm5p178jg48bfjrjf8jy&dl=0" target="_blank" rel="noopener">Rulebook (PDF, Japanese)</a></p>
-            <p class="link-btns"><span>Overview</span><a class="link-btn" href="https://www.dropbox.com/scl/fi/hx3rvg4e1205kgk3ui0pg/introduction_slide.pdf?rlkey=7ffu38p39g5enhwpracffrujg&dl=0">Introduction slides (Japanese)</a></p>
-            <p>Every project card has a unique effect, so questions may come up during play. The FAQ page (Japanese) can be searched by card number or card name, and corrections to the printed components are on the errata page (Japanese). If the FAQ does not answer your question, please reach us through the contact page or by DM on X (formerly Twitter).</p>
-            <p class="link-btns"><a class="link-btn" href="/project-edgeworth/faq.html">FAQ page (Japanese)</a><a class="link-btn" href="/project-edgeworth/errata.html">Errata page (Japanese)</a><a class="link-btn" href="/contact-en.html">Contact page</a><a class="link-btn" href="https://x.com/danjiriconcerto">X (formerly Twitter)</a></p>
-
-            <h3>Online version (Board Game Arena)</h3>
+    <section id="bga">
+        <div class="ab-wrap">
+            <h2>Online version (Board Game Arena)</h2>
             <p>Official Board Game Arena adaptation: PROJECT EDGEWORTH is designed and published by Danjiri Concerto, and we are adapting it for <a href="https://boardgamearena.com/" target="_blank" rel="noopener">Board Game Arena</a> ourselves. The BGA Studio project "projectedgeworth", developed by our member Zone (BGA username: ZoneTsuyoshi), is the official implementation, and we authorize Board Game Arena to publish it. We contact Board Game Arena from the email address on our <a href="/contact-en.html">contact page</a>. BoardGameGeek: <a href="https://boardgamegeek.com/boardgame/481869/project-edgeworth" target="_blank" rel="noopener">PROJECT EDGEWORTH</a> / <a href="https://boardgamegeek.com/boardgamepublisher/64662/danjiri-concerto" target="_blank" rel="noopener">Danjiri Concerto</a>.</p>
 
-            <h3>Design and publishing</h3>
-            <p>Danjiri Concerto (Zone, Maya, Hinoki, Tazukuri)</p>
-            <h3>Artwork</h3>
-            <p>Zone, DALL·E</p>
-            <h3>Playtesters</h3>
-            <p>Mikado Kokusho, Takeru Era, Shosei, Masato, KB, Fuka, Shin-chan, Shacho, Minami, Gama, Dason, Kashai, Saito-kun, Kaito, Niwa, Karen, Assai, Yui</p>
+            <dl class="pe-credits">
+                <div><dt>Design and publishing</dt><dd>Danjiri Concerto (Zone, Maya, Hinoki, Tazukuri)</dd></div>
+                <div><dt>Artwork</dt><dd>Zone, DALL·E</dd></div>
+                <div><dt>Playtesters</dt><dd>Mikado Kokusho, Takeru Era, Shosei, Masato, KB, Fuka, Shin-chan, Shacho, Minami, Gama, Dason, Kashai, Saito-kun, Kaito, Niwa, Karen, Assai, Yui</dd></div>
+            </dl>
         </div>
     </section>
 

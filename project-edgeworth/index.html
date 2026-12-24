@@ -7,7 +7,7 @@
     <title>PROJECT EDGEWORTH</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@900&family=Noto+Sans+JP:wght@300;400;500;700&display=swap">
     <link rel="stylesheet" href="/css/style.css">
     <link rel="icon" href="/images/logos/favicon-192.png" type="image/png">
     <link rel="apple-touch-icon" href="/images/logos/apple-touch-icon.png">
@@ -16,235 +16,254 @@
     <script src="/loadHtml.js"></script>
     <script src="/device-detection.js"></script>
 </head>
-<body class="page-edgeworth">
+<body class="page-ab page-pe">
     <div id="navbar-placeholder"></div>
 
-    <section id="hero-edgeworth" class="page-hero">
-        <div class="hero-lore">
-            <p class="hero-lore-eyebrow">国際協定《PROJECT EDGEWORTH》── 軌道の覇権を懸けて</p>
-            <h2 class="hero-lore-title">PROJECT<br>EDGEWORTH</h2>
-            <div class="hero-lore-divider"></div>
-            <p class="hero-lore-quote">軌道は、もう空白地帯ではない。<br>限られた軌道スロット、限られた周波数帯を巡り、世界中の国家と企業が、静かな、しかし苛烈な競争を繰り広げていた。</p>
-            <p class="hero-lore-tagline">通信衛星網構築ゲーム</p>
+    <section id="hero-pe">
+        <div class="ab-wrap">
+            <h2><img class="pe-logo" src="/images/project-edgeworth/web/logo.webp" alt="PROJECT EDGEWORTH" width="1000" height="221"></h2>
+            <p class="ab-catch">地球から、圏外をなくせ。</p>
+            <div class="pe-hero-row">
+                <p>衛星を打ち上げて、山にも海にも空から電波を届ける。<br>通信衛星網構築ボードゲーム。</p>
+                <div>
+                    <dl class="ab-facts">
+                        <div><dt>人数</dt><dd>2〜4人</dd></div>
+                        <div><dt>時間</dt><dd>40〜60分</dd></div>
+                        <div><dt>複雑度</dt><dd>2.8 / 5</dd></div>
+                    </dl>
+                    <p class="ab-actions"><a class="ab-button" href="#rule">遊び方を見る</a><a class="link-btn" href="#purchase">購入について</a></p>
+                </div>
+            </div>
+        </div>
+        <!-- 盤面の区域の位置（--x・--y）は、board.webp に対する % -->
+        <div class="pe-orbit" role="img" aria-label="六角形の区域が並ぶ盤面。衛星が飛んだあとの区域が、圏外からつながるに変わっていく">
+            <img class="pe-board" src="/images/project-edgeworth/web/board.webp" alt="" width="2400" height="960">
+            <svg viewBox="0 0 1600 640" preserveAspectRatio="none" fill="none" stroke-width="7" stroke-linecap="round">
+                <defs>
+                    <linearGradient id="pe-ty" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1008" y2="0"><stop offset="0" stop-color="#f5b82e" stop-opacity="0"/><stop offset="1" stop-color="#ffd35f"/></linearGradient>
+                    <linearGradient id="pe-tr" gradientUnits="userSpaceOnUse" x1="1600" y1="0" x2="663" y2="0"><stop offset="0" stop-color="#e0102f" stop-opacity="0"/><stop offset="1" stop-color="#ff5a6e"/></linearGradient>
+                </defs>
+                <line x1="-82" y1="298" x2="1008" y2="259" stroke="url(#pe-ty)" pathLength="1" stroke-dasharray="1"/>
+                <line x1="1792" y1="398" x2="663" y2="441" stroke="url(#pe-tr)" pathLength="1" stroke-dasharray="1" style="--wait: 0.5s"/>
+            </svg>
+            <img class="pe-cube" src="/images/project-edgeworth/web/cube-y.webp" alt="" width="72" height="84" style="--x: 17.8; --y: 50.5; --at: 0.8s"><img class="pe-cube" src="/images/project-edgeworth/web/cube-y.webp" alt="" width="72" height="84" style="--x: 40.51; --y: 48.48; --at: 1.6s"><img class="pe-cube" src="/images/project-edgeworth/web/cube-r.webp" alt="" width="72" height="84" style="--x: 88.7; --y: 70.41; --at: 1s"><img class="pe-cube" src="/images/project-edgeworth/web/cube-r.webp" alt="" width="72" height="84" style="--x: 65.17; --y: 72.62; --at: 1.9s">
+            <span class="pe-signal" style="--x: 17.8; --y: 50.5; --at: 0.8s">つながる<i>圏外</i></span><span class="pe-signal" style="--x: 40.51; --y: 48.48; --at: 1.6s">つながる<i>圏外</i></span><span class="pe-signal" style="--x: 88.7; --y: 70.41; --at: 1s">つながる<i>圏外</i></span><span class="pe-signal" style="--x: 65.17; --y: 72.62; --at: 1.9s">つながる<i>圏外</i></span><span class="pe-signal is-out" style="--x: 11.79; --y: 63.98">圏外</span><span class="pe-signal is-out" style="--x: 92.68; --y: 56.59">圏外</span>
+            <img class="pe-sat to-right" src="/images/project-edgeworth/web/sat-concorde.webp" alt="" width="360" height="209" style="--x: 63.03; --y: 46.48; --fx: 70cqw; --fy: 2.45cqw">
+            <img class="pe-sat" src="/images/project-edgeworth/web/sat-hammer.webp" alt="" width="360" height="191" style="--x: 41.44; --y: 74.85; --fx: 62cqw; --fy: -2.2cqw; --wait: 0.5s">
         </div>
     </section>
-
-    <div class="toc">
-        <ul>
-            <li><a href="#about">概要</a></li>
-            <li><a href="#story">ストーリー</a></li>
-            <li><a href="#leo">低軌道通信衛星網とは</a></li>
-            <li><a href="#contents">内容物</a></li>
-            <li><a href="#purchase">購入・ルールブック</a></li>
-            <li><a href="/project-edgeworth/faq.html">FAQ</a></li>
-            <li><a href="/project-edgeworth/errata.html">エラッタ</a></li>
-        </ul>
-    </div>
 
     <section id="about">
-        <div class="content-container">
-            <h2>概要</h2>
-            <p>「PROJECT EDGEWORTH」は、軌道に自分だけの通信衛星網を築き上げる、衛星運用ボードゲームです。</p>
+        <div class="ab-wrap ab-lead">
+            <h2>軌道に、自分だけの通信衛星網を築く。</h2>
             <p>プレイヤーは国際機関 OCC（軌道通信評議会）に選ばれた組織の指揮官となり、衛星に人材（CREW）・機器（DEVICE）・ソフトウェア（SOFTWARE）を配備し、打ち上げ、地球上を周回させながら、世界各地の区域で「通信確立（通信安定性の証明）」を重ねていきます。</p>
-            <p>毎ラウンドのアクションは全員が同時に伏せて選び、一斉公開。<strong>選ばれなかったアクションはそのラウンド実行されず、他プレイヤーが選んだアクションには自分も相乗りできる</strong>ため、「何をやりたいか」だけでなく「他プレイヤーが何を選びそうか」を読む力が問われます。</p>
+            <p>ゲームの目的は、他組織よりも卓越した通信衛星網を構築することです。</p>
+            <div class="ab-pv"><iframe src="https://www.youtube-nocookie.com/embed/rqmTDy8NKSo" title="【PV】PROJECT EDGEWORTH ｜ 通信衛星網を構築し、軌道の覇者となれ！" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+        </div>
+    </section>
 
-            <div class="spec-list">
-                <div class="spec-item">
-                    <span class="spec-label">プレイ人数</span>
-                    <span class="spec-value">2〜4人</span>
+    <section id="rule">
+        <div class="ab-wrap">
+            <h2>ずっと、自分の番。</h2>
+            <p class="ab-measure">毎ラウンドのアクションは全員が同時に伏せて選び、一斉公開。選ばれなかったアクションはそのラウンド実行されず、他プレイヤーが選んだアクションには自分も相乗りできます。「何をやりたいか」だけでなく「他プレイヤーが何を選びそうか」を読む力が問われます。</p>
+            <ul class="pe-actions" aria-label="4人が選んだ例。予算発行・打ち上げ・通信確立が選ばれ、配備と企画は選ばれなかった">
+                <li>
+                    <div class="pe-picks"><img src="/images/project-edgeworth/web/base-r.webp" alt="" width="100" height="139" loading="lazy"></div>
+                    <div class="pe-tile" style="--c1: #a8841f; --c2: #4a4412"><b>Ⅰ</b><img src="/images/project-edgeworth/web/icon-budget.webp" alt="" width="117" height="116" loading="lazy"><span>予算発行</span></div>
+                    <p class="pe-state">全員が実行</p>
+                </li>
+                <li class="is-off">
+                    <div class="pe-picks"></div>
+                    <div class="pe-tile" style="--c1: #8a2b8c; --c2: #33113a"><b>Ⅱ</b><img src="/images/project-edgeworth/web/icon-deploy.webp" alt="" width="96" height="97" loading="lazy"><span>配備</span></div>
+                    <p class="pe-state">今回はなし</p>
+                </li>
+                <li>
+                    <div class="pe-picks"><img src="/images/project-edgeworth/web/base-b.webp" alt="" width="100" height="138" loading="lazy"><img src="/images/project-edgeworth/web/base-g.webp" alt="" width="100" height="138" loading="lazy"></div>
+                    <div class="pe-tile" style="--c1: #a34c42; --c2: #43200f"><b>Ⅲ</b><img src="/images/project-edgeworth/web/icon-launch.webp" alt="" width="84" height="98" loading="lazy"><span>打ち上げ・転回</span></div>
+                    <p class="pe-state">全員が実行</p>
+                </li>
+                <li>
+                    <div class="pe-picks"><img src="/images/project-edgeworth/web/base-y.webp" alt="" width="100" height="138" loading="lazy"></div>
+                    <div class="pe-tile" style="--c1: #5e9b3a; --c2: #0f4a22"><b>Ⅳ</b><img src="/images/project-edgeworth/web/icon-link.webp" alt="" width="102" height="75" loading="lazy"><span>通信確立</span></div>
+                    <p class="pe-state">全員が実行</p>
+                </li>
+                <li class="is-off">
+                    <div class="pe-picks"></div>
+                    <div class="pe-tile" style="--c1: #a26a48; --c2: #452c12"><b>Ⅴ</b><img src="/images/project-edgeworth/web/icon-plan.webp" alt="" width="107" height="106" loading="lazy"><span>企画</span></div>
+                    <p class="pe-state">今回はなし</p>
+                </li>
+            </ul>
+
+            <h2 class="pe-next">衛星を強くして、打ち上げて、つなぐ。</h2>
+            <ol class="ab-steps">
+                <li class="ab-step">
+                    <div class="ab-step-text">
+                        <h3>衛星を強化しよう</h3>
+                        <p>プロジェクトカードを衛星カードに配備し、人材・機器・ソフトウェアで自分だけの衛星に仕立てます。重ねるほど、ロケットは高く伸びていきます。</p>
+                    </div>
+                    <div class="pe-stack" role="img" aria-label="衛星カードにプロジェクトカードを0枚・1枚・2枚・4枚と重ねたところ"><img src="/images/project-edgeworth/web/rocket-0.webp" alt="" width="420" height="303" loading="lazy"><img src="/images/project-edgeworth/web/rocket-1.webp" alt="" width="420" height="624" loading="lazy"><img src="/images/project-edgeworth/web/rocket-2.webp" alt="" width="420" height="868" loading="lazy"><img src="/images/project-edgeworth/web/rocket-4.webp" alt="" width="420" height="1355" loading="lazy"></div>
+                </li>
+                <li class="ab-step">
+                    <div class="ab-step-text">
+                        <h3>衛星を打ち上げよう</h3>
+                        <p>自分の発射拠点がある区域から、進ませたい向きを決めて衛星を打ち上げます。衛星は、その向きへ毎ラウンド1区域ずつ進み続けます。</p>
+                    </div>
+                    <div class="pe-launch" role="img" aria-label="発射拠点から6方向のうち右を選んで打ち上げ、1ラウンドごとに1区域ずつ右へ進む">
+                        <img src="/images/project-edgeworth/web/region-ab.webp" alt="" width="1200" height="534" loading="lazy">
+                        <svg viewBox="0 0 1200 534"><path d="M590 267 H1108" stroke="#f5b82e" stroke-width="7" stroke-dasharray="2 18" stroke-linecap="round"/><circle cx="923" cy="267" r="13" fill="#f5b82e" stroke="#0a1430" stroke-width="3"/><circle cx="1108" cy="267" r="13" fill="#f5b82e" stroke="#0a1430" stroke-width="3"/><path d="M-13 -12 L17 0 L-13 12 L-6 0 Z" transform="translate(630 267) rotate(0)" fill="#f5b82e" opacity="1" stroke="#0a1430" stroke-width="3"/><path d="M-13 -12 L17 0 L-13 12 L-6 0 Z" transform="translate(592 194) rotate(-60)" fill="#fff" opacity="0.85" stroke="#0a1430" stroke-width="3"/><path d="M-13 -12 L17 0 L-13 12 L-6 0 Z" transform="translate(516 194) rotate(-120)" fill="#fff" opacity="0.85" stroke="#0a1430" stroke-width="3"/><path d="M-13 -12 L17 0 L-13 12 L-6 0 Z" transform="translate(478 267) rotate(180)" fill="#fff" opacity="0.85" stroke="#0a1430" stroke-width="3"/><path d="M-13 -12 L17 0 L-13 12 L-6 0 Z" transform="translate(516 340) rotate(120)" fill="#fff" opacity="0.85" stroke="#0a1430" stroke-width="3"/><path d="M-13 -12 L17 0 L-13 12 L-6 0 Z" transform="translate(592 340) rotate(60)" fill="#fff" opacity="0.85" stroke="#0a1430" stroke-width="3"/></svg>
+                        <img class="pe-base" src="/images/project-edgeworth/web/base-b.webp" alt="" width="100" height="138" loading="lazy"><img class="pe-sat to-right" src="/images/project-edgeworth/web/sat-hammer-b.webp" alt="" width="360" height="192" loading="lazy">
+                        <span class="pe-signal">1ラウンドに1区域</span>
+                    </div>
+                </li>
+                <li class="ab-step">
+                    <div class="ab-step-text">
+                        <h3>通信安定性を証明しよう</h3>
+                        <p>自分の衛星の直下にある区域で通信チェックを行い、キューブを置いて実績として示します。</p>
+                    </div>
+                    <div class="pe-check" role="img" aria-label="衛星の真下の区域に電波が届き、キューブが置かれている">
+                        <img class="pe-board" src="/images/project-edgeworth/web/board.webp" alt="" width="2400" height="960" loading="lazy">
+                        <svg viewBox="0 0 1000 625"><defs><linearGradient id="pe-beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.75"/><stop offset="1" stop-color="#9fd6ff" stop-opacity="0.12"/></linearGradient></defs><path d="M470 150 H530 L692 366 V478 L502 534 L308 486 V374 Z" fill="url(#pe-beam)"/><path d="M498 316 L692 366 V478 L502 534 L308 486 V374 Z" stroke="#fff" stroke-width="6" stroke-linejoin="round" fill="none"/></svg>
+                        <img class="pe-cube" src="/images/project-edgeworth/web/cube-b.webp" alt="" width="72" height="84" loading="lazy"><img class="pe-sat" src="/images/project-edgeworth/web/sat-hammer-b.webp" alt="" width="360" height="192" loading="lazy">
+                        <span class="pe-signal">つながる</span>
+                    </div>
+                </li>
+            </ol>
+            <p class="link-btns"><span>詳細ルール</span><a class="link-btn" href="https://www.dropbox.com/scl/fi/zinihtqju1uajx8xlkgoy/rulebook.pdf?rlkey=ls362jm5p178jg48bfjrjf8jy&dl=0" target="_blank" rel="noopener">ルールブック（PDF）</a></p>
+            <div class="pe-videos"><iframe src="https://www.youtube-nocookie.com/embed/4eCIUmQ_ot8" title="7分でわかる！通信衛星網構築ボードゲーム『PROJECT EDGEWORTH』ゲーム紹介【ずんだもん・四国めたん解説】" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><iframe class="is-tall" src="https://www.youtube-nocookie.com/embed/uWnmP7WTEdY" title="【#ゲムマ2026秋】PROJECT EDGEWORTH" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+        </div>
+    </section>
+
+    <section id="replay">
+        <div class="ab-wrap pe-split">
+            <div>
+                <h2>遊ぶたびに、ちがう軌道。</h2>
+                <p>区域ボードは両面仕様のモジュラー式。8枚の並べ方と表裏で、海と陸の広がりが毎回変わります。盤面が変われば、打ち上げる場所も向きも変わります。</p>
+            </div>
+            <img src="/images/project-edgeworth/web/orbits.webp" alt="並べ方の違う3つの盤面と、それぞれの衛星の軌道" width="1300" height="1175" loading="lazy">
+        </div>
+    </section>
+
+    <section id="cards">
+        <div class="ab-wrap">
+            <h2>99枚すべて、効果が違う。</h2>
+            <p>プロジェクトカードは、人材・機器・ソフトウェアの3種類。全部ユニーク効果なので、毎回まったく違う組み合わせが生まれます。</p>
+            <ul class="pe-kinds"><li><img src="/images/project-edgeworth/web/icon-crew.webp" alt="" width="98" height="103" loading="lazy">CREW</li><li><img src="/images/project-edgeworth/web/icon-device.webp" alt="" width="94" height="95" loading="lazy">DEVICE</li><li><img src="/images/project-edgeworth/web/icon-software.webp" alt="" width="90" height="90" loading="lazy">SOFTWARE</li></ul>
+        </div>
+    </section>
+
+    <section id="leo">
+        <div class="ab-wrap">
+            <h2>低軌道通信衛星網とは</h2>
+            <p class="ab-measure">PROJECT EDGEWORTH が題材にしているのは、いま現実に世界中で構築が進んでいる低軌道通信衛星網（LEO：Low Earth Orbit）です。スペースXの「スターリンク」が代表例で、日本でも au が「au Starlink Direct」として、スマートフォンと衛星が直接つながるサービスを提供しています。</p>
+            <div class="pe-leo">
+                <figure>
+                    <svg viewBox="0 0 560 320" role="img" aria-label="街の基地局のまわりだけがつながり、山・海・島は圏外"><rect width="560" height="320" fill="#0d1d47"/><circle cx="128" cy="150" r="132" fill="#9fd6ff" opacity="0.16"/><circle cx="128" cy="150" r="88" fill="#9fd6ff" opacity="0.18"/><path d="M0 260 H220 L262 206 L286 224 L318 162 L356 218 L374 260 H560 V320 H0 Z" fill="#1c5a43"/><path d="M366 260 H560 V320 H392 Q372 292 366 260 Z" fill="#1f6fb8"/><path d="M448 262 Q492 206 540 262 Z" fill="#2f8a5b"/><path d="M384 250 h40 l-8 14 h-24 Z M398 250 v-12 h12 v12" fill="#eaf1fb"/><g fill="#5f7bb5"><rect x="58" y="196" width="26" height="64"/><rect x="88" y="172" width="22" height="88"/><rect x="146" y="184" width="28" height="76"/><rect x="178" y="206" width="24" height="54"/></g><path d="M128 146 L114 260 M128 146 L142 260 M118 226 H138 M121 200 H135" stroke="#eaf1fb" stroke-width="4" fill="none"/><circle cx="128" cy="142" r="7" fill="#f5b82e"/><rect x="85.0" y="81" width="86" height="30" rx="4" fill="#fff"/><text x="128" y="102.5" font-size="16" text-anchor="middle" fill="#0a1430">つながる</text><rect x="271.0" y="123" width="58" height="30" rx="4" fill="#e0102f"/><text x="300" y="144.5" font-size="16" text-anchor="middle" fill="#fff">圏外</text><rect x="373.0" y="199" width="58" height="30" rx="4" fill="#e0102f"/><text x="402" y="220.5" font-size="16" text-anchor="middle" fill="#fff">圏外</text><rect x="467.0" y="159" width="58" height="30" rx="4" fill="#e0102f"/><text x="496" y="180.5" font-size="16" text-anchor="middle" fill="#fff">圏外</text></svg>
+                    <figcaption>従来の携帯通信</figcaption>
+                    <p>地上に建てた基地局が電波を飛ばし、その周囲をエリアとしてカバーする仕組みです。都市部では安定して高速につながる一方、基地局のない山間部・離島・海上では圏外になってしまいます。</p>
+                </figure>
+                <figure>
+                    <svg viewBox="0 0 560 320" role="img" aria-label="上空の衛星が、街も山も海も島もつなぐ"><rect width="560" height="320" fill="#0d1d47"/><path d="M110 52 L18 262 H202 Z" fill="#9fd6ff" opacity="0.2"/><path d="M240 52 L148 262 H332 Z" fill="#9fd6ff" opacity="0.2"/><path d="M370 52 L278 262 H462 Z" fill="#9fd6ff" opacity="0.2"/><path d="M480 52 L388 262 H572 Z" fill="#9fd6ff" opacity="0.2"/><path d="M0 260 H220 L262 206 L286 224 L318 162 L356 218 L374 260 H560 V320 H0 Z" fill="#1c5a43"/><path d="M366 260 H560 V320 H392 Q372 292 366 260 Z" fill="#1f6fb8"/><path d="M448 262 Q492 206 540 262 Z" fill="#2f8a5b"/><path d="M384 250 h40 l-8 14 h-24 Z M398 250 v-12 h12 v12" fill="#eaf1fb"/><g fill="#5f7bb5"><rect x="58" y="196" width="26" height="64"/><rect x="88" y="172" width="22" height="88"/><rect x="146" y="184" width="28" height="76"/><rect x="178" y="206" width="24" height="54"/></g><g transform="translate(110 46)"><rect x="-34" y="-8" width="22" height="16" fill="#4c8dff"/><rect x="12" y="-8" width="22" height="16" fill="#4c8dff"/><rect x="-10" y="-10" width="20" height="20" rx="3" fill="#f5b82e"/></g><g transform="translate(240 46)"><rect x="-34" y="-8" width="22" height="16" fill="#4c8dff"/><rect x="12" y="-8" width="22" height="16" fill="#4c8dff"/><rect x="-10" y="-10" width="20" height="20" rx="3" fill="#f5b82e"/></g><g transform="translate(370 46)"><rect x="-34" y="-8" width="22" height="16" fill="#4c8dff"/><rect x="12" y="-8" width="22" height="16" fill="#4c8dff"/><rect x="-10" y="-10" width="20" height="20" rx="3" fill="#f5b82e"/></g><g transform="translate(480 46)"><rect x="-34" y="-8" width="22" height="16" fill="#4c8dff"/><rect x="12" y="-8" width="22" height="16" fill="#4c8dff"/><rect x="-10" y="-10" width="20" height="20" rx="3" fill="#f5b82e"/></g><rect x="85.0" y="125" width="86" height="30" rx="4" fill="#fff"/><text x="128" y="146.5" font-size="16" text-anchor="middle" fill="#0a1430">つながる</text><rect x="257.0" y="123" width="86" height="30" rx="4" fill="#fff"/><text x="300" y="144.5" font-size="16" text-anchor="middle" fill="#0a1430">つながる</text><rect x="359.0" y="199" width="86" height="30" rx="4" fill="#fff"/><text x="402" y="220.5" font-size="16" text-anchor="middle" fill="#0a1430">つながる</text><rect x="453.0" y="159" width="86" height="30" rx="4" fill="#fff"/><text x="496" y="180.5" font-size="16" text-anchor="middle" fill="#0a1430">つながる</text></svg>
+                    <figcaption>低軌道通信衛星網</figcaption>
+                    <p>高度およそ 340〜550km という「地球のすぐ近く」を多数の衛星が高速で周回し、互いに連携して地球を面で覆います。端末は真上を通りかかった衛星と直接通信するため、空さえ見えていれば、基地局のない場所でもつながる可能性が生まれます。災害で地上設備が使えなくなったときのバックアップとしても期待されています。</p>
+                </figure>
+            </div>
+            <table class="pe-compare">
+                <thead><tr><td></td><th scope="col">従来の携帯通信</th><th scope="col">低軌道通信衛星網</th></tr></thead>
+                <tbody>
+                    <tr><th scope="row">つながる範囲</th><td>都市・生活圏に強い</td><td>広域・遠隔地に強い</td></tr>
+                    <tr><th scope="row">主なインフラ</th><td>基地局＋地上ネットワーク</td><td>衛星＋地上局</td></tr>
+                    <tr><th scope="row">向いている用途</th><td>日常の通話とデータ通信</td><td>災害時バックアップ・離島・船舶・山間部</td></tr>
+                    <tr><th scope="row">イメージ</th><td>地上から点でカバー</td><td>空から面でカバー</td></tr>
+                </tbody>
+            </table>
+            <p class="ab-measure">どちらが優れているという話ではなく、低軌道通信衛星網は「広く届く通信」、従来の携帯通信は「日常を支える通信」。互いに競合しながら、補完し合う関係にあります。</p>
+
+            <div class="ab-columns pe-leo-more">
+                <div>
+                    <h3>ゲームではこうなっている</h3>
+                    <p>この仕組みは、そのままゲームのルールになっています。衛星は打ち上げた向きに毎ラウンド1区域ずつ進み続け、盤面の左右は地球一周を表して繋がっています。通信を確立できるのは自分の衛星の直下にある区域だけ。だからこそ「どこへ、どの向きで、いつ打ち上げるか」が、そのまま自分の衛星網の設計になるのです。</p>
                 </div>
-                <div class="spec-item">
-                    <span class="spec-label">プレイ時間</span>
-                    <span class="spec-value">40〜60分</span>
+                <div>
+                    <h3>もっと知りたい方へ</h3>
+                    <ul class="pe-more">
+                        <li><a class="link-btn" href="https://www.au.com/brand/tsunagu/starlink/tech/" target="_blank" rel="noopener">au Starlink Direct「つながる仕組み」（au 公式）</a><span>高度約340kmの衛星とスマホが直接つながる仕組みの解説</span></li>
+                        <li><a class="link-btn" href="https://www.youtube.com/playlist?list=PLS7azqUNoh8uUgymsdeUaywy1ZGJmjYoz" target="_blank" rel="noopener">au Starlink Direct｜動画ガイド（au 公式 YouTube プレイリスト）</a></li>
+                        <li><a class="link-btn" href="https://www.au.com/mobile/service/starlink-direct/" target="_blank" rel="noopener">au Starlink Direct サービスページ（au 公式）</a></li>
+                    </ul>
                 </div>
-                <div class="spec-item">
-                    <span class="spec-label">複雑度</span>
-                    <span class="spec-value">2.8/5</span>
-                </div>
-            </div>
-
-            <div class="game-shot">
-                <img src="/images/project-edgeworth/thumbnails/thumbnail_web.png" alt="PROJECT EDGEWORTH 全体像" width="2000" height="1125">
-            </div>
-
-            <h3>紹介動画</h3>
-            <div class="video-embed">
-                <iframe src="https://www.youtube-nocookie.com/embed/rqmTDy8NKSo"
-                        title="【PV】PROJECT EDGEWORTH ｜ 通信衛星網を構築し、軌道の覇者となれ！"
-                        loading="lazy"
-                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                        referrerpolicy="strict-origin-when-cross-origin"
-                        allowfullscreen></iframe>
-            </div>
-            <div class="video-embed">
-                <iframe src="https://www.youtube-nocookie.com/embed/4eCIUmQ_ot8"
-                        title="7分でわかる！通信衛星網構築ボードゲーム『PROJECT EDGEWORTH』ゲーム紹介【ずんだもん・四国めたん解説】"
-                        loading="lazy"
-                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                        referrerpolicy="strict-origin-when-cross-origin"
-                        allowfullscreen></iframe>
-            </div>
-            <div class="video-embed video-embed-vertical">
-                <iframe src="https://www.youtube-nocookie.com/embed/uWnmP7WTEdY"
-                        title="【#ゲムマ2026秋】PROJECT EDGEWORTH"
-                        loading="lazy"
-                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                        referrerpolicy="strict-origin-when-cross-origin"
-                        allowfullscreen></iframe>
-            </div>
-
-            <h3>ゲームの目的</h3>
-            <p>他組織よりも卓越した通信衛星網を構築すること</p>
-
-            <h3>重要な3アクション</h3>
-            <div class="rule-steps">
-                <figure class="rule-figure">
-                    <img src="/images/project-edgeworth/rules/2_web.jpg" alt="①衛星を強化しよう － プロジェクトカードを衛星に配備することで衛星を強化" width="1200" height="1200" loading="lazy">
-                    <figcaption><strong>① 衛星を強化しよう</strong>プロジェクトカードを衛星カードに配備し、人材・機器・ソフトウェアで自分だけの衛星に仕立てます。</figcaption>
-                </figure>
-                <figure class="rule-figure">
-                    <img src="/images/project-edgeworth/rules/3_web.jpg" alt="②衛星を打ち上げよう － 発射拠点から衛星を打ち上げる" width="1200" height="1200" loading="lazy">
-                    <figcaption><strong>② 衛星を打ち上げよう</strong>自分の発射拠点がある区域から、進ませたい向きを決めて衛星を打ち上げます。</figcaption>
-                </figure>
-                <figure class="rule-figure">
-                    <img src="/images/project-edgeworth/rules/4_web.jpg" alt="③通信安定性を証明しよう － 自身の衛星直下の区域で通信チェック" width="1200" height="1200" loading="lazy">
-                    <figcaption><strong>③ 通信安定性を証明しよう</strong>自分の衛星の直下にある区域で通信チェックを行い、キューブを置いて実績として示します。</figcaption>
-                </figure>
-            </div>
-
-            <h3>このゲームの魅力</h3>
-            <div class="rule-steps rule-steps-2">
-                <figure class="rule-figure">
-                    <img src="/images/project-edgeworth/rules/5_web.jpg" alt="魅力① 両面モジュラーボードとオールユニークなカード効果によるリプレイ性の高さ" width="1200" height="1200" loading="lazy">
-                    <figcaption><strong>魅力① リプレイ性の高さ</strong>両面仕様のモジュラーボードと、オールユニーク効果のプロジェクトカード。毎回まったく違う盤面と組み合わせが生まれます。</figcaption>
-                </figure>
-                <figure class="rule-figure">
-                    <img src="/images/project-edgeworth/rules/6_web.jpg" alt="魅力② スターリンクで話題の低軌道通信衛星網の構築を体験できる近未来の世界観" width="1200" height="1200" loading="lazy">
-                    <figcaption><strong>魅力② 近未来の世界観</strong>スターリンクで話題の低軌道通信衛星網。その構築を、指揮官として体験できます。</figcaption>
-                </figure>
             </div>
         </div>
     </section>
 
-    <section id="story">
-        <div class="content-container">
-            <h2>ストーリー</h2>
-            <div class="rounded-box">
+    <section id="story" class="pe-story">
+        <div class="ab-wrap pe-split">
+            <div class="ab-measure">
+                <h2>ストーリー</h2>
                 <p>軌道は、もう空白地帯ではない。地球を覆う低軌道には、すでに無数の通信衛星がひしめいている。国家が主導する巨大プロジェクトもあれば、民間資本が推し進める野心的な計画もある。限られた軌道スロット、限られた周波数帯を巡り、世界中の国家と企業が、静かな、しかし苛烈な競争を繰り広げていた。</p>
                 <p>そこに一つの国際協定が生まれる。PROJECT EDGEWORTH——特定の国家にも、特定の企業にも属さない、全世界共通の通信インフラ構築プロジェクト。国際機関 OCC（軌道通信評議会）の主導のもと、世界中から選ばれた組織が参加し、それぞれの衛星網を構築、実証し、その成果を競い合う。</p>
                 <p>ルールは単純だ。衛星を打ち上げるだけでは、何の意味もない。適切な人材を現場に配置し、信頼できる機器を選び抜き、ソフトウェアの一行一行に堅牢性を刻み込む。そして実際に、世界各地の拠点で通信チェックを行い、動かぬ実績として示してみせる——北極圏の地上局から、赤道直下の砂漠の中継局まで。</p>
                 <p>その積み重ねだけが、PROJECT EDGEWORTH が定める国際認証基準をクリアする唯一の道であり、同時に、世界からの信頼と名声を勝ち取る唯一の道でもある。</p>
                 <p>問われるのは、ただ一つ。現場を、どれだけ精密に、どれだけ確実に動かせるか。あなたは、その一組織を率いる指揮官だ。現場の精度と実行力で、軌道の覇者となれ。</p>
             </div>
-        </div>
-    </section>
-
-    <section id="leo">
-        <div class="content-container">
-            <h2>低軌道通信衛星網とは</h2>
-            <p>PROJECT EDGEWORTH が題材にしているのは、いま現実に世界中で構築が進んでいる<strong>低軌道通信衛星網（LEO：Low Earth Orbit）</strong>です。スペースXの「スターリンク」が代表例で、日本でも au が「au Starlink Direct」として、スマートフォンと衛星が直接つながるサービスを提供しています。</p>
-
-            <figure class="rule-figure">
-                <img src="/images/project-edgeworth/descriptions/leo_web.jpg" alt="低軌道通信衛星網（LEO）と従来の携帯通信の比較図" width="1672" height="941" loading="lazy">
-                <figcaption>低軌道通信衛星網（LEO）と従来の携帯通信の比較</figcaption>
-            </figure>
-
-            <h3>地上の基地局ではなく、空からつなぐ</h3>
-            <p>従来の携帯通信は、地上に建てた基地局が電波を飛ばし、その周囲をエリアとしてカバーする仕組みです。都市部では安定して高速につながる一方、基地局のない山間部・離島・海上では圏外になってしまいます。</p>
-            <p>低軌道通信衛星網は、高度およそ 340〜550km という「地球のすぐ近く」を多数の衛星が高速で周回し、互いに連携して地球を面で覆います。端末は真上を通りかかった衛星と直接通信するため、<strong>空さえ見えていれば、基地局のない場所でもつながる</strong>可能性が生まれます。災害で地上設備が使えなくなったときのバックアップとしても期待されています。</p>
-
-            <div class="rounded-box-text">
-                <ul>
-                    <li><strong>つながる範囲</strong>：LEO は広域・遠隔地に強く、従来の携帯通信は都市・生活圏に強い</li>
-                    <li><strong>主なインフラ</strong>：LEO は「衛星＋地上局」、従来は「基地局＋地上ネットワーク」</li>
-                    <li><strong>向いている用途</strong>：LEO は災害時バックアップ・離島・船舶・山間部、従来は日常の通話とデータ通信</li>
-                    <li><strong>イメージ</strong>：LEO は空から面でカバー、従来は地上から点でカバー</li>
-                </ul>
-            </div>
-            <p>どちらが優れているという話ではなく、低軌道通信衛星網は「広く届く通信」、従来の携帯通信は「日常を支える通信」。互いに競合しながら、補完し合う関係にあります。</p>
-
-            <h3>ゲームではこうなっている</h3>
-            <p>この仕組みは、そのままゲームのルールになっています。衛星は打ち上げた向きに<strong>毎ラウンド1区域ずつ進み続け</strong>、盤面の左右は地球一周を表して繋がっています。通信を確立できるのは<strong>自分の衛星の直下にある区域だけ</strong>。だからこそ「どこへ、どの向きで、いつ打ち上げるか」が、そのまま自分の衛星網の設計になるのです。</p>
-
-            <h3>もっと知りたい方へ</h3>
-            <ul class="link-list">
-                <li><a class="link-btn" href="https://www.au.com/brand/tsunagu/starlink/tech/" target="_blank" rel="noopener">au Starlink Direct「つながる仕組み」（au 公式）</a><span>高度約340kmの衛星とスマホが直接つながる仕組みの解説</span></li>
-                <li><a class="link-btn" href="https://www.youtube.com/playlist?list=PLS7azqUNoh8uUgymsdeUaywy1ZGJmjYoz" target="_blank" rel="noopener">au Starlink Direct｜動画ガイド（au 公式 YouTube プレイリスト）</a></li>
-                <li><a class="link-btn" href="https://www.au.com/mobile/service/starlink-direct/" target="_blank" rel="noopener">au Starlink Direct サービスページ（au 公式）</a></li>
-            </ul>
+            <img src="/images/project-edgeworth/web/keyart.webp" alt="" width="1200" height="1672" loading="lazy">
         </div>
     </section>
 
     <section id="contents">
-        <div class="content-container">
+        <div class="ab-wrap">
             <h2>内容物</h2>
-            <p>
-                <div class="rounded-box-text">
-                    <ul>
-                        <li>区域ボード（両面）x8枚</li>
-                        <li>トラックボード x1枚（表：予算トラック／裏：名声トラック）</li>
-                        <li>プロジェクトカード x99枚</li>
-                        <li>衛星カード x20枚（4色 x5枚、両面）</li>
-                        <li>ミッションカード x10枚</li>
-                        <li>褒賞カード x12枚（両面）</li>
-                        <li>アクションカード x20枚（5枚 x4）</li>
-                        <li>マヤチップ x66枚</li>
-                        <li>発射拠点コマ x4個</li>
-                        <li>衛星コマ x20個（5個 x4色）</li>
-                        <li>キューブ x64個（16個 x4色）</li>
-                        <li>円盤コマ x4個</li>
-                        <li>燃料コマ x20個（5個 x4色）</li>
-                        <li>ルールブック x1冊</li>
-                    </ul>
-                </div>
-            </p>
+            <ul class="pe-kit">
+                <li><img src="/images/project-edgeworth/web/part-region.webp" alt="" width="544" height="220" loading="lazy"><span>区域ボード（両面）<b>8枚</b></span></li>
+                <li><img src="/images/project-edgeworth/web/part-track.webp" alt="" width="292" height="220" loading="lazy"><span>トラックボード（表：予算、裏：名声）<b>1枚</b></span></li>
+                <li><img src="/images/project-edgeworth/web/part-project.webp" alt="" width="326" height="220" loading="lazy"><span>プロジェクトカード<b>99枚</b></span></li>
+                <li><img src="/images/project-edgeworth/web/part-satcard.webp" alt="" width="454" height="158" loading="lazy"><span>衛星カード（4色×5枚、両面）<b>20枚</b></span></li>
+                <li><img src="/images/project-edgeworth/web/part-mission.webp" alt="" width="327" height="220" loading="lazy"><span>ミッションカード<b>10枚</b></span></li>
+                <li><img src="/images/project-edgeworth/web/part-reward.webp" alt="" width="327" height="220" loading="lazy"><span>褒賞カード（両面）<b>12枚</b></span></li>
+                <li><img src="/images/project-edgeworth/web/part-action.webp" alt="" width="496" height="220" loading="lazy"><span>アクションカード（5枚×4）<b>20枚</b></span></li>
+                <li><img src="/images/project-edgeworth/web/part-maya.webp" alt="" width="452" height="110" loading="lazy"><span>マヤチップ<b>66枚</b></span></li>
+                <li><img src="/images/project-edgeworth/web/part-base.webp" alt="" width="462" height="150" loading="lazy"><span>発射拠点コマ<b>4個</b></span></li>
+                <li><img src="/images/project-edgeworth/web/part-satellite.webp" alt="" width="518" height="92" loading="lazy"><span>衛星コマ（5個×4色）<b>20個</b></span></li>
+                <li><img src="/images/project-edgeworth/web/part-cube.webp" alt="" width="374" height="100" loading="lazy"><span>キューブ（16個×4色）<b>64個</b></span></li>
+                <li><img src="/images/project-edgeworth/web/part-disk.webp" alt="" width="504" height="70" loading="lazy"><span>円盤コマ<b>4個</b></span></li>
+                <li><img src="/images/project-edgeworth/web/part-fuel.webp" alt="" width="392" height="110" loading="lazy"><span>燃料コマ（5個×4色）<b>20個</b></span></li>
+                <li><img src="/images/project-edgeworth/web/part-rulebook.webp" alt="" width="156" height="220" loading="lazy"><span>ルールブック<b>1冊</b></span></li>
+            </ul>
         </div>
     </section>
 
-    <section id="purchase">
-        <div class="content-container">
-            <h2>購入・詳細ルール</h2>
-            <h2>購入</h2>
-            <p class="link-btns"><span>通販（日本国内）</span><a class="link-btn" href="https://danjiriconcerto.booth.pm/items/9001468" target="_blank" rel="noopener">BOOTH</a></p>
-            <p>ゲムマ2026秋向けの予約フォームの受付は終了しました。</p>
+    <section id="purchase" class="pe-story">
+        <div class="ab-wrap pe-buy">
+            <img src="/images/project-edgeworth/web/box.webp" alt="PROJECT EDGEWORTH の箱" width="760" height="1144" loading="lazy">
+            <div>
+                <h2>購入</h2>
+                <p class="link-btns"><span>通販（日本国内）</span><a class="link-btn" href="https://danjiriconcerto.booth.pm/items/9001468" target="_blank" rel="noopener">BOOTH</a></p>
+                <p>ゲムマ2026秋向けの予約フォームの受付は終了しました。</p>
 
-            <h3>詳細ルール</h3>
-            <p class="link-btns"><span>詳細ルール</span><a class="link-btn" href="https://www.dropbox.com/scl/fi/zinihtqju1uajx8xlkgoy/rulebook.pdf?rlkey=ls362jm5p178jg48bfjrjf8jy&dl=0" target="_blank" rel="noopener">ルールブック（PDF）</a></p>
-            <p class="link-btns"><span>概要理解</span><a class="link-btn" href="https://www.dropbox.com/scl/fi/hx3rvg4e1205kgk3ui0pg/introduction_slide.pdf?rlkey=7ffu38p39g5enhwpracffrujg&dl=0">ゲーム紹介用スライド</a></p>
-            <p>プロジェクトカードはオールユニーク効果であるため、疑問点が生じることがあります。FAQページではカード番号・カード名で検索できます。印刷物の訂正はエラッタページをご覧ください。FAQで解決しない場合は、お問い合わせページ、または X（旧 Twitter）の DM よりご連絡ください。</p>
-            <p class="link-btns"><a class="link-btn" href="/project-edgeworth/faq.html">FAQページ</a><a class="link-btn" href="/project-edgeworth/errata.html">エラッタページ</a><a class="link-btn" href="/contact.html">お問い合わせページ</a><a class="link-btn" href="https://x.com/danjiriconcerto">X（旧 Twitter）</a></p>
+                <h3>遊ぶ人へ</h3>
+                <p class="link-btns"><a class="link-btn" href="https://www.dropbox.com/scl/fi/zinihtqju1uajx8xlkgoy/rulebook.pdf?rlkey=ls362jm5p178jg48bfjrjf8jy&dl=0" target="_blank" rel="noopener">ルールブック（PDF）</a><a class="link-btn" href="https://www.dropbox.com/scl/fi/hx3rvg4e1205kgk3ui0pg/introduction_slide.pdf?rlkey=7ffu38p39g5enhwpracffrujg&dl=0">ゲーム紹介用スライド</a></p>
+                <p>プロジェクトカードはオールユニーク効果であるため、疑問点が生じることがあります。FAQページではカード番号・カード名で検索できます。印刷物の訂正はエラッタページをご覧ください。FAQで解決しない場合は、お問い合わせページ、または X（旧 Twitter）の DM よりご連絡ください。</p>
+                <p class="link-btns"><a class="link-btn" href="/project-edgeworth/faq.html">FAQページ</a><a class="link-btn" href="/project-edgeworth/errata.html">エラッタページ</a><a class="link-btn" href="/contact.html">お問い合わせページ</a><a class="link-btn" href="https://x.com/danjiriconcerto">X（旧 Twitter）</a></p>
+            </div>
+        </div>
+    </section>
 
-            <h3>オンライン版（Board Game Arena）</h3>
+    <section id="bga">
+        <div class="ab-wrap">
+            <h2>オンライン版（Board Game Arena）</h2>
             <p>オンラインのボードゲームサイト <a href="https://boardgamearena.com/" target="_blank" rel="noopener">Board Game Arena</a>（BGA）向けのオンライン版を、だんじり協奏曲が開発しています。BGA Studio のプロジェクト「projectedgeworth」（開発者：だんじり協奏曲のぞね、BGA ユーザー名 ZoneTsuyoshi）が、制作者による公式の実装です。BGA とのやり取りは、<a href="/contact.html">お問い合わせページ</a>のメールアドレスから行います。</p>
             <p lang="en">Official Board Game Arena adaptation: PROJECT EDGEWORTH is designed and published by Danjiri Concerto, and we are adapting it for Board Game Arena ourselves. The BGA Studio project "projectedgeworth", developed by our member Zone (BGA username: ZoneTsuyoshi), is the official implementation, and we authorize Board Game Arena to publish it. We contact Board Game Arena from the email address on our <a href="/contact.html">contact page</a>. BoardGameGeek: <a href="https://boardgamegeek.com/boardgame/481869/project-edgeworth" target="_blank" rel="noopener">PROJECT EDGEWORTH</a> / <a href="https://boardgamegeek.com/boardgamepublisher/64662/danjiri-concerto" target="_blank" rel="noopener">Danjiri Concerto</a>. Available at <a href="https://danjiriconcerto.booth.pm/items/9001468" target="_blank" rel="noopener">BOOTH</a> (shipping within Japan).</p>
 
-            <h3>制作・著作</h3>
-            <p>だんじり協奏曲（ぞね、まや、ひのき、たづくり）</p>
-            <h3>アートワーク</h3>
-            <p>ぞね、DALLE</p>
-            <h3>テストプレイ協力</h3>
-            <p>國生ミカド、衛良タケル、しょーせい、まさと、KB、ふうか、しんちゃん、社長、みなみ、ガマ、Dason、かしゃい、サイトウクン、かいと、にわ、かれん、あっさい、ゆい</p>
+            <dl class="pe-credits">
+                <div><dt>制作・著作</dt><dd>だんじり協奏曲（ぞね、まや、ひのき、たづくり）</dd></div>
+                <div><dt>アートワーク</dt><dd>ぞね、DALLE</dd></div>
+                <div><dt>テストプレイ協力</dt><dd>國生ミカド、衛良タケル、しょーせい、まさと、KB、ふうか、しんちゃん、社長、みなみ、ガマ、Dason、かしゃい、サイトウクン、かいと、にわ、かれん、あっさい、ゆい</dd></div>
+            </dl>
         </div>
     </section>
 
     <div id="footer-placeholder"></div>
     <script>
         loadHtml("footer-placeholder", "/footer.html");
-    </script>
-    <script>
-        function toggleContent(button) {
-            var content = button.nextElementSibling;
-            var text = button.getAttribute("data-toggle-text");
-            if (content && content.classList.contains("toggle-content")) {
-                if (content.style.display === "none" || content.style.display === "") {
-                    content.style.display = "block";
-                    button.textContent = "▼ " + text;
-                } else {
-                    content.style.display = "none";
-                    button.textContent = "▶ " + text;
-                }
-            }
-        }
     </script>
 </body>
 </html>
