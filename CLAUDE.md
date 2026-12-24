@@ -201,6 +201,12 @@ URL: `https://danjiri-concerto.github.io/`
 
 `css/style.css` 一枚に全スタイルを集約しています。
 
+**`css/style.css` を直したら、全ページの読み込み先の `?v=` を付け替える**（2026-12-24）。GitHub Pages の CSS は 10 分キャッシュされるので、付け替えないと、更新直後に見た人には新しい HTML と古い CSS の組み合わせで出て、大きく崩れる。コミットの前に次を実行する（`?v=` は CSS の中身から決まるので、直していなければ何も変わらない）。
+
+```bash
+V=$(md5 -q css/style.css | cut -c1-8); git ls-files '*.html' | xargs sed -i '' -E "s#(href=\"/?css/style\.css)(\?v=[0-9a-f]+)?\"#\1?v=$V\"#"
+```
+
 - **CSS変数** (`:root` の `--color-*`, `--font`, `--ease`, `--radius`, `--shadow-*`) で色・フォント・影を一元管理
 - Google Fonts `Noto Sans JP` を `@import` で読み込み
 - `clamp()` でレスポンシブな文字サイズを実現
