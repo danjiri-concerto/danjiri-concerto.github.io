@@ -2426,8 +2426,9 @@ html[lang='en'] .ab-wrap .ir-way { font-weight: 600; font-size: 1.25rem; line-he
 .ir-selves { list-style: none; display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 14px; margin: 40px 0 0; padding: 0; }
 .ir-selves li { margin: 0; font-family: var(--ab-display); font-weight: 800; color: var(--ab-cream); text-align: center; }
 html[lang='en'] .ir-selves li { font-weight: 600; font-size: 1.1rem; }
-.ir-selves span { display: flex; align-items: flex-end; justify-content: center; aspect-ratio: 5 / 10; margin-bottom: 12px; padding: 0 8%; border-radius: 80px 80px 4px 4px; background: radial-gradient(90% 60% at 50% 46%, #ffdf9a, #c98a35 62%, #6f4215); overflow: hidden; }
-.ir-selves img { width: auto; max-width: 100%; max-height: 82%; object-fit: contain; object-position: bottom; }
+.ir-selves span { display: block; position: relative; aspect-ratio: 5 / 10; margin-bottom: 12px; border-radius: 80px 80px 4px 4px; background: radial-gradient(90% 60% at 50% 46%, #ffdf9a, #c98a35 62%, #6f4215); overflow: hidden; }
+/* 全身像（巨匠・領事・冒険家）の背がそろう高さで止める。絶対配置にしないと、Safari では max-height の % が効かず、細長い冒険家だけ窓より大きくなる */
+.ir-selves img { position: absolute; inset: auto 8% 0; margin: 0 auto; width: auto; height: auto; max-width: 84%; max-height: 68%; }
 
 /* 想い出の画廊: 横に送れる */
 body.page-ir #memories { padding-bottom: 60px; }
