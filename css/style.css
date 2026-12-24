@@ -2461,9 +2461,10 @@ body.page-ab #hero-top { padding: 56px 0 0; }
 .ab-wrap .top-shelf a:hover { background: none; translate: 0 -10px; }
 .top-shelf img { width: 100%; }
 .top-shelf a::after { content: ''; position: absolute; z-index: -1; inset: auto -6% -16px; height: 32px; border-radius: 50%; background: radial-gradient(closest-side, rgba(0,0,0,0.85), transparent); }
-.top-shelf .is-sigma, .top-shelf .is-pi, .top-shelf .is-ab { flex: 0 1 183px; }
-.top-shelf .is-pe { flex: 0 1 212px; }
-.top-shelf .is-ir { flex: 0 1 220px; }
+/* 幅は箱の実寸の比（どの箱も同じ縮尺で描いた絵） */
+.top-shelf .is-sigma, .top-shelf .is-pi, .top-shelf .is-ab { flex: 0 1 184px; }
+.top-shelf .is-pe { flex: 0 1 250px; }
+.top-shelf .is-ir { flex: 0 1 252px; }
 /* 開いたときに 1 回だけ、箱が左から順に棚へ下りる（動きが止まる環境でも見えるように、透明にはしない） */
 @media (prefers-reduced-motion: no-preference) {
   .top-shelf a { animation: top-land 0.5s cubic-bezier(0.3,1.3,0.5,1) backwards; }
@@ -2509,7 +2510,7 @@ html[lang='en'] .top-pe { --ab-display: 'Chakra Petch', var(--font); }
 html[lang='en'] .top-ir { --ab-display: 'EB Garamond', Georgia, serif; }
 body.page-top .top-ir .ir-title { margin-top: 0; font-size: clamp(3rem, 7vw, 5.4rem); }
 html[lang='en'] body.page-top .top-ir .ir-title { font-style: italic; font-weight: 600; font-size: clamp(2.6rem, 5vw, 4rem); line-height: 1.05; }
-.top-ir .top-art { left: 24px; width: 34%; margin-left: 4%; filter: drop-shadow(0 24px 30px rgba(0,0,0,0.65)); }
+.top-ir .top-art { left: 24px; width: 28%; margin-left: 7%; filter: drop-shadow(0 24px 30px rgba(0,0,0,0.65)); }
 .page-top .top-ir a.ab-button:hover { background: #f0d293; }
 .page-top #hero-top a:focus-visible { outline-offset: 6px; }
 

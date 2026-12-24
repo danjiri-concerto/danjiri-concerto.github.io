@@ -62,6 +62,8 @@ URL: `https://danjiri-concerto.github.io/`
 | 我廻る | `page-ir` | 灯りのともる迷宮と箱。PC ではマウスのまわりだけ迷宮が明るくなる | `.ir-*` |
 
 - ルールの図は、カードやコマの絵を HTML で並べたもの。図の中の字は HTML にあるので、直すときは日英とも HTML を直す。英語ページのカードは日本語版の絵で、日本語だと添えてある。
+- **箱の絵は、どれも同じ向き（左の側面が見える）・同じ縮尺・同じ光で描く**（トップの棚 `images/top/box-*.webp`、我廻る・PROJECT EDGEWORTH のページの `web/box.webp`）。描くのは `scripts/render_boxes.py`（`scripts/` は git に入れていないので手元だけ）。面の絵は Google ドライブの `danjiri-concerto/` にある展開図（入稿データ）から切り出す。棚の箱の大きさは実寸の比なので、`.top-shelf` の `flex` の幅だけを片方だけ変えない。箱を足すときも、ほかの所の箱の絵を流用せず、これで描く。
+- PROJECT EDGEWORTH のキャッチは「地球から、圏外をなくせ。」（英語は "Leave no place on Earth without a signal."）。トップの帯と紹介ページの先頭で同じ文を使う（2026-12-24。前の「現場の精度と実行力で、軌道の覇者となれ！」はキャッチとして弱いのでやめた）。
 - **FAQ・エラッタのページは作り直していない**（前からある `body.page-edgeworth` など）。`.pe-chip` と `.pe-faq-*` は FAQ の部品なので、紹介ページでは使わない（札は `.pe-signal`）。
 - `#cards`・`#story`・`#purchase` などの ID はほかのページにもあるので、CSS では必ず `.page-pe`・`.page-ir` を付けて書く。
 - 画像は `images/top/`・`images/project-edgeworth/web/`・`images/i-revolve-therefore-i-am/web/`。元の絵は `../project-edgeworth-movie`（盤・コマは `work/thumbs/art.py` で描く）と `../i-revolve-therefore-i-am-movie/materials/`。
@@ -226,7 +228,7 @@ URL: `https://danjiri-concerto.github.io/`
    `navbar-desktop.html`・`navbar-mobile.html` と、その `-en` 版のゲームリストに `<li>` を追加
 
 4. **トップページに追加**  
-   `index.html` と `index-en.html` の `#games` に `.top-game` の帯を、先頭の `.top-shelf` に箱を追加（帯は新しいものを上、棚は左）
+   `index.html` と `index-en.html` の `#games` に `.top-game` の帯を、先頭の `.top-shelf` に箱を追加（帯は新しいものを上、棚は左）。箱の絵は `scripts/render_boxes.py` で、ほかの箱と同じ向きに描く
 
 5. **sitemap.xml を更新**  
    新ページの URL を日英とも追加
