@@ -51,6 +51,16 @@ URL: `https://danjiri-concerto.github.io/`
 - 前の URL `/minimum-journey-abyss/`・`/minimum-journey-blur/`（日英とも）は、`v1/` の下へ送る転送ページ。貼られたリンクがあるので消さない。ナビなどのサイト内リンクは新しい URL に向ける。sitemap には載せない。
 - `minimum-journey/data/faq-data.json` は旧版用なので、新版の Q&A で上書きしない。
 
+### PROJECT EDGEWORTH の専用サイト（2026-12-24 に FAQ とエラッタを移した）
+
+遊ぶ人に向けた物は、専用サイト `https://project-edgeworth.pages.dev/`（リポジトリ `../project-edgeworth-homepage`）にある。同じ内容を両方に書かない。
+
+- 公式サイト = 買う前の人向け: 紹介ページ（世界観・遊び方の概要・内容物・PV・購入・価格・イベント・BGA の証明）。専用サイト = 買った人・遊んでいる人向け: サマリーシート・得点計算・FAQ・エラッタ・説明書・ルール説明動画。
+- **FAQ とエラッタの元データは、専用サイトのリポジトリにある**（`data/faq.xlsx`・`content/errata.toml`）。このサイトでは直さない。
+- `/project-edgeworth/faq.html`・`errata.html` は、専用サイトの `/faq/`・`/errata/` へ送る転送ページ（作りは `minimum-journey/abyss-blur/support.html` と同じ）。貼られたリンクがあるので消さない。検索語（`?q=`）も引き継ぐ。sitemap には載せない。送り先を変えるときは、canonical・noscript の refresh・本文のリンクの 3 か所を直す。
+- **紹介ページ `/project-edgeworth/` は、説明書 p.28 の「FAQ」の QR に刷ってあるので、場所を変えない・転送しない。** 説明書から来た人がすぐ FAQ に行けるように、先頭に「遊ぶ人へ（FAQ・エラッタ）」のボタンを置く。
+- `images/project-edgeworth/` のカードの絵は、専用サイトの `tools/art.py` が写して使うので、このサイトで使わなくなっても、消す前に向こうを確かめる。
+
 ### トップ・PROJECT EDGEWORTH・我廻る の作り（2026-12-24 に作り直し）
 
 3 つとも `body.page-ab`（MINIMUM JOURNEY の新版と同じ部品 `.ab-*`）に、ページごとのクラスを足した形。色と見出しの字は CSS 変数（`--ab-navy`・`--ab-cream`・`--ab-blue`＝ボタン・`--ab-link`・`--ab-display`）で替える。目次は置かない。
@@ -67,7 +77,7 @@ URL: `https://danjiri-concerto.github.io/`
 - PROJECT EDGEWORTH の `#replay` は、モジュラーボードの説明（「遊ぶたびに、盤面が変わる。」）。軌道の話にしない。8 枚の地域ボード（`web/map-<a〜h><f=表｜b=裏>.webp`）を、ボタンで並べ替えて裏返せる。A〜D と E〜H は列のずれ方が違うので、同じ段に混ぜない（回さない並べ方）。ボードの名前は、箱と説明書に合わせて「地域ボード」。
 - PROJECT EDGEWORTH の `#purchase` の「出展予定のイベント」（日英）: 名古屋ボードゲーム楽市（2027-04-10・名古屋国際会議場）とゲームマーケット2027春（2027-05-29・30・幕張メッセ）。終わったイベントや、受付の終わった予約の案内は残さず消す。
 - PROJECT EDGEWORTH のキャッチは「地球から、圏外をなくせ。」（英語は "Leave no place on Earth without a signal."）。トップの帯と紹介ページの先頭で同じ文を使う（2026-12-24。前の「現場の精度と実行力で、軌道の覇者となれ！」はキャッチとして弱いのでやめた）。
-- **FAQ・エラッタのページは作り直していない**（前からある `body.page-edgeworth` など）。`.pe-chip` と `.pe-faq-*` は FAQ の部品なので、紹介ページでは使わない（札は `.pe-signal`）。
+- 我廻る の FAQ のページは作り直していない。`css/style.css` の `body.page-edgeworth`・`#hero-edgeworth`・`.pe-chip`・`.pe-faq-*` などは、専用サイトに移した前の FAQ・エラッタのページの部品なので、紹介ページでは使わない（札は `.pe-signal`）。
 - `#cards`・`#story`・`#purchase` などの ID はほかのページにもあるので、CSS では必ず `.page-pe`・`.page-ir` を付けて書く。
 - 画像は `images/top/`・`images/project-edgeworth/web/`・`images/i-revolve-therefore-i-am/web/`。元の絵は `../project-edgeworth-movie`（盤・コマは `work/thumbs/art.py` で描く）と `../i-revolve-therefore-i-am-movie/materials/`。
 - **iPhone（Safari）でも確かめる**: 高さが `aspect-ratio` で決まる箱の中では、絵の `max-height: ○%` が Safari で効かない（Chrome では効くので気づけない）。我廻るの 8 つの影（`.ir-selves`）のように、絵を絶対配置にする。
@@ -145,8 +155,7 @@ PROJECT EDGEWORTH・我廻る（`#bga` の下）と、MINIMUM JOURNEY 第二版�
 │
 ├── project-edgeworth/
 │   ├── index.html / index-en.html
-│   ├── faq.html                   # 日本語のみ
-│   └── errata.html                # 日本語のみ
+│   └── faq.html / errata.html     # 専用サイトへの転送（「PROJECT EDGEWORTH の専用サイト」）
 │
 ├── ryusho-dabi/                   # 龍翔蛇尾（Coming soon）。index.html / index-en.html（転送しない）
 │   └── memo/ extra/ record/ qa/   # QR の転送ページ（それぞれ index.html。「龍翔蛇尾の転送」）
@@ -306,7 +315,7 @@ git push origin gh-pages
 
 ## FAQ 管理
 
-FAQ は `scripts/convert_faq.py` で変換生成します（Python 3 / uv 環境）。
+MINIMUM JOURNEY 旧版の FAQ は `scripts/convert_faq.py` で変換生成します（Python 3 / uv 環境）。PROJECT EDGEWORTH の FAQ は、専用サイトのリポジトリで直します。
 
 ```bash
 # 仮想環境のアクティベート

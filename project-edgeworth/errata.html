@@ -3,107 +3,28 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="PROJECT EDGEWORTH のエラッタ（印刷物の訂正）一覧。">
+    <meta name="robots" content="noindex">
     <title>PROJECT EDGEWORTH エラッタ</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&display=swap">
-    <link rel="stylesheet" href="/css/style.css?v=3ff1533d">
-    <link rel="icon" href="/images/logos/favicon-192.png" type="image/png">
-    <link rel="apple-touch-icon" href="/images/logos/apple-touch-icon.png">
-    <script src="/loadHtml.js"></script>
-    <script src="/device-detection.js"></script>
-</head>
-<body class="page-edgeworth">
-    <div id="navbar-placeholder"></div>
-
-    <section id="hero-edgeworth" class="page-hero pe-faq-hero">
-        <div class="hero-lore">
-            <p class="hero-lore-eyebrow">PROJECT EDGEWORTH</p>
-            <h2 class="hero-lore-title">ERRATA</h2>
-            <div class="hero-lore-divider"></div>
-            <p class="hero-lore-tagline">印刷物の訂正</p>
-        </div>
-    </section>
-
-    <section id="errata">
-        <div class="content-container">
-            <p>製品の印刷物に以下の誤りがありました。お詫びして訂正いたします。</p>
-
-            <article class="faq-item pe-faq-item">
-                <div class="pe-faq-meta">
-                    <span class="pe-faq-tag">プロジェクトカード</span>
-                </div>
-                <p class="question">P098「バックリンク」：効果発動タイミングのアイコン</p>
-                <table class="pe-errata-table">
-                    <tr><th>誤</th><td>企画フェイズ中（巻物のアイコン）</td></tr>
-                    <tr><th>正</th><td>循環フェイズ中（循環矢印のアイコン）</td></tr>
-                </table>
-                <p class="pe-faq-answer">効果文のとおり、循環フェイズでこの衛星が自分の通信確立済み区域の上空に突入したときに発動します。</p>
-                <div class="pe-card-row">
-                    <button type="button" class="pe-card pe-card-main" data-card="P098" data-name="バックリンク">
-                        <img src="/images/project-edgeworth/cards_web/P098.webp" alt="P098 バックリンク" loading="lazy">
-                        <span>P098<br>バックリンク</span>
-                    </button>
-                </div>
-            </article>
-
-            <article class="faq-item pe-faq-item">
-                <div class="pe-faq-meta">
-                    <span class="pe-faq-tag">ルールブック</span>
-                </div>
-                <p class="question">p.22「得点計算例」VIII：褒賞カード（通信確立系）による名声</p>
-                <table class="pe-errata-table">
-                    <tr><th>誤</th><td>テレサは海区域を13箇所通信確立しており</td></tr>
-                    <tr><th>正</th><td>テレサは海区域を14箇所通信確立しており</td></tr>
-                </table>
-                <p class="pe-faq-answer">同じページの「III：通信確立区域による名声」に記載の14箇所が正しい値です。テレサが「海上覇権」の1位で名声18を獲得する結果は変わりません。</p>
-            </article>
-
-            <article class="faq-item pe-faq-item">
-                <div class="pe-faq-meta">
-                    <span class="pe-faq-tag">ルールブック</span>
-                </div>
-                <p class="question">p.25「得点計算例」合計：テレサの最終名声</p>
-                <table class="pe-errata-table">
-                    <tr><th>誤</th><td>28 + 3 + 20 + 28 + 23 + 20 + 35 + 24 + 3 = 164</td></tr>
-                    <tr><th>正</th><td>28 + 3 + 20 + 28 + 23 + 20 + 35 + 24 + 3 = 184</td></tr>
-                </table>
-                <p class="pe-faq-answer">各項目の名声に誤りはなく、合計の値のみの誤りです。</p>
-            </article>
-
-            <p class="pe-faq-footnote">
-                ルールやカード効果に関する質問はFAQページをご覧ください。
-            </p>
-            <p class="link-btns"><a class="link-btn" href="/project-edgeworth/faq.html">FAQページ</a></p>
-        </div>
-    </section>
-
-    <!-- カード画像拡大モーダル -->
-    <div class="pe-card-modal" id="pe-card-modal" hidden>
-        <figure>
-            <button type="button" class="pe-card-modal-close" aria-label="閉じる">×</button>
-            <img id="pe-card-modal-img" src="" alt="">
-            <figcaption id="pe-card-modal-caption"></figcaption>
-        </figure>
-    </div>
-
-    <div id="footer-placeholder"></div>
+    <link rel="canonical" href="https://project-edgeworth.pages.dev/errata/">
+    <!-- エラッタは専用サイトに移した（2026-12-24）。前の URL に貼られたリンクのために残す転送ページ（クエリ・ハッシュも引き継ぐ）。
+         送り先を変えるときは、canonical・noscript の refresh・本文のリンクの 3 か所を直す（CLAUDE.md「PROJECT EDGEWORTH の専用サイト」） -->
     <script>
-        loadHtml("footer-placeholder", "/footer.html");
-
-        const modal = document.getElementById('pe-card-modal');
-        document.getElementById('errata').addEventListener('click', (e) => {
-            const btn = e.target.closest('.pe-card');
-            if (!btn) return;
-            const img = document.getElementById('pe-card-modal-img');
-            img.src = btn.querySelector('img').src;
-            img.alt = btn.querySelector('img').alt;
-            document.getElementById('pe-card-modal-caption').textContent = `${btn.dataset.card}　${btn.dataset.name}`;
-            modal.hidden = false;
-        });
-        modal.addEventListener('click', () => { modal.hidden = true; });
-        document.addEventListener('keydown', (e) => { if (e.key === 'Escape') modal.hidden = true; });
+        location.replace(document.querySelector('link[rel="canonical"]').href + location.search + location.hash);
     </script>
+    <noscript><meta http-equiv="refresh" content="0; url=https://project-edgeworth.pages.dev/errata/"></noscript>
+    <style>
+        body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 24px; box-sizing: border-box; background: #050c1c; color: rgba(230, 240, 255, 0.88); font-family: 'Hiragino Sans', 'Yu Gothic', 'Noto Sans JP', sans-serif; text-align: center; line-height: 1.8; }
+        .eyebrow { margin: 0; font-size: 0.9rem; letter-spacing: 0.2em; color: rgba(230, 240, 255, 0.6); }
+        h1 { margin: 0 0 16px; font-weight: 700; font-size: 2.2rem; letter-spacing: 0.12em; color: #f0f6ff; }
+        a { display: inline-block; margin-top: 8px; padding: 10px 24px; border: 1px solid #5cc4ff; border-radius: 6px; color: #f0f6ff; text-decoration: none; }
+    </style>
+</head>
+<body>
+    <main>
+        <p class="eyebrow">PROJECT EDGEWORTH</p>
+        <h1>エラッタ</h1>
+        <p>遊ぶ人のためのサイトへ移ります。</p>
+        <p>移らないときは、こちらへ。<br><a href="https://project-edgeworth.pages.dev/errata/">エラッタを開く</a></p>
+    </main>
 </body>
 </html>
