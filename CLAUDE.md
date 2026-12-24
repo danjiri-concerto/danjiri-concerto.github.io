@@ -66,13 +66,19 @@ URL: `https://danjiri-concerto.github.io/`
 - **トップの各ゲームの帯は「箱＋そのゲームの物」にそろえる**（2026-12-24）。PROJECT EDGEWORTH の帯の絵は `images/project-edgeworth/web/box-fan.webp`（箱・プロジェクトカードの扇・衛星コマを 1 枚にした物）で、盤は背景に暗く敷く。
 - PROJECT EDGEWORTH の `#replay` は、モジュラーボードの説明（「遊ぶたびに、盤面が変わる。」）。軌道の話にしない。8 枚の地域ボード（`web/map-<a〜h><f=表｜b=裏>.webp`）を、ボタンで並べ替えて裏返せる。A〜D と E〜H は列のずれ方が違うので、同じ段に混ぜない（回さない並べ方）。ボードの名前は、箱と説明書に合わせて「地域ボード」。
 - PROJECT EDGEWORTH の `#purchase` の「出展予定のイベント」（日英）: 名古屋ボードゲーム楽市（2027-04-10・名古屋国際会議場）とゲームマーケット2027春（2027-05-29・30・幕張メッセ）。終わったイベントや、受付の終わった予約の案内は残さず消す。
-- PROJECT EDGEWORTH と我廻るのクレジット（`#bga` の下の `.ab-credits`）に付けた生成 AI の注記（日英。2 作とも同じ文）は、作り手に配慮した言い方にする（「他者の作品は入れていません」のような言い切りだけの短い文にしない。2026-12-24）。書けるのは自分たちがしたこと・していないことだけで、AI のモデルそのものの学習データについては書かない。
 - PROJECT EDGEWORTH のキャッチは「地球から、圏外をなくせ。」（英語は "Leave no place on Earth without a signal."）。トップの帯と紹介ページの先頭で同じ文を使う（2026-12-24。前の「現場の精度と実行力で、軌道の覇者となれ！」はキャッチとして弱いのでやめた）。
 - **FAQ・エラッタのページは作り直していない**（前からある `body.page-edgeworth` など）。`.pe-chip` と `.pe-faq-*` は FAQ の部品なので、紹介ページでは使わない（札は `.pe-signal`）。
 - `#cards`・`#story`・`#purchase` などの ID はほかのページにもあるので、CSS では必ず `.page-pe`・`.page-ir` を付けて書く。
 - 画像は `images/top/`・`images/project-edgeworth/web/`・`images/i-revolve-therefore-i-am/web/`。元の絵は `../project-edgeworth-movie`（盤・コマは `work/thumbs/art.py` で描く）と `../i-revolve-therefore-i-am-movie/materials/`。
 - 我廻るの英語の用語は、英語ルールブックと `../i-revolve-threfore-i-am-bga/docs/specs/002-card-data.md` に合わせる。
 - `#bga` の段落は、BGA の証明なので文を変えない。
+
+### クレジットと生成 AI の注記
+
+PROJECT EDGEWORTH・我廻る（`#bga` の下）と、MINIMUM JOURNEY 第二版の ABYSS & BLUR・CREW & DUAL（`#reservation` の下）に、同じ部品 `.ab-credits` で載せる（日英で 8 ページ。2026-12-24）。テストプレイ協力は載せない。
+
+- アートワークの名前に「※」を付け、下に注記（`.ab-credits-note`）を置く。文は 8 ページとも同じなので、直すときは全部直す。
+- 注記は、作り手に配慮した言い方にする（「他者の作品は入れていません」のような言い切りだけの短い文にしない）。書けるのは自分たちがしたこと・していないことだけで、AI のモデルそのものの学習データについては書かない。CREW & DUAL の説明書の注記（「他者の作品を追加の学習や参考画像に使用していません」）と食い違わないようにする。
 
 ### 龍翔蛇尾の転送
 
