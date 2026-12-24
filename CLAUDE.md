@@ -66,6 +66,7 @@ URL: `https://danjiri-concerto.github.io/`
 - **トップの各ゲームの帯は「箱＋そのゲームの物」にそろえる**（2026-12-24）。PROJECT EDGEWORTH の帯の絵は `images/project-edgeworth/web/box-fan.webp`（箱・プロジェクトカードの扇・衛星コマを 1 枚にした物）で、盤は背景に暗く敷く。
 - PROJECT EDGEWORTH の `#replay` は、モジュラーボードの説明（「遊ぶたびに、盤面が変わる。」）。軌道の話にしない。8 枚の地域ボード（`web/map-<a〜h><f=表｜b=裏>.webp`）を、ボタンで並べ替えて裏返せる。A〜D と E〜H は列のずれ方が違うので、同じ段に混ぜない（回さない並べ方）。ボードの名前は、箱と説明書に合わせて「地域ボード」。
 - PROJECT EDGEWORTH の `#purchase` の「出展予定のイベント」（日英）: 名古屋ボードゲーム楽市（2027-04-10・名古屋国際会議場）とゲームマーケット2027春（2027-05-29・30・幕張メッセ）。終わったイベントや、受付の終わった予約の案内は残さず消す。
+- PROJECT EDGEWORTH のクレジットの下の生成 AI の注記（日英）は、作り手に配慮した言い方にする（「他者の作品は入れていません」のような言い切りだけの短い文にしない。2026-12-24）。書けるのは自分たちがしたこと・していないことだけで、AI のモデルそのものの学習データについては書かない。
 - PROJECT EDGEWORTH のキャッチは「地球から、圏外をなくせ。」（英語は "Leave no place on Earth without a signal."）。トップの帯と紹介ページの先頭で同じ文を使う（2026-12-24。前の「現場の精度と実行力で、軌道の覇者となれ！」はキャッチとして弱いのでやめた）。
 - **FAQ・エラッタのページは作り直していない**（前からある `body.page-edgeworth` など）。`.pe-chip` と `.pe-faq-*` は FAQ の部品なので、紹介ページでは使わない（札は `.pe-signal`）。
 - `#cards`・`#story`・`#purchase` などの ID はほかのページにもあるので、CSS では必ず `.page-pe`・`.page-ir` を付けて書く。
@@ -109,6 +110,7 @@ URL: `https://danjiri-concerto.github.io/`
 │   │   │   ├── lockup-dark.png    # トップページの先頭（横組み・暗い背景用）
 │   │   │   ├── mark-dark-160.png  # ヘッダーのアイコン
 │   │   │   └── mark-*.png / lockup-*.png / *.svg  # その他の書き出し（SVG は文字がフォント依存なのでサイトでは PNG を使う）
+│   │   ├── flags/                 # 言語切り替えの丸い国旗（en.svg・ja.svg）
 │   │   ├── favicon-192.png / favicon-48.png / apple-touch-icon.png  # mark-on-black から作ったファビコン
 │   │   └── danjiri.png            # 旧ロゴ（未使用）
 │   ├── top/                       # トップページ用（箱の切り抜き・薄く敷く紋）
@@ -190,6 +192,7 @@ URL: `https://danjiri-concerto.github.io/`
 - **片方を更新したら、もう片方も同じ内容に更新する**（予約状況・価格・誤植・リンク・動画など）。
 - 英語ページは `<html lang="en">`、フッターは `/footer-en.html`、サイト内リンクは英語ページ（`index-en.html`, `/contact-en.html`）へ向ける。
 - 両方のページの `<head>` に、対になるページへの `<link rel="alternate" hreflang="ja|en">` を入れる。ナビの言語切替リンク（`.lang-switch`）はこれを読んで飛び先を決める。ない場合はトップページへ飛ぶ。
+- 言語の切り替えは、右上の丸い国旗（2026-12-24）。日本語ページは英国旗（`images/logos/flags/en.svg`）、英語ページは日本の国旗（`ja.svg`）＝**押すと行く先の言語の旗**。スマホでは、メニューの中ではなくハンバーガーの左に常に出す。字は画像の `alt` と `title`（English・日本語）にある。
 - 日本語のルール説明画像・図解は英語ページに貼らず、同じ内容を英語の本文で書く。英語版画像（例: `images/minimum-journey/rules/rule_en.png`）がある場合はそれを使う。
 - 英語ページから日本語のみの資料（FAQ・エラッタ・ルールブック・動画・予約フォーム）へリンクするときは「(Japanese)」と明記する。
 - 動画は日本語ページに日本語版、英語ページに英語版を貼る。英語版がない場合は日本語版を貼り「The videos below are in Japanese.」と添える。

@@ -123,6 +123,21 @@ nav a:hover {
   text-decoration: none;
 }
 
+/* 言語の切り替え（丸い国旗）。押せる範囲は 44px */
+.header-tools { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
+header a.lang-flag { display: block; flex-shrink: 0; padding: 8px; margin: -2px 0; border-radius: 50%; }
+.lang-flag img {
+  display: block;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  box-shadow: 0 0 0 1.5px rgba(255,255,255,0.55);
+  transition: box-shadow var(--ease);
+}
+@media (max-width: 360px) { header h1 { font-size: 1.1rem; } } /* 旗と三本線が収まるように */
+.lang-flag:hover img { box-shadow: 0 0 0 2.5px #fff; }
+.lang-flag:focus-visible { outline: 2px solid #fff; outline-offset: -2px; }
+
 /* Dropdown */
 .dropdown {
   position: relative;
@@ -2268,7 +2283,7 @@ body.page-ab .pe-buy h3 { margin-top: 36px; }
 .pe-credits > div { display: grid; grid-template-columns: 11em 1fr; gap: 4px 20px; padding: 10px 0; border-bottom: 1px solid var(--ab-line); line-height: 1.8; }
 .pe-credits dt { color: var(--ab-cream); font-weight: 700; }
 .pe-credits dd { margin: 0; }
-.ab-wrap .pe-credits-note { margin-top: 14px; font-size: 0.88rem; }
+.ab-wrap .pe-credits-note { margin-top: 14px; font-size: 0.88rem; line-height: 1.8; }
 
 @media (max-width: 768px) {
   body.page-ab #hero-pe { padding: 28px 0 0; }
