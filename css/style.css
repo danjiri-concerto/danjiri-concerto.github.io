@@ -2214,6 +2214,17 @@ body.page-ab h2.pe-next { margin-top: 96px; }
 .pe-videos iframe.is-tall { aspect-ratio: 9 / 16; }
 
 /* 盤面の並べ替えと、99 枚のカード */
+/* 8 枚の地域ボード。--c・--r は置く列と段。押すと並び替わって裏返る（.is-back）。大きさはボードの絵 1521×1286 が単位で、すき間は 40 */
+.pe-map { position: relative; aspect-ratio: 5550 / 2458; margin-top: 44px; perspective: 1800px; }
+.pe-map span { position: absolute; left: 0; top: 0; width: 27.405%; transform-style: preserve-3d; translate: calc(var(--c) * 88.31%) calc(var(--r) * 91.13%); transition: translate 0.8s cubic-bezier(0.5,0,0.2,1) var(--wait, 0s), rotate 0.8s cubic-bezier(0.5,0,0.2,1) var(--wait, 0s); }
+.pe-map img { display: block; width: 100%; -webkit-backface-visibility: hidden; backface-visibility: hidden; }
+.pe-map img + img { position: absolute; inset: 0; rotate: y 180deg; }
+.pe-map.is-back span { rotate: y 180deg; }
+.ab-wrap .pe-map-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 22px; max-width: none; margin-top: 34px; }
+.pe-shuffle { min-height: 48px; padding: 10px 26px; border: 0; border-radius: 6px; background: var(--ab-blue); color: #0a1024; font: 700 1rem/1.4 var(--font); cursor: pointer; transition: background var(--ease); }
+.pe-shuffle:hover { background: #ffd066; }
+.pe-shuffle:focus-visible { outline: 2px solid var(--ab-cream); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { .pe-map span { transition: none; } }
 .pe-split { display: grid; grid-template-columns: 5fr 7fr; gap: 32px 64px; align-items: center; }
 .pe-split > img { width: 100%; }
 .page-pe #cards { position: relative; background: linear-gradient(90deg, var(--ab-navy) 24%, rgba(5,10,24,0.72) 52%, rgba(5,10,24,0.2) 100%), linear-gradient(0deg, var(--ab-navy), transparent 26%, transparent 74%, var(--ab-navy)), url('/images/project-edgeworth/web/card-wall.webp') right center / cover; }
@@ -2251,9 +2262,13 @@ body.page-pe #cards { padding: 130px 0; }
 .pe-buy { display: grid; grid-template-columns: 4fr 7fr; gap: 40px 72px; align-items: start; }
 .pe-buy > img { width: min(100%, 360px); margin: 0 auto; }
 body.page-ab .pe-buy h3 { margin-top: 36px; }
+.pe-events { display: flex; flex-wrap: wrap; gap: 18px 48px; margin: 14px 0 0; line-height: 1.8; }
+.pe-events dt { color: var(--ab-cream); font-weight: 700; }
+.pe-events dd { margin: 0; }
 .pe-credits > div { display: grid; grid-template-columns: 11em 1fr; gap: 4px 20px; padding: 10px 0; border-bottom: 1px solid var(--ab-line); line-height: 1.8; }
 .pe-credits dt { color: var(--ab-cream); font-weight: 700; }
 .pe-credits dd { margin: 0; }
+.ab-wrap .pe-credits-note { margin-top: 14px; font-size: 0.88rem; }
 
 @media (max-width: 768px) {
   body.page-ab #hero-pe { padding: 28px 0 0; }
@@ -2274,6 +2289,7 @@ body.page-ab .pe-buy h3 { margin-top: 36px; }
   .ab-wrap .pe-state { font-size: 0.7rem; }
   .pe-videos { grid-template-columns: 1fr; }
   .pe-videos iframe.is-tall { width: 62%; margin: 0 auto; }
+  .pe-map { width: calc(100% + 28px); margin: 34px -14px 0; }
   .pe-split, .pe-story .pe-split { grid-template-columns: 1fr; }
   .page-pe #cards { background: linear-gradient(0deg, var(--ab-navy) 34%, rgba(5,10,24,0.3) 78%, var(--ab-navy) 100%), url('/images/project-edgeworth/web/card-wall.webp') 78% top / auto 74% no-repeat; }
   body.page-pe #cards { padding: 300px 0 56px; }
@@ -2501,9 +2517,9 @@ html[lang='en'] .top-pe { --ab-display: 'Chakra Petch', var(--font); }
 .top-pe .top-scene { container-type: inline-size; inset: auto 0 0; aspect-ratio: 1600 / 640; }
 .top-pe .top-scene img { position: absolute; height: auto; }
 .top-pe .pe-board { inset: 0; width: 100%; }
-.top-pe .pe-board { -webkit-mask-image: linear-gradient(90deg, transparent 6%, rgba(0,0,0,0.16) 42%, #000 66%); mask-image: linear-gradient(90deg, transparent 6%, rgba(0,0,0,0.16) 42%, #000 66%); }
-.top-pe .top-sat1 { z-index: 1; left: 68%; top: 18%; width: 17%; scale: -1 1; filter: drop-shadow(0 5cqw 1.2cqw rgba(3,8,22,0.6)); }
-.top-pe .top-sat2 { z-index: 1; left: 55%; top: 56%; width: 14%; filter: drop-shadow(0 4cqw 1cqw rgba(3,8,22,0.6)); }
+.top-pe .pe-board { opacity: 0.34; -webkit-mask-image: linear-gradient(90deg, transparent 6%, rgba(0,0,0,0.3) 42%, #000 66%); mask-image: linear-gradient(90deg, transparent 6%, rgba(0,0,0,0.3) 42%, #000 66%); }
+.top-pe .ab-wrap { position: relative; }
+.top-pe .top-art { left: auto; right: -2%; width: 54%; }
 .page-top .top-pe a.ab-button:hover { background: #ffd066; }
 
 .top-ir { --ab-navy: #140b05; --ab-cream: #f8f0de; --ab-blue: #d8b46a; --ab-link: #ecca86; --ab-display: 'Shippori Mincho B1', 'Hiragino Mincho ProN', serif; background: linear-gradient(rgba(20,11,5,0.3), rgba(20,11,5,0.3)), url('/images/i-revolve-therefore-i-am/web/maze-pc.webp') center / cover; }
@@ -2528,10 +2544,10 @@ html[lang='en'] body.page-top .top-ir .ir-title { font-style: italic; font-weigh
   .top-art { position: static; order: -1; translate: none; }
   .top-ab { background: linear-gradient(rgba(6,10,24,0.5), rgba(6,10,24,0.72)), url('/images/minimum-journey/abyss-blur/bg-mobile.webp') center top / cover; }
   .top-ab .top-art { width: 100%; margin: 0 0 -6px; }
-  .top-pe .top-scene { position: relative; width: 200%; left: -86%; margin-bottom: 14px; }
-  .top-pe .pe-board { -webkit-mask-image: linear-gradient(0deg, transparent, #000 32%); mask-image: linear-gradient(0deg, transparent, #000 32%); }
-  .top-pe .top-sat1 { left: 60%; }
-  .top-pe .top-sat2 { left: 47%; }
+  .top-pe .ab-wrap { display: flex; flex-direction: column; }
+  .top-pe .top-art { width: 100%; margin: 24px 0 22px; }
+  .top-pe .top-scene { inset: 90px auto auto -60%; width: 220%; }
+  .top-pe .pe-board { -webkit-mask-image: linear-gradient(0deg, transparent, #000 45%); mask-image: linear-gradient(0deg, transparent, #000 45%); }
   .top-ir { background-image: linear-gradient(rgba(20,11,5,0.3), rgba(20,11,5,0.55)), url('/images/i-revolve-therefore-i-am/web/maze-mobile.webp'); }
   .top-ir .top-art { align-self: center; width: 58%; margin: 44px 0 30px; }
   body.page-top .top-ir .ir-title { font-size: clamp(3rem, 16.5vw, 5rem); }
