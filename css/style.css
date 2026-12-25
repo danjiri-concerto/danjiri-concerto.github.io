@@ -155,6 +155,7 @@ header a.lang-flag { display: block; flex-shrink: 0; padding: 8px; margin: -2px 
   display: none;
   position: absolute;
   background-color: var(--color-dark-soft);
+  width: max-content;
   min-width: 220px;
   box-shadow: var(--shadow-lg);
   z-index: 200;
@@ -171,6 +172,8 @@ header a.lang-flag { display: block; flex-shrink: 0; padding: 8px; margin: -2px 
   padding: 10px 20px;
   font-size: 0.9rem;
   border-radius: 0;
+  display: block;
+  white-space: nowrap; /* 幅は中身に合わせて広がる */
 }
 .dropdown-menu a:hover {
   background-color: rgba(255,255,255,0.1);
@@ -2040,6 +2043,15 @@ p.cd-lead, .ab-wrap p.cd-lead { font-family: var(--ab-display); font-weight: 800
 
 /* 日本語を言葉の途中で折らない。折ってよい所の <wbr> は /line-break.js が入れる */
 .is-phrased { word-break: keep-all; overflow-wrap: anywhere; }
+/* 開くと出る表（初版 ABYSS）: スマホでは余白を詰めて、1列目の「探査コスト10」が1文字ずつに折れないようにする */
+@media (max-width: 768px) {
+  .toggle-content :is(th, td) { padding: 10px 6px; }
+  .toggle-content :is(th, td):first-child { min-width: 4.6em; }
+}
+@media (max-width: 360px) {
+  .toggle-content { padding-inline: 12px; }
+  .toggle-content :is(th, td) { padding: 8px 4px; font-size: 0.85rem; }
+}
 /* 英語のページの中の日本語の名前（星図院連邦 など）も、途中で折らない */
 html[lang="en"] body { word-break: keep-all; }
 

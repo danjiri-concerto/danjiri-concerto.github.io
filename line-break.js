@@ -134,6 +134,12 @@
         new MutationObserver(function (records) {
             var seen = [];
             records.forEach(function (r) {
+                // 中の文字が書き換わって <wbr> が消えた所（開閉のボタン）は、入れ直す
+                var lost = Array.prototype.some.call(r.removedNodes, function (n) { return n.nodeType === 1 && (n.tagName === "WBR" || n.querySelector("wbr")); });
+                if (lost && r.target.classList.contains("is-phrased")) {
+                    r.target.classList.remove("is-phrased");
+                    if (seen.indexOf(r.target) < 0) seen.push(r.target);
+                }
                 r.addedNodes.forEach(function (n) {
                     if (n.nodeType !== 1 || n.tagName === "WBR" || !n.isConnected || n.closest(SKIP) || seen.indexOf(r.target) >= 0) return;
                     seen.push(r.target);
