@@ -212,7 +212,7 @@ PROJECT EDGEWORTH・我廻る（`#bga` の下）と、MINIMUM JOURNEY 第二版�
 - 言語の切り替えは、右上の丸い国旗（2026-12-24）。日本語ページは英国旗（`images/logos/flags/en.svg`）、英語ページは日本の国旗（`ja.svg`）＝**押すと行く先の言語の旗**。スマホでは、メニューの中ではなくハンバーガーの左に常に出す。字は画像の `alt` と `title`（English・日本語）にある。
 - 日本語のルール説明画像・図解は英語ページに貼らず、同じ内容を英語の本文で書く。英語版画像（例: `images/minimum-journey/rules/rule_en.png`）がある場合はそれを使う。
 - 英語ページから日本語のみの資料（FAQ・エラッタ・ルールブック・動画・予約フォーム）へリンクするときは「(Japanese)」と明記する。
-- 動画は日本語ページに日本語版、英語ページに英語版を貼る。英語版がない場合は日本語版を貼り「The videos below are in Japanese.」と添える。
+- 動画は日本語ページに日本語版、英語ページに英語版を貼る。**英語ページに日本語の動画は貼らない**（2026-12-25）。英語版がない場合は、動画なしにする。
 - MINIMUM JOURNEY の用語は英語ルールブック（`rulebooks/minimum_journey_rulebook_en.pdf`）に合わせる：exploration power / exploration output / exploration cost / fame points / amulet card / drifting cards / preparation area / exploration row / DRAW・STOP。
 - カード名は印刷が日本語なので、英語ページでは `"航路安全のお守り" (Amulet of Safe Voyage)` のように日本語名＋英訳で書く。
 - 新しいページを追加したら `sitemap.xml` に日英両方の URL を追加する。
