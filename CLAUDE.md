@@ -80,6 +80,7 @@ URL: `https://danjiri-concerto.github.io/`
 - 我廻る の FAQ のページは作り直していない。`css/style.css` の `body.page-edgeworth`・`#hero-edgeworth`・`.pe-chip`・`.pe-faq-*` などは、専用サイトに移した前の FAQ・エラッタのページの部品なので、紹介ページでは使わない（札は `.pe-signal`）。
 - `#cards`・`#story`・`#purchase` などの ID はほかのページにもあるので、CSS では必ず `.page-pe`・`.page-ir` を付けて書く。
 - 画像は `images/top/`・`images/project-edgeworth/web/`・`images/i-revolve-therefore-i-am/web/`。元の絵は `../project-edgeworth-movie`（盤・コマは `work/thumbs/art.py` で描く）と `../i-revolve-therefore-i-am-movie/materials/`。
+- 我廻るの想い出カードの見方（`.ir-card`・`.ir-call`）は、PC では引き出し線、スマホではカードの横に拡大付きで縦に並べる。字の位置を % で固定した図は、狭い幅で折り返すと重なるので、日英とも 320px まで確かめる。
 - **iPhone（Safari）でも確かめる**: 高さが `aspect-ratio` で決まる箱の中では、絵の `max-height: ○%` が Safari で効かない（Chrome では効くので気づけない）。我廻るの 8 つの影（`.ir-selves`）のように、絵を絶対配置にする。
 - 我廻るの英語の用語は、英語ルールブックと `../i-revolve-threfore-i-am-bga/docs/specs/002-card-data.md` に合わせる。
 - `#bga` の段落は、BGA の証明なので文を変えない。

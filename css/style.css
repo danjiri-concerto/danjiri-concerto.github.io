@@ -2382,7 +2382,9 @@ html[lang='en'] .ab-wrap .ir-way { font-weight: 600; font-size: 1.25rem; line-he
 .ir-floors img { width: 100%; border-radius: 4%; }
 .ir-floors span { display: block; margin-top: 8px; line-height: 1.5; color: var(--ab-cream); font-weight: 700; }
 
-/* 3. 想い出カードの見方。--y = カードの上からの位置（%） */
+/* 3. 想い出カードの見方。--y = カードの上からの位置（%）。
+   スマホでは、引き出し線をやめてカードの横に縦に並べる（位置を固定すると、字が折り返したときに重なる）。
+   --cx --cy = 拡大する所の中心（カードの幅を 1 とした横・縦の位置）、--z = 倍率 */
 .ir-card { position: relative; }
 .ir-card > img { width: 46%; margin: 0 auto; border-radius: 3.4%; box-shadow: 0 16px 36px rgba(0,0,0,0.6); }
 .ir-call { position: absolute; top: calc(var(--y) * 1%); width: 24%; padding-top: 6px; border-top: 2px solid var(--ab-blue); font-size: 0.85rem; line-height: 1.45; }
@@ -2444,8 +2446,11 @@ body.page-ab .ir-contents { gap: 0 64px; }
   .ir-story { grid-template-columns: 1fr; }
   .ir-story > h2 { order: 0; }
   .ir-ring { gap: 5px; }
-  .ir-call { font-size: 0.72rem; }
-  .ir-call b { font-size: 0.78rem; }
+  .ir-card { display: grid; grid-template-columns: 42% 1fr; gap: 14px 18px; align-items: center; }
+  .ir-card > img { grid-row: 1 / span 5; width: 100%; }
+  .ir-call { --t: 42px; position: static; display: grid; grid-template-columns: var(--t) 1fr; column-gap: 12px; align-content: center; width: auto; min-height: var(--t); padding: 0; border: 0; line-height: 1.4; }
+  .ir-call::before { content: ''; grid-row: 1 / span 2; align-self: center; width: var(--t); height: var(--t); border-radius: 4px; box-shadow: 0 0 0 1px var(--ab-blue); background: url('/images/i-revolve-therefore-i-am/web/memory-78.webp') calc(var(--t) * (0.5 - var(--cx) * var(--z))) calc(var(--t) * (0.5 - var(--cy) * var(--z))) / calc(var(--t) * var(--z)) auto no-repeat; }
+  .ir-call::after { content: none; }
   .ir-ways { grid-template-columns: 1fr; gap: 52px; }
   .ir-fig { height: 260px; }
   .ir-fig.ir-tower { height: auto; }
