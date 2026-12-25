@@ -2247,6 +2247,10 @@ body.page-pe #cards { padding: 130px 0; }
 .page-pe .pe-compare { width: 100%; margin: 36px 0 0; border: 0; border-collapse: collapse; border-radius: 0; background: none; box-shadow: none; line-height: 1.7; }
 .page-pe .pe-compare :is(th, td) { padding: 12px 24px 12px 0; border: 0; border-bottom: 1px solid var(--ab-line); background: none; color: inherit; font-size: 1rem; font-weight: 400; text-align: left; vertical-align: top; }
 .page-pe .pe-compare th { font-weight: 700; color: var(--ab-cream); }
+/* 表の下の1文。PC では表の幅で1行に収め、狭い幅では句読点とかぎ括弧の所で折る */
+.page-pe .pe-compare-note { word-break: keep-all; overflow-wrap: anywhere; }
+html[lang='ja'] .page-pe .link-btn { word-break: keep-all; overflow-wrap: anywhere; text-wrap: balance; }
+@media (max-width: 340px) { html[lang='ja'] .page-pe a.link-btn { font-size: 0.86rem; } }
 .pe-more { list-style: none; margin: 20px 0 0; padding: 0; display: grid; gap: 12px; }
 .pe-more li { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 16px; margin: 0; }
 
