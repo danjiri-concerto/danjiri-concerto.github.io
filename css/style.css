@@ -36,6 +36,12 @@ html {
   scroll-behavior: smooth;
 }
 
+/* PC では字を大きくする（幅 1280px 以上で本文 17.6px）。rem の大きさは全部この倍率になる。
+   .ab-wrap の幅も同じ割合で広げてあるので、変えるときは両方直す。スマホ・タブレットは変えない */
+@media (min-width: 1024px) {
+  html { font-size: clamp(100%, 1.40625vw, 112.5%); }
+}
+
 body {
   font-family: var(--font);
   background-color: var(--color-bg);
@@ -1721,6 +1727,9 @@ body.page-ab {
 }
 body.page-ab section { padding: 72px 0; }
 .ab-wrap { width: 100%; max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+@media (min-width: 1024px) {
+  .ab-wrap, .header-container { max-width: 1280px; padding: 0 clamp(24px, 3.1vw, 40px); }
+}
 body.page-ab h2, body.page-ab h3 {
   display: block;
   width: auto;
@@ -1760,6 +1769,9 @@ html[lang='en'] .ab-wrap .ab-catch { font-size: clamp(1.3rem, 2.3vw, 1.75rem); }
 .ab-wrap .ab-genre { margin-top: 10px; font-family: var(--ab-display); font-weight: 700; font-size: 1.05rem; color: var(--ab-cream); }
 .ab-facts { display: flex; flex-wrap: wrap; gap: 8px 28px; margin: 24px 0 0; }
 .ab-facts dt { font-size: 0.8rem; color: rgba(240,236,223,0.72); }
+@media (min-width: 1024px) {
+  .ab-facts dt { font-size: 0.88rem; }
+}
 .ab-facts dd { margin: 0; font-family: var(--ab-display); font-weight: 700; font-size: 1.1rem; color: var(--ab-cream); }
 .ab-wrap .ab-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 24px; margin-top: 30px; }
 .ab-wrap a.ab-button {
@@ -2535,6 +2547,9 @@ html[lang='en'] .page-top .ab-wrap .ab-catch { font-size: clamp(1.3rem, 2vw, 1.6
 .top-ab { --ab-navy: #0b1020; --ab-blue: #4c8dff; background: linear-gradient(270deg, rgba(6,10,24,0.86) 30%, rgba(6,10,24,0.72) 52%, rgba(6,10,24,0.1) 74%), url('/images/minimum-journey/abyss-blur/bg-pc.webp') center / cover; }
 .top-ab .top-art { left: -2%; width: 52%; }
 .ab-wrap .top-text .link-btns { margin-top: 26px; }
+@media (min-width: 1024px) {
+  .ab-wrap .top-text > p:not(.ab-catch) { font-size: 1.08rem; }
+}
 
 .top-pe { --ab-navy: #050a18; --ab-cream: #eaf1fb; --ab-blue: #f5b82e; --ab-link: #9fd6ff; --ab-display: 'Zen Kaku Gothic New', var(--font); background: radial-gradient(60% 70% at 78% 30%, rgba(52,98,200,0.45), transparent 72%), var(--ab-navy); }
 html[lang='en'] .top-pe { --ab-display: 'Chakra Petch', var(--font); }
@@ -2544,6 +2559,9 @@ html[lang='en'] .top-pe { --ab-display: 'Chakra Petch', var(--font); }
 .top-pe .pe-board { opacity: 0.34; -webkit-mask-image: linear-gradient(90deg, transparent 6%, rgba(0,0,0,0.3) 42%, #000 66%); mask-image: linear-gradient(90deg, transparent 6%, rgba(0,0,0,0.3) 42%, #000 66%); }
 .top-pe .ab-wrap { position: relative; }
 .top-pe .top-art { left: auto; right: -2%; width: 54%; }
+@media (min-width: 1024px) {
+  .top-pe .top-art { right: 1.5%; width: 51%; }
+}
 .page-top .top-pe a.ab-button:hover { background: #ffd066; }
 
 .top-ir { --ab-navy: #140b05; --ab-cream: #f8f0de; --ab-blue: #d8b46a; --ab-link: #ecca86; --ab-display: 'Shippori Mincho B1', 'Hiragino Mincho ProN', serif; background: linear-gradient(rgba(20,11,5,0.3), rgba(20,11,5,0.3)), url('/images/i-revolve-therefore-i-am/web/maze-pc.webp') center / cover; }
