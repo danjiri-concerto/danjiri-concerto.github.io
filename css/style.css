@@ -1740,6 +1740,8 @@ body.page-ab h3 { font-size: clamp(1.15rem, 2.2vw, 1.4rem); line-height: 1.45; }
 .ab-wrap a:focus-visible { outline: 2px solid var(--ab-cream); outline-offset: 3px; }
 .ab-wrap img { display: block; height: auto; }
 .ab-measure, .ab-lead p { max-width: 42em; }
+/* 見出しの下の1文だけの説明は、幅の制限で折らない */
+.ab-measure.is-wide { max-width: none; }
 
 /* ヒーロー: 左に題字、右に箱 */
 #hero-ab { background: linear-gradient(90deg, rgba(6,10,24,0.82) 0%, rgba(6,10,24,0.35) 60%, rgba(6,10,24,0.2) 100%), linear-gradient(180deg, transparent 78%, var(--ab-navy) 100%), url('/images/minimum-journey/abyss-blur/bg-pc.webp') center / cover; }
@@ -2020,6 +2022,15 @@ p.cd-lead, .ab-wrap p.cd-lead { font-family: var(--ab-display); font-weight: 800
 .cd-table .ab-output span { color: var(--k); }
 .cd-table .ab-output b { font-size: 2rem; }
 
+/* 最後の行に1語だけ残さない */
+:where(p, li, dt, dd, td, figcaption, button) { text-wrap: pretty; }
+:where(h1, h2, h3, h4) { text-wrap: balance; }
+
+/* 日本語を言葉の途中で折らない。折ってよい所の <wbr> は /line-break.js が入れる */
+.is-phrased { word-break: keep-all; overflow-wrap: anywhere; }
+/* 英語のページの中の日本語の名前（星図院連邦 など）も、途中で折らない */
+html[lang="en"] body { word-break: keep-all; }
+
 /* 2 箱 */
 .cd-boxes { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; margin: 32px 0 28px; }
 .cd-box > img { width: min(100%, 330px); margin: 0 auto; }
@@ -2111,7 +2122,6 @@ body.page-pe h2, body.page-pe h3 { font-weight: 900; }
 html[lang='en'] body.page-pe h2, html[lang='en'] body.page-pe h3 { font-weight: 700; }
 html[lang='ja'] .page-pe :is(h2, h3, .ab-catch) { word-break: keep-all; overflow-wrap: anywhere; }
 .page-pe .ab-wrap a.ab-button:hover { background: #ffd066; }
-.ab-wrap:is(.page-pe *, .page-ir *, .page-top *) p { text-wrap: pretty; }
 
 /* 札（圏外・つながる） */
 .pe-signal {
@@ -2293,7 +2303,7 @@ body.page-ab .pe-buy h3 { margin-top: 36px; }
   .pe-tile { padding: 12px 3px 8px; border-radius: 6px; aspect-ratio: 5 / 8.4; }
   .pe-tile b { font-size: 1rem; }
   .pe-tile img { height: 32px; }
-  .pe-tile span { font-size: 0.68rem; }
+  .pe-tile span { font-size: clamp(0.58rem, 2.65vw, 0.68rem); }
   .ab-wrap .pe-state { font-size: 0.7rem; }
   .pe-videos { grid-template-columns: 1fr; }
   .pe-videos iframe.is-tall { width: 62%; margin: 0 auto; }
@@ -2303,7 +2313,7 @@ body.page-ab .pe-buy h3 { margin-top: 36px; }
   body.page-pe #cards { padding: 300px 0 56px; }
   .pe-leo { grid-template-columns: 1fr; }
   .page-pe .pe-compare :is(th, td) { padding: 10px 12px 10px 0; font-size: 0.88rem; }
-  .page-pe .pe-compare tbody th { min-width: 5.5em; }
+  .page-pe .pe-compare tbody th { min-width: 6.2em; }
   .pe-kit { grid-template-columns: 1fr 1fr; gap: 28px 20px; }
   .pe-kit li { grid-template-rows: 92px auto; }
   .pe-kit img { max-height: 80px; }
