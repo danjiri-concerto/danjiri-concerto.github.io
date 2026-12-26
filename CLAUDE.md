@@ -113,6 +113,7 @@ PROJECT EDGEWORTH・我廻る（`#bga` の下）と、MINIMUM JOURNEY 第二版�
 - **英語ページ `/ryusho-dabi/index-en.html` は、心得書の奥付の「English homepage」と次第書 p.2 の QR に刷ってある**ので、場所を変えない・転送しない。日本語ページは奥付の「ホームページ」の QR。
 - 絵は `images/ryusho-dabi/web/`。`scripts/ryusho_assets.py`（手元だけ）が drake-testplay の絵（git の管理外の `images/`・`output/` も）から縮めて写す: 題字の印・舞台の景色 14・絵図・物語の拓本 4・札・結界 12・神使 15・冊子の表紙・トークン、箱の後ろに札を扇に開いた `box-fan.webp`（トップの帯と先頭）。印刷に使えないように小さくしてある（札 240 px・神使 320 px）。箱は `scripts/render_boxes.py rd`（入稿データ `output/nyuko/src/box/box.tif` を ICC で sRGB にして、蓋の天面と側面を切る）。
 - 十三の舞台・結界・神使の一覧の HTML は、`python3 scripts/ryusho_assets.py html` が drake-testplay の `docs/stories.md`・`rules/en/stories.md` から `scripts/ryusho_parts_<ja|en>.html` に書くので、物語や名前が変わったら作り直して貼り替える。
+- リンクを貼ったときの絵（og:image。2026-12-26）: 日本語 = `images/ryusho-dabi/web/ogp-1.jpg`（drake-testplay の広報の絵 A「箱と札の扇」の `output/promo/A_box_fan_og_1200x630.png`）、英語 = `ogp-en-1.jpg`（同じ組み方で字を英語にした物。`scripts/ryusho_assets.py og` が Optima で描く。英語の YouTube のサムネイルは「TRAILER」と入っているので使わない）。絵を替えるときは、SNS の読み置きを避けるため、名前の番号を上げて日英の og:image を直す。
 - 題字の印は、黒い「翔」が夜の地に沈むので、和紙の題簽（`.rd-title`）に捺す。
 - 振り仮名は `<ruby>`。`line-break.js` は `ruby` の中に `<wbr>` を入れない。
 
