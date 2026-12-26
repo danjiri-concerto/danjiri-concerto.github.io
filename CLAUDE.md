@@ -114,6 +114,9 @@ PROJECT EDGEWORTH・我廻る（`#bga` の下）と、MINIMUM JOURNEY 第二版�
 - 絵は `images/ryusho-dabi/web/`。`scripts/ryusho_assets.py`（手元だけ）が drake-testplay の絵（git の管理外の `images/`・`output/` も）から縮めて写す: 題字の印・舞台の景色 14・絵図・物語の拓本 4・札・結界 12・神使 15・冊子の表紙・トークン、箱の後ろに札を扇に開いた `box-fan.webp`（トップの帯と先頭）。印刷に使えないように小さくしてある（札 240 px・神使 320 px）。箱は `scripts/render_boxes.py rd`（入稿データ `output/nyuko/src/box/box.tif` を ICC で sRGB にして、蓋の天面と側面を切る）。
 - 十三の舞台・結界・神使の一覧の HTML は、`python3 scripts/ryusho_assets.py html` が drake-testplay の `docs/stories.md`・`rules/en/stories.md` から `scripts/ryusho_parts_<ja|en>.html` に書くので、物語や名前が変わったら作り直して貼り替える。
 - リンクを貼ったときの絵（og:image。2026-12-26）: 日本語 = `images/ryusho-dabi/web/ogp-1.jpg`（drake-testplay の広報の絵 A「箱と札の扇」の `output/promo/A_box_fan_og_1200x630.png`）、英語 = `ogp-en-1.jpg`（同じ組み方で字を英語にした物。`scripts/ryusho_assets.py og` が Optima で描く。英語の YouTube のサムネイルは「TRAILER」と入っているので使わない）。絵を替えるときは、SNS の読み置きを避けるため、名前の番号を上げて日英の og:image を直す。
+- 神の還り方の 6 つ（`#rule` の `.rd-kaeri`）には、心得書・祀り手の頁と同じ丸い紋の印（`web/kaeri-<zuiun|amakake|kangyo|gyokan|hankan|fukan>.svg`。drake-testplay の `tools/kaeri_icons.py` を `scripts/ryusho_assets.py kaeri` が SVG に書き出す）。条件の文は drake-testplay の `kaeri_icons.KAERI_TEXT` に合わせる（瑞雲 = 余った御札が段に書かれた数**以上**、天翔 = 瑞雲の数の半分以上）。
+- 結界の一覧（`.rd-boards`）の段の名前の下に、その段の仕掛けを絵と名前の札（`.rd-mech`）で出す。仕掛けは祀り手の頁の `../drake/build/site.json` の `dans[].items`、絵は `web/mech-<key>.webp`（トークンと札の絵。対応は `scripts/ryusho_assets.py` の `MECH`）。仕掛けのない段は「仕掛けなし」。
+- 丸いトークンの絵は透明の地なので、四角い `box-shadow` を付けない（`.is-token` = 形どおりの `drop-shadow`）。冊子の表紙は、入稿の見本の灰色の地が入らないように切る。
 - 題字の印は、黒い「翔」が夜の地に沈むので、和紙の題簽（`.rd-title`）に捺す。
 - 振り仮名は `<ruby>`。`line-break.js` は `ruby` の中に `<wbr>` を入れない。
 
