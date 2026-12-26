@@ -1,8 +1,10 @@
 // device-detection.js
 
+var MOBILE_UA = /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);
+var navIsMobile = null;   // いま読み込んであるナビ（true = スマホ用）
+
 function isMobileDevice() {
-    return window.innerWidth <= 768 ||
-        /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);
+    return window.innerWidth <= 768 || MOBILE_UA;
 }
 
 // グローバル関数: navbar-mobile.html の onclick="toggleHamburger()" から直接呼ばれる
@@ -41,12 +43,14 @@ function updateLangSwitch() {
 
 function loadDeviceSpecificNavbar() {
     var isMobile = isMobileDevice();
+    navIsMobile = isMobile;
     var suffix = isEnglishPage() ? "-en" : "";
     var headerFile = isMobile ? "/navbar-mobile" + suffix + ".html" : "/navbar-desktop" + suffix + ".html";
 
     fetch(headerFile)
         .then(function(response) { return response.text(); })
         .then(function(data) {
+            if (isMobile !== navIsMobile) return;   // 読み込むあいだに幅が変わって、別のナビを読み込み直している
             document.getElementById("navbar-placeholder").innerHTML = data;
             updateLangSwitch();
             if (isMobile) {
@@ -85,4 +89,12 @@ function initDesktopDropdown() {
 
 document.addEventListener("DOMContentLoaded", function() {
     loadDeviceSpecificNavbar();
+    // PC でウィンドウの幅を変えて 768px をまたいだら、PC 用とスマホ用のナビを読み込み直す（スマホの端末は、いつもスマホ用のまま）
+    if (MOBILE_UA || !window.matchMedia) return;
+    var query = window.matchMedia("(max-width: 768px)");
+    var onChange = function() {
+        if (isMobileDevice() !== navIsMobile) loadDeviceSpecificNavbar();
+    };
+    if (query.addEventListener) query.addEventListener("change", onChange);
+    else query.addListener(onChange);
 });
