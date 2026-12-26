@@ -21,7 +21,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Noto+Sans+JP:wght@300;400;500;700&display=swap">
-    <link rel="stylesheet" href="/css/style.css?v=b634f29a">
+    <link rel="stylesheet" href="/css/style.css?v=da1ca05a">
     <link rel="icon" href="/images/logos/favicon-192.png" type="image/png">
     <link rel="apple-touch-icon" href="/images/logos/apple-touch-icon.png">
     <link rel="alternate" hreflang="ja" href="/ryusho-dabi/index.html">
@@ -146,12 +146,24 @@
     <section id="rule">
         <div class="ab-wrap">
             <h2>On your turn, do one of four things.</h2>
-            <p class="ab-measure">Take turns clockwise. You cannot pass.</p>
+            <p class="ab-measure">Take turns clockwise, doing one of these four things on each turn. You cannot pass. Keep going until every god’s head is joined to its tail.</p>
             <ol class="rd-acts">
-                <li><span class="rd-tag" lang="ja">い</span><div><h3>Lay a shard</h3><p>Choose a shard from your hand and lay it at the end of a line that reaches out from a head or a tail. The face-down shard that was there goes into your hand, still face down.</p></div></li>
-                <li><span class="rd-tag" lang="ja">ろ</span><div><h3>Entrust or swap</h3><p>Pay one talisman. Look at a face-down shard yourself and trade it for a shard in another keeper’s hand (entrust), or trade it unseen for a shard in your own hand (swap).</p></div></li>
-                <li><span class="rd-tag" lang="ja">は</span><div><h3>Call on a messenger</h3><p>Use the power of one of the three messengers on the table. Each can be called on once.</p></div></li>
-                <li><span class="rd-tag" lang="ja">に</span><div><h3>Use a thunderstone</h3><p>From Stage 5, The Thunder God’s Door, thunder can clear the way.</p></div></li>
+                <li>
+                    <div class="rd-act-fig" role="img" aria-label="Lay a shard from your hand face up, at the end of the line from a head"><figure><img src="/images/ryusho-dabi/web/card-back-di.webp" alt="" width="240" height="240" loading="lazy"><figcaption>From your hand (back only)</figcaption></figure><span class="rd-arrow" aria-hidden="true">→</span><figure><span class="rd-pair"><img src="/images/ryusho-dabi/web/card-head.webp" alt="" width="240" height="240" loading="lazy" style="--r: -90deg"><img class="is-new" src="/images/ryusho-dabi/web/card-a-di5.webp" alt="" width="240" height="240" loading="lazy" style="--r: -90deg"></span><figcaption>Face up, next to the head</figcaption></figure></div>
+                    <div class="rd-act-text"><span class="rd-tag" lang="ja">い</span><div><h3>Lay a shard</h3><p>Choose a shard from your hand, turn it face up, and lay it on the flagstone at the end of a line that reaches out from a head or a tail. You can only see the backs of your own shards, so judge which one to play from how the others have entrusted shards and laid them. The face-down shard that was on that flagstone joins your hand, still face down.</p></div></div>
+                </li>
+                <li>
+                    <div class="rd-act-fig" role="img" aria-label="Pay a talisman, look at a face-down shard yourself, and trade it for a shard in another hand"><figure><img class="is-tag" src="/images/ryusho-dabi/web/token-hint.webp" alt="" width="101" height="300" loading="lazy"><figcaption>1 talisman</figcaption></figure><span class="rd-arrow" aria-hidden="true">+</span><figure><img src="/images/ryusho-dabi/web/card-back-sc.webp" alt="" width="240" height="240" loading="lazy"><figcaption>Face-down shard (only you look)</figcaption></figure><span class="rd-arrow" aria-hidden="true">⇄</span><figure><img src="/images/ryusho-dabi/web/card-a-sc2.webp" alt="" width="240" height="240" loading="lazy"><figcaption>A shard in another hand</figcaption></figure></div>
+                    <div class="rd-act-text"><span class="rd-tag" lang="ja">ろ</span><div><h3>Entrust or swap (1 talisman)</h3><p>Look at a face-down shard in the sanctum or the vault yourself, and trade it, still face down, for a shard in another keeper’s hand (entrust). Passing the right shard is also how you tell them what to lay. Or trade it for a shard in your own hand without either of you looking (swap).</p></div></div>
+                </li>
+                <li>
+                    <div class="rd-act-fig" role="img" aria-label="Call on one of the three messengers on the table, then turn it face down"><figure class="rd-trio"><img src="/images/ryusho-dabi/web/helper-number.webp" alt="" width="320" height="320" loading="lazy"><img src="/images/ryusho-dabi/web/helper-mapper.webp" alt="" width="320" height="320" loading="lazy"><img class="is-used" src="/images/ryusho-dabi/web/helper-back.webp" alt="" width="320" height="320" loading="lazy"><figcaption>Three on the table. Turn it over once used</figcaption></figure></div>
+                    <div class="rd-act-text"><span class="rd-tag" lang="ja">は</span><div><h3>Call on a messenger</h3><p>Choose one of the three messengers on the table and use its power. Each messenger does something different, such as pointing out shards in another keeper’s hand or letting everyone look at a face-down shard. Each can be called on once, then turned face down. No talisman is needed.</p></div></div>
+                </li>
+                <li>
+                    <div class="rd-act-fig" role="img" aria-label="Use a thunderstone to clear a boulder out of the sanctum"><figure><img class="is-token" src="/images/ryusho-dabi/web/token-blast-egg.webp" alt="" width="160" height="161" loading="lazy"><figcaption>Thunderstone</figcaption></figure><span class="rd-arrow" aria-hidden="true">→</span><figure class="rd-out"><img class="is-token" src="/images/ryusho-dabi/web/mech-rock.webp" alt="" width="96" height="97" loading="lazy"><figcaption>A boulder or shard leaves the sanctum</figcaption></figure></div>
+                    <div class="rd-act-text"><span class="rd-tag" lang="ja">に</span><div><h3>Use a thunderstone</h3><p>This action joins at Stage 5, The Thunder God’s Door. When a god whose body passes a thunderstone returns, you can use that stone to clear one boulder or face-up shard out of the sanctum.</p></div></div>
+                </li>
             </ol>
             <h3 class="rd-sub">How the gods return</h3>
             <p class="ab-measure">When every god has returned, count the blemishes. With none, you clear the mission and move on. The more talismans you have left, the brighter the return.</p>

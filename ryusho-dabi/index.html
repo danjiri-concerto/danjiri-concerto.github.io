@@ -21,7 +21,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Yuji+Syuku&family=Noto+Sans+JP:wght@300;400;500;700&display=swap">
-    <link rel="stylesheet" href="/css/style.css?v=b634f29a">
+    <link rel="stylesheet" href="/css/style.css?v=da1ca05a">
     <link rel="icon" href="/images/logos/favicon-192.png" type="image/png">
     <link rel="apple-touch-icon" href="/images/logos/apple-touch-icon.png">
     <link rel="alternate" hreflang="ja" href="/ryusho-dabi/index.html">
@@ -145,12 +145,24 @@
     <section id="rule">
         <div class="ab-wrap">
             <h2>手番には、四つのうち一つ。</h2>
-            <p class="ab-measure">一人ずつ時計回りに手番を行います。パスはありません。</p>
+            <p class="ab-measure">一人ずつ時計回りに、次の四つから一つを行います。パスはありません。これを繰り返して、すべての柱の御頭と御尾を繋ぎます。</p>
             <ol class="rd-acts">
-                <li><span class="rd-tag">い</span><div><h3>欠片を据える</h3><p>懐から1枚選び、御頭か御尾から繋がっている所の先に据えます。そこに伏せてあった欠片は、伏せたまま自分の懐へ。</p></div></li>
-                <li><span class="rd-tag">ろ</span><div><h3>託す・替える</h3><p>御札を1つ払い、伏せた欠片を自分だけ見て仲間の懐の1枚と取り替える（託す）か、自分の懐の1枚と見ずに取り替えます（替える）。</p></div></li>
-                <li><span class="rd-tag">は</span><div><h3>神使を頼る</h3><p>場に並んだ3体の神使のどれかの力を借ります。1体につき1回きり。</p></div></li>
-                <li><span class="rd-tag">に</span><div><h3>神鳴石を使う</h3><p>五の舞台「鳴神の岩戸」から加わる、神鳴りで行く手を開く石です。</p></div></li>
+                <li>
+                    <div class="rd-act-fig" role="img" aria-label="懐の1枚を、御頭から繋がった先の敷石に、表にして据える"><figure><img src="/images/ryusho-dabi/web/card-back-di.webp" alt="" width="240" height="240" loading="lazy"><figcaption>懐の1枚（自分には裏）</figcaption></figure><span class="rd-arrow" aria-hidden="true">→</span><figure><span class="rd-pair"><img src="/images/ryusho-dabi/web/card-head.webp" alt="" width="240" height="240" loading="lazy" style="--r: -90deg"><img class="is-new" src="/images/ryusho-dabi/web/card-a-di5.webp" alt="" width="240" height="240" loading="lazy" style="--r: -90deg"></span><figcaption>表にして、御頭の先へ</figcaption></figure></div>
+                    <div class="rd-act-text"><span class="rd-tag" lang="ja">い</span><div><h3>欠片を据える</h3><p>懐から1枚を選び、表にして、御頭か御尾から繋がった所の先の敷石に据えます。自分の懐は裏しか見えないので、どの欠片を出すかは、仲間の託し方や据え方から見当をつけます。据えた敷石に伏せてあった欠片は、伏せたまま自分の懐に加わります。</p></div></div>
+                </li>
+                <li>
+                    <div class="rd-act-fig" role="img" aria-label="御札を1つ払い、伏せた欠片を自分だけ見て、仲間の懐の1枚と取り替える"><figure><img class="is-tag" src="/images/ryusho-dabi/web/token-hint.webp" alt="" width="101" height="300" loading="lazy"><figcaption>御札 1つ</figcaption></figure><span class="rd-arrow" aria-hidden="true">+</span><figure><img src="/images/ryusho-dabi/web/card-back-sc.webp" alt="" width="240" height="240" loading="lazy"><figcaption>伏せた欠片（自分だけ見る）</figcaption></figure><span class="rd-arrow" aria-hidden="true">⇄</span><figure><img src="/images/ryusho-dabi/web/card-a-sc2.webp" alt="" width="240" height="240" loading="lazy"><figcaption>仲間の懐の1枚</figcaption></figure></div>
+                    <div class="rd-act-text"><span class="rd-tag" lang="ja">ろ</span><div><h3>託す・替える（御札 1つ）</h3><p>結界か神庫の伏せた欠片を1枚、自分だけ見て、仲間の懐の1枚と、伏せたまま取り替えます（託す）。良い欠片を渡すことが、何を据えればよいかを伝える手段にもなります。自分の懐の1枚と、どちらも見ずに取り替えることもできます（替える）。</p></div></div>
+                </li>
+                <li>
+                    <div class="rd-act-fig" role="img" aria-label="場に並んだ3体の神使のうち1体の力を借り、頼ったら裏返す"><figure class="rd-trio"><img src="/images/ryusho-dabi/web/helper-number.webp" alt="" width="320" height="320" loading="lazy"><img src="/images/ryusho-dabi/web/helper-mapper.webp" alt="" width="320" height="320" loading="lazy"><img class="is-used" src="/images/ryusho-dabi/web/helper-back.webp" alt="" width="320" height="320" loading="lazy"><figcaption>場の3体。頼ったら裏返す</figcaption></figure></div>
+                    <div class="rd-act-text"><span class="rd-tag" lang="ja">は</span><div><h3>神使を頼る</h3><p>場に並んだ3体の神使から1体を選び、その力を借ります。仲間の懐の欠片を指し示したり、伏せた欠片を全員で見たりと、神使ごとに力が違います。1体につき1回きりで、頼ったら裏返します。御札は要りません。</p></div></div>
+                </li>
+                <li>
+                    <div class="rd-act-fig" role="img" aria-label="神鳴石を使い、行く手を塞ぐ岩を結界の外へ退ける"><figure><img class="is-token" src="/images/ryusho-dabi/web/token-blast-egg.webp" alt="" width="160" height="161" loading="lazy"><figcaption>神鳴石</figcaption></figure><span class="rd-arrow" aria-hidden="true">→</span><figure class="rd-out"><img class="is-token" src="/images/ryusho-dabi/web/mech-rock.webp" alt="" width="96" height="97" loading="lazy"><figcaption>岩や欠片を結界の外へ</figcaption></figure></div>
+                    <div class="rd-act-text"><span class="rd-tag" lang="ja">に</span><div><h3>神鳴石を使う</h3><p>五の舞台「鳴神の岩戸」から加わる行動です。神鳴石を通った柱が天へ還ると、その石で、行く手を塞ぐ岩や表向きの欠片を1つ、結界の外へ退けられます。</p></div></div>
+                </li>
             </ol>
             <h3 class="rd-sub">神の還り方</h3>
             <p class="ab-measure">すべての柱が還ったら、穢れを数えます。穢れがなければ、その段を果たして次の段へ。御札を余らせるほど、晴れやかに還ります。</p>

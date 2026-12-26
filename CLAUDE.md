@@ -107,7 +107,7 @@ PROJECT EDGEWORTH・我廻る（`#bga` の下）と、MINIMUM JOURNEY 第二版�
 
 `/ryusho-dabi/index.html`・`index-en.html`（`body.page-ab.page-rd`。部品は `.ab-*`、足した分は `.rd-*`、動きは `ryusho-dabi/page.js`）。買う前の人向けの紹介で、遊ぶ人に向けた物（段のページ・覚え書き・問いと答えなど）は専用サイトに置き、ここからはボタンで送る。
 
-- 節の順: 先頭（題字の印・キャッチ・箱と札の扇）→ `#about`（紹介と PV）→ `#story`（和紙。心得書の序と同じ 4 つの場面の拓本の絵と物語）→ `#ryu`（繋ぐ。御頭から御尾までの列が、見えたときに順に灯る）→ `#sassuru`（察し合う。懐を自分の側と仲間の側から）→ `#rule`（手番の木札 い・ろ・は・に と神の還り方）→ `#kekkai`（段のはじめの結界 12 と、臥龍岳の絵図。番号を押すと舞台の景色と物語）→ `#shinshi`（神使 15）→ `#contents`（和紙）→ `#players`（専用サイト・試しに祀る）→ `#reservation`（予約の案内とクレジット）。
+- 節の順: 先頭（題字の印・キャッチ・箱と札の扇）→ `#about`（紹介と PV）→ `#story`（和紙。心得書の序と同じ 4 つの場面の拓本の絵と物語）→ `#ryu`（繋ぐ。御頭から御尾までの列が、見えたときに順に灯る）→ `#sassuru`（察し合う。懐を自分の側と仲間の側から）→ `#rule`（手番の 4 つ。木札 い・ろ・は・に に、札とトークンの絵で何をするかの図を添える。このページだけ見た人にも、手番でできることが分かるように。と神の還り方）→ `#kekkai`（段のはじめの結界 12 と、臥龍岳の絵図。番号を押すと舞台の景色と物語）→ `#shinshi`（神使 15）→ `#contents`（和紙）→ `#players`（専用サイト・試しに祀る）→ `#reservation`（予約の案内とクレジット）。
 - **文の元は drake-testplay**（`../drake-testplay`）。キャッチ・柱の文 = `docs/promo.md` の「アピールポイント」（「砕けた龍を、天へ還せ！」「しゃべらずに、通じ合う。」「段ごとに変わる、65の結界。」「ばらばらの石が、一柱の龍になる。」、英語は "Send the shattered dragon home."）、遊びの情報 = `docs/product-plan.md`（人数 1〜5 人・時間 10〜30 分・複雑度 2.0）、物語 = `tools/worldview_terms.py` の `STORY`（英語 = `rules/en/rulebook.md` の The Story）、言葉 = 向こうの `docs/worldview.md` と `../drake/docs/english-terms.md`。**価格・発売日・予約の開始日は、決まるまで書かない**（予約の節は「決まりしだいお知らせ」）。段の答えの盤面は見せない（結界は段のはじめの絵だけ）。
 - PV（2026-12-26 公開。74 秒・声なし）: 日本語ページ = `https://youtu.be/nLBWixxvjss`、英語ページ = 英語版の `https://youtu.be/RTIL0NFNWIE`。記録は `../drake-testplay/docs/pv-youtube.md`。BGM のクレジットは動画と概要欄にある。
 - **英語ページ `/ryusho-dabi/index-en.html` は、心得書の奥付の「English homepage」と次第書 p.2 の QR に刷ってある**ので、場所を変えない・転送しない。日本語ページは奥付の「ホームページ」の QR。
@@ -226,7 +226,7 @@ PROJECT EDGEWORTH・我廻る（`#bga` の下）と、MINIMUM JOURNEY 第二版�
 ```
 
 ナビゲーションバーは `device-detection.js` が UA と画面幅 (≤768px) を判定し、  
-`navbar-desktop.html` または `navbar-mobile.html` を読み込みます。  
+`navbar-desktop.html` または `navbar-mobile.html` を読み込みます。PC でウィンドウの幅を変えて 768px をまたいだら、読み込み直します（スマホの端末は、いつもスマホ用）。  
 `<html lang="en">` のページでは `-en` 付きのナビゲーションバーを読み込みます。
 
 ---

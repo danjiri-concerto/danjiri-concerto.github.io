@@ -2645,9 +2645,27 @@ html[lang='en'] .ab-wrap .rd-thoughts p { font-family: var(--font); font-style: 
 .rd-hands figcaption b { display: block; font-family: var(--ab-display); font-weight: 400; font-size: 1.3rem; color: var(--ab-cream); }
 
 /* 手番: 心得書の木札 い・ろ・は・に */
-.rd-acts { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 28px 48px; margin: 34px 0 0; padding: 0; }
-.rd-acts li { display: flex; gap: 18px; align-items: flex-start; margin: 0; }
+.rd-acts { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 22px 24px; margin: 34px 0 0; padding: 0; }
+.rd-acts li { display: grid; grid-template-rows: auto 1fr; gap: 18px; margin: 0; padding: 18px 20px 22px; border: 1px solid var(--ab-line); border-radius: 10px; background: rgba(255,255,255,0.03); }
+.rd-act-text { display: flex; gap: 16px; align-items: flex-start; }
 .rd-acts p { margin-top: 6px; }
+/* 手番の図: 札とトークンの絵を並べる（字は HTML） */
+.rd-act-fig { display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 176px; padding: 16px 10px 12px; border-radius: 8px; background: rgba(0,0,0,0.28); }
+.rd-act-fig figure { display: grid; justify-items: center; align-content: end; gap: 8px; margin: 0; }
+.rd-act-fig figcaption { max-width: 10em; font-size: 0.78rem; line-height: 1.45; text-align: center; color: rgba(243,236,224,0.72); }
+.ab-wrap .rd-act-fig img { width: 86px; height: 86px; border-radius: 5%; box-shadow: 0 4px 10px rgba(0,0,0,0.5); }
+.ab-wrap .rd-act-fig img.is-tag { width: auto; height: 96px; border-radius: 0; box-shadow: none; filter: drop-shadow(0 3px 5px rgba(0,0,0,0.5)); }
+.ab-wrap .rd-act-fig img.is-token { width: 70px; height: 70px; border-radius: 0; box-shadow: none; filter: drop-shadow(0 3px 5px rgba(0,0,0,0.5)); }
+.rd-pair { display: flex; }
+.ab-wrap .rd-pair img { border-radius: 0; rotate: var(--r, 0deg); }
+.ab-wrap .rd-act-fig img.is-new { outline: 2px solid var(--rd-shu); outline-offset: -2px; box-shadow: 0 0 14px rgba(255,110,80,0.55); }
+.rd-trio { grid-template-columns: repeat(3, auto); column-gap: 8px; }
+.rd-trio figcaption { grid-column: 1 / -1; max-width: none; }
+.ab-wrap .rd-trio img { width: 100px; height: 100px; }
+.ab-wrap .rd-trio img.is-used { rotate: 8deg; opacity: 0.85; }
+.rd-out { position: relative; }
+.rd-out::before { content: ''; position: absolute; top: 2px; left: 50%; width: 92px; height: 74px; translate: -50% 0; border: 1.5px dashed rgba(243,236,224,0.35); border-radius: 6px; }
+.rd-arrow { flex: none; align-self: center; margin-bottom: 1.6em; font-family: var(--ab-display); font-size: 1.6rem; line-height: 1; color: var(--ab-link); }
 .rd-tag { flex: none; display: grid; place-items: center; width: 2.7rem; height: 3.5rem; padding-top: 0.7rem; box-sizing: border-box; clip-path: polygon(24% 0, 76% 0, 100% 16%, 100% 100%, 0 100%, 0 16%); background: radial-gradient(circle at 50% 0.72rem, var(--ab-navy) 0.2rem, transparent 0.24rem), linear-gradient(172deg, #dcbf8f, #a47b4d); color: #2b1c0e; font-family: 'Hiragino Mincho ProN', 'Yu Mincho', serif; font-weight: 700; font-size: 1.4rem; line-height: 1; }
 .rd-kaeri { list-style: none; display: grid; grid-template-columns: repeat(6, 1fr); gap: 10px; margin: 22px 0 0; padding: 0; }
 .rd-kaeri li { display: grid; align-content: start; gap: 4px; margin: 0; padding: 12px 14px; border: 1px solid var(--ab-line); border-radius: 6px; background: rgba(255,255,255,0.03); }
@@ -2739,7 +2757,18 @@ body.page-ab .rd-players h3 { margin-top: 36px; }
   .rd-hands { gap: 16px; }
   .rd-hands figcaption { font-size: 0.82rem; }
   .rd-hands figcaption b { font-size: 1.1rem; }
-  .rd-acts { grid-template-columns: 1fr; gap: 22px; }
+  .rd-acts { grid-template-columns: 1fr; gap: 16px; }
+  .rd-acts li { padding: 14px 14px 18px; }
+  .rd-act-text { display: grid; grid-template-columns: auto 1fr; align-items: center; gap: 4px 12px; }
+  .rd-act-text > div { display: contents; }
+  .rd-act-text p { grid-column: 1 / -1; margin-top: 8px; }
+  .rd-act-text .rd-tag { width: 2.3rem; height: 3rem; padding-top: 0.6rem; font-size: 1.2rem; background: radial-gradient(circle at 50% 0.6rem, var(--ab-navy) 0.17rem, transparent 0.21rem), linear-gradient(172deg, #dcbf8f, #a47b4d); }
+  .rd-act-fig { gap: 6px; min-height: 130px; padding: 12px 6px 10px; }
+  .ab-wrap .rd-act-fig img { width: 56px; height: 56px; }
+  .ab-wrap .rd-act-fig img.is-tag { height: 64px; }
+  .ab-wrap .rd-trio img { width: 66px; height: 66px; }
+  .rd-act-fig figcaption { font-size: 0.68rem; }
+  .rd-arrow { font-size: 1.3rem; }
   .rd-kaeri { grid-template-columns: repeat(3, 1fr); gap: 8px; }
   .rd-kaeri li { padding: 10px; }
   .ab-wrap .rd-kaeri img { width: 46px; height: 46px; }
