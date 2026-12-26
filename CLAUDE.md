@@ -295,7 +295,7 @@ V=$(md5 -q css/style.css | cut -c1-8); git ls-files '*.html' | xargs sed -i '' -
    `images/<game-slug>/` に WebP 形式で用意し、`css/style.css` に `#hero-<game-slug>` セクションを追記
 
 3. **ナビゲーションバーに追加**  
-   `navbar-desktop.html`・`navbar-mobile.html` と、その `-en` 版のゲームリストに `<li>` を追加
+   `navbar-desktop.html`・`navbar-mobile.html` と、その `-en` 版のゲームリストに `<li>` を追加（新しいゲームを上に。いまは 龍翔蛇尾 → MINIMUM JOURNEY → PROJECT EDGEWORTH → 我廻る）
 
 4. **トップページに追加**  
    `index.html` と `index-en.html` の `#games` に `.top-game` の帯を、先頭の `.top-shelf` に箱を追加（帯は新しいものを上、棚は左）。箱の絵は `scripts/render_boxes.py` で、ほかの箱と同じ向きに描く
