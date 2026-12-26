@@ -61,6 +61,15 @@ URL: `https://danjiri-concerto.github.io/`
 - **紹介ページ `/project-edgeworth/` は、説明書 p.28 の「FAQ」の QR に刷ってあるので、場所を変えない・転送しない。** 説明書から来た人がすぐ FAQ に行けるように、先頭に「遊ぶ人へ（FAQ・エラッタ）」のボタンを置く。
 - `images/project-edgeworth/` のカードの絵は、専用サイトの `tools/art.py` が写して使うので、このサイトで使わなくなっても、消す前に向こうを確かめる。
 
+### 我廻る、故に我あり の専用サイト（2026-12-26 に FAQ を移した）
+
+遊ぶ人に向けた物は、専用サイト `https://i-revolve-therefore-i-am.pages.dev/`（リポジトリ `../i-revolve-threfore-i-am-homepage`）にある。分け方は PROJECT EDGEWORTH と同じで、同じ内容を両方に書かない。いまは日本語だけ。
+
+- **FAQ とエラッタの元データは、専用サイトのリポジトリにある**（`data/faq.csv`・`content/errata.toml`）。このサイトでは直さない。
+- **`/i-revolve-therefore-i-am/data/card.csv` は、このサイトに残す。** 全カードのデータの正本で、BGA 版（`../i-revolve-threfore-i-am-bga`）のビルドと専用サイトの `tools/art.py` が、この場所を読む。
+- `/i-revolve-therefore-i-am/faq.html` は、専用サイトの `/faq/` へ送る転送ページ（作りは `project-edgeworth/faq.html` と同じ）。貼られたリンクがあるので消さない。sitemap には載せない。送り先を変えるときは、canonical・noscript の refresh・本文のリンクの 3 か所を直す。
+- `images/i-revolve-therefore-i-am/web/` の絵は、専用サイトの `tools/art.py` が写して使うので、このサイトで使わなくなっても、消す前に向こうを確かめる。
+
 ### トップ・PROJECT EDGEWORTH・我廻る の作り（2026-12-24 に作り直し）
 
 3 つとも `body.page-ab`（MINIMUM JOURNEY の新版と同じ部品 `.ab-*`）に、ページごとのクラスを足した形。色と見出しの字は CSS 変数（`--ab-navy`・`--ab-cream`・`--ab-blue`＝ボタン・`--ab-link`・`--ab-display`）で替える。目次は置かない。
@@ -78,7 +87,7 @@ URL: `https://danjiri-concerto.github.io/`
 - PROJECT EDGEWORTH の `#replay` は、モジュラーボードの説明（「遊ぶたびに、盤面が変わる。」）。軌道の話にしない。8 枚の地域ボード（`web/map-<a〜h><f=表｜b=裏>.webp`）を、ボタンで並べ替えて裏返せる。A〜D と E〜H は列のずれ方が違うので、同じ段に混ぜない（回さない並べ方）。ボードの名前は、箱と説明書に合わせて「地域ボード」。
 - PROJECT EDGEWORTH の `#purchase` の「出展予定のイベント」（日英）: 名古屋ボードゲーム楽市（2027-04-10・名古屋国際会議場）とゲームマーケット2027春（2027-05-29・30・幕張メッセ）。終わったイベントや、受付の終わった予約の案内は残さず消す。
 - PROJECT EDGEWORTH のキャッチは「地球から、圏外をなくせ。」（英語は "Leave no place on Earth without a signal."）。トップの帯と紹介ページの先頭で同じ文を使う（2026-12-24。前の「現場の精度と実行力で、軌道の覇者となれ！」はキャッチとして弱いのでやめた）。
-- 我廻る の FAQ のページは作り直していない。`css/style.css` の `body.page-edgeworth`・`#hero-edgeworth`・`.pe-chip`・`.pe-faq-*` などは、専用サイトに移した前の FAQ・エラッタのページの部品なので、紹介ページでは使わない（札は `.pe-signal`）。
+- `css/style.css` の `body.page-edgeworth`・`#hero-edgeworth`・`.pe-chip`・`.pe-faq-*` などは、専用サイトに移した前の FAQ・エラッタのページの部品なので、紹介ページでは使わない（札は `.pe-signal`）。
 - `#cards`・`#story`・`#purchase` などの ID はほかのページにもあるので、CSS では必ず `.page-pe`・`.page-ir` を付けて書く。
 - 画像は `images/top/`・`images/project-edgeworth/web/`・`images/i-revolve-therefore-i-am/web/`。元の絵は `../project-edgeworth-movie`（盤・コマは `work/thumbs/art.py` で描く）と `../i-revolve-therefore-i-am-movie/materials/`。
 - 我廻るの想い出カードの見方（`.ir-card`・`.ir-call`）は、PC では引き出し線、スマホではカードの横に拡大付きで縦に並べる。字の位置を % で固定した図は、狭い幅で折り返すと重なるので、日英とも 320px まで確かめる。
@@ -153,7 +162,7 @@ PROJECT EDGEWORTH・我廻る（`#bga` の下）と、MINIMUM JOURNEY 第二版�
 ├── i-revolve-therefore-i-am/
 │   ├── index.html                 # 我廻るゲームページ
 │   ├── index-en.html              # 英語版
-│   └── faq.html                   # 我廻る FAQ（日本語のみ）
+│   └── faq.html                   # 専用サイトへの転送（「我廻る、故に我あり の専用サイト」）
 │
 ├── project-edgeworth/
 │   ├── index.html / index-en.html
@@ -252,7 +261,7 @@ V=$(md5 -q css/style.css | cut -c1-8); git ls-files '*.html' | xargs sed -i '' -
 |---|---|
 | `#hero-top` / `#hero-pe` / `#hero-ir` | トップページ・PROJECT EDGEWORTH・我廻る のヒーロー |
 | `#hero-mj` | MINIMUM JOURNEY ヒーロー |
-| `#hero-edgeworth` / `#hero-revolve` | EDGEWORTH・我廻る の FAQ などのヒーロー |
+| `#hero-edgeworth` / `#hero-revolve` | EDGEWORTH・我廻る のヒーロー（いまは `game.html` だけで使う） |
 | `#games` | トップページのゲーム一覧 |
 | `#about` / `#rule` / `#reservation` / `#error` / `#faq` | 各ゲームページ内セクション |
 
