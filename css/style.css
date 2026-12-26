@@ -1625,93 +1625,6 @@ body.page-mj .errata-group h4 {
 @media (max-width: 360px) { .site-lockup img { height: 38px; } } /* 旗と三本線が収まるように */
 
 /* =====================================================
-   龍翔蛇尾 ページテーマ (body.page-ryusho)
-   公開準備中（coming soon）。墨の夜に朱の灯り
-   ===================================================== */
-body.page-ryusho {
-  background-color: #0b0a09;
-  background-image:
-    radial-gradient(ellipse 60% 42% at 50% 36%, rgba(196, 58, 38, 0.16), transparent 70%),
-    linear-gradient(180deg, #15120f 0%, #0b0a09 55%, #060505 100%);
-  background-attachment: fixed;
-  color: rgba(243, 236, 224, 0.88);
-}
-#hero-ryusho.page-hero {
-  min-height: 82vh;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-.ryusho-title {
-  font-family: 'Noto Serif JP', 'Hiragino Mincho ProN', 'Yu Mincho', serif;
-  font-weight: 600;
-  font-size: clamp(3rem, 11vw, 5.6rem);
-  letter-spacing: 0.2em;
-  padding-left: 0.2em; /* 字間の分だけ右にずれるのを打ち消す */
-  color: #f3ece0;
-  margin-bottom: 8px;
-}
-.ryusho-reading {
-  font-size: clamp(0.8rem, 1.6vw, 0.95rem);
-  letter-spacing: 0.4em;
-  padding-left: 0.4em;
-  color: rgba(243, 236, 224, 0.55);
-  margin: 0 0 32px;
-}
-/* 英語ページの題名（龍翔蛇尾 DRAKE） */
-.ryusho-name-en {
-  font-family: Palatino, 'Palatino Linotype', 'Book Antiqua', Georgia, serif;
-  font-size: clamp(1.7rem, 4vw, 2.5rem);
-  line-height: 1.2;
-  letter-spacing: 0.4em;
-  padding-left: 0.4em;
-  color: #f3ece0;
-  margin: 8px 0 32px;
-}
-body.page-ryusho .hero-lore-divider {
-  width: 40px;
-  height: 2px;
-  background: #c43a26;
-}
-.ryusho-soon {
-  font-size: clamp(1rem, 2.4vw, 1.25rem);
-  font-weight: 300;
-  letter-spacing: 0.3em;
-  padding-left: 0.3em;
-  color: rgba(243, 236, 224, 0.8);
-  margin: 0;
-}
-/* 遊ぶ人向けのサイト（ryusho-dabi.pages.dev）への入口 */
-.ryusho-site-link {
-  display: inline-block;
-  margin-top: 44px;
-  padding: 12px 36px 12px calc(36px + 0.2em);
-  border: 1px solid rgba(196, 58, 38, 0.85);
-  border-radius: 2px;
-  font-family: 'Hiragino Mincho ProN', 'Yu Mincho', 'Noto Serif JP', serif;
-  font-size: clamp(0.95rem, 2vw, 1.05rem);
-  letter-spacing: 0.2em;
-  color: #f3ece0;
-  background: rgba(196, 58, 38, 0.08);
-  transition: background-color var(--ease), color var(--ease);
-}
-.ryusho-site-link:hover,
-.ryusho-site-link:focus-visible {
-  background: #c43a26;
-  color: #fff;
-}
-.ryusho-site-note {
-  margin: 12px 0 0;
-  font-size: 0.8rem;
-  letter-spacing: 0.15em;
-  color: rgba(243, 236, 224, 0.5);
-}
-@media (max-width: 768px) {
-  body.page-ryusho { background-attachment: scroll; }
-  #hero-ryusho.page-hero { min-height: 90vh; }
-}
-
-/* =====================================================
    ABYSS & BLUR 第二版の紹介ページ (body.page-ab)
    色と字は箱・PV に合わせる: 紺の宇宙・クリームの題字・青の札・銅色の ABYSS・黄の BLUR
    ===================================================== */
@@ -2529,6 +2442,7 @@ body.page-ab #hero-top { padding: 56px 0 0; }
 .top-shelf .is-sigma, .top-shelf .is-pi, .top-shelf .is-ab { flex: 0 1 184px; }
 .top-shelf .is-pe { flex: 0 1 250px; }
 .top-shelf .is-ir { flex: 0 1 252px; }
+.top-shelf .is-rd { flex: 0 1 235px; }
 /* 開いたときに 1 回だけ、箱が左から順に棚へ下りる（動きが止まる環境でも見えるように、透明にはしない） */
 @media (prefers-reduced-motion: no-preference) {
   .top-shelf a { animation: top-land 0.5s cubic-bezier(0.3,1.3,0.5,1) backwards; }
@@ -2536,6 +2450,7 @@ body.page-ab #hero-top { padding: 56px 0 0; }
   .top-shelf a:nth-child(3) { animation-delay: 0.26s; }
   .top-shelf a:nth-child(4) { animation-delay: 0.39s; }
   .top-shelf a:nth-child(5) { animation-delay: 0.52s; }
+  .top-shelf a:nth-child(6) { animation-delay: 0.65s; }
 }
 @keyframes top-land { from { transform: translateY(-34px); } }
 
@@ -2584,6 +2499,17 @@ html[lang='en'] body.page-top .top-ir .ir-title { font-style: italic; font-weigh
 .page-top .top-ir a.ab-button:hover { background: #f0d293; }
 .page-top #hero-top a:focus-visible { outline-offset: 6px; }
 
+/* 龍翔蛇尾: 一の舞台「落ちた跡」の夜。題字の印は和紙の題簽に捺す（紹介ページと同じ） */
+.top-rd { --ab-navy: #12143a; --ab-cream: #f3ece0; --ab-blue: #c8402e; --ab-link: #f2a493; --ab-display: 'Yuji Syuku', 'Hiragino Mincho ProN', serif; background: linear-gradient(90deg, rgba(18,20,58,0.35), rgba(18,20,58,0.78) 46%, rgba(18,20,58,0.92) 70%), url('/images/ryusho-dabi/web/scene-01.webp') 30% 64% / cover; }
+html[lang='en'] .top-rd { --ab-display: Optima, 'Marcellus', Candara, serif; }
+body.page-ab .top-rd .top-text h3 { width: min(100%, 380px); padding: 10px 14px; border-radius: 3px; background: #f4efe3; box-shadow: 0 10px 28px rgba(0,0,0,0.55); }
+.top-rd .top-text h3 img { width: 100%; }
+.page-top .top-rd .ab-wrap .ab-catch { font-weight: 400; }
+.top-rd .ab-facts dd { font-weight: 400; }
+.page-top .top-rd a.ab-button { color: #fff8ee; }
+.page-top .top-rd a.ab-button:hover { background: #dc5440; color: #fff; }
+.top-rd .top-art { left: 0; width: 50%; }
+
 @media (max-width: 768px) {
   body.page-ab #hero-top { padding: 36px 0 0; }
   #hero-top::before { right: -190px; top: -120px; width: 520px; }
@@ -2604,5 +2530,224 @@ html[lang='en'] body.page-top .top-ir .ir-title { font-style: italic; font-weigh
   .top-pe .pe-board { -webkit-mask-image: linear-gradient(0deg, transparent, #000 45%); mask-image: linear-gradient(0deg, transparent, #000 45%); }
   .top-ir { background-image: linear-gradient(rgba(20,11,5,0.3), rgba(20,11,5,0.55)), url('/images/i-revolve-therefore-i-am/web/maze-mobile.webp'); }
   .top-ir .top-art { align-self: center; width: 58%; margin: 44px 0 30px; }
+  .top-rd { background: linear-gradient(180deg, rgba(18,20,58,0.3), rgba(18,20,58,0.85) 48%, var(--ab-navy)), url('/images/ryusho-dabi/web/scene-01.webp') center top / 160% auto no-repeat, var(--ab-navy); }
+  .top-rd .top-art { width: 100%; margin: 36px 0 24px; }
+  body.page-ab .top-rd .top-text h3 { width: min(80%, 300px); padding: 8px 11px; }
   body.page-top .top-ir .ir-title { font-size: clamp(3rem, 16.5vw, 5rem); }
+}
+
+/* =====================================================
+   龍翔蛇尾 の紹介ページ (body.page-ab.page-rd)
+   部品は .ab-*（PV は .ab-pv）で、足した分は .rd-*。
+   色と字は、箱と心得書・次第書に合わせる: 次第書の夜の紺（舞台の景色）・心得書の和紙と墨（.rd-washi）・題字の印の朱・
+   箱裏のコピーと同じ墨の筆字（Yuji Syuku。英語は箱の側面と同じ Optima、無い端末は Marcellus）
+   ===================================================== */
+/* 変数は .page-ab（このあとに書いてある）より強く */
+body.page-ab.page-rd {
+  --ab-navy: #12143a;
+  --ab-cream: #f3ece0;
+  --ab-blue: #c8402e;                  /* ボタン = 題字の印の朱 */
+  --ab-line: rgba(243,236,224,0.18);
+  --ab-link: #f2a493;
+  --ab-display: 'Yuji Syuku', 'Hiragino Mincho ProN', 'Yu Mincho', serif;
+  --rd-deep: #0c0e28;
+  --rd-washi: #f4efe3;
+  --rd-ink: #2a2520;
+  --rd-shu: #b8402e;
+  --rd-ryu: #ffa04a;                   /* 札の光: 龍 = 橙・蛇 = 水色 */
+  --rd-hebi: #7fd0ff;
+  color: rgba(243,236,224,0.86);
+}
+html[lang='en'] body.page-ab.page-rd { --ab-display: Optima, 'Marcellus', Candara, serif; }
+html[lang='ja'] .page-rd :is(h2, h3, .ab-catch) { word-break: keep-all; overflow-wrap: anywhere; }
+body.page-ab.page-rd :is(h2, h3), .page-rd .ab-wrap .ab-catch { font-weight: 400; }   /* 筆字は 1 つの太さだけ */
+body.page-ab.page-rd h2 { font-size: clamp(1.6rem, 3.6vw, 2.5rem); }
+html[lang='en'] body.page-ab.page-rd h2 { letter-spacing: 0.01em; }
+.page-rd .ab-wrap a.ab-button { color: #fff8ee; }
+.page-rd .ab-wrap a.ab-button:hover { background: #dc5440; color: #fff; }
+body.page-ab.page-rd .rd-deep { background: var(--rd-deep); }
+.page-rd ruby rt { font-size: 0.5em; letter-spacing: 0; }
+.page-rd .rd-sub { margin-top: 56px; }
+body.page-ab.page-rd .rd-next { margin-top: 88px; }
+
+/* 朱の角印（壹・貳…） */
+.rd-kaku { display: inline-grid; place-items: center; flex: none; width: 1.55em; height: 1.55em; margin-right: 0.5em; border-radius: 3px; background: var(--rd-shu); color: #fff8ee; font-family: 'Hiragino Mincho ProN', 'Yu Mincho', serif; font-weight: 700; font-size: 0.78em; line-height: 1; vertical-align: 0.12em; }
+
+/* 和紙の地（心得書）。地の繊維は SVG の雑音 */
+body.page-ab.page-rd .rd-washi {
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='260'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.42 0 0 0 0 0.35 0 0 0 0 0.25 0 0 0 0.09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"), var(--rd-washi);
+  color: rgba(42,37,32,0.92);
+}
+body.page-ab.page-rd .rd-washi :is(h2, h3) { color: var(--rd-ink); }
+.rd-washi .ab-wrap a { color: var(--rd-shu); }
+.rd-washi .ab-wrap a:hover { color: #7a2418; }
+.rd-washi .ab-wrap a:focus-visible { outline-color: var(--rd-ink); }
+
+/* 先頭: 左に題字の印とひとこと、右に箱と札の扇。うしろに一の舞台「落ちた跡」の夜 */
+#hero-rd { position: relative; isolation: isolate; overflow: hidden; background: var(--ab-navy); }
+body.page-ab #hero-rd { padding: 64px 0 80px; }
+#hero-rd::before { content: ''; position: absolute; z-index: -2; inset: 0 0 0 auto; width: 66%; background: url('/images/ryusho-dabi/web/scene-01.webp') center 64% / cover; }
+#hero-rd::after { content: ''; position: absolute; z-index: -1; inset: 0; background: linear-gradient(90deg, var(--ab-navy) 34%, rgba(18,20,58,0.7) 52%, rgba(18,20,58,0.12) 82%), linear-gradient(0deg, var(--ab-navy), transparent 22%); }
+.rd-hero { display: grid; grid-template-columns: 5fr 6fr; gap: 32px 40px; align-items: center; }
+body.page-ab .rd-title { width: min(100%, 452px); padding: 12px 16px; border-radius: 3px; background: var(--rd-washi); box-shadow: 0 10px 28px rgba(0,0,0,0.55); }   /* 題字の印は、和紙の題簽に捺す（箱・広報の絵と同じ） */
+.rd-title img { width: 100%; }
+.ab-wrap .rd-reading { margin-top: 14px; font-size: 0.95rem; letter-spacing: 0.42em; color: rgba(243,236,224,0.72); }
+.rd-reading span { margin-left: 1.2em; font-family: Optima, 'Marcellus', Candara, serif; letter-spacing: 0.32em; }
+.page-rd .ab-wrap .ab-catch { margin-top: 24px; font-size: clamp(2rem, 4.2vw, 3.1rem); line-height: 1.3; text-shadow: 0 4px 22px rgba(0,0,0,0.65); }
+html[lang='en'] .page-rd .ab-wrap .ab-catch { font-size: clamp(1.7rem, 3.4vw, 2.5rem); line-height: 1.2; }
+.ab-wrap .rd-genre { margin-top: 10px; font-size: 1.08rem; font-weight: 500; color: var(--ab-cream); }
+.rd-boxfan { width: 100%; }
+
+/* 物語: 拓本の絵（紙の色は地に溶かす）と文を、左右を替えながら */
+body.page-ab .rd-story-head { line-height: 1.55; }
+.rd-emaki { list-style: none; display: grid; gap: 64px; margin: 44px 0 0; padding: 0; }
+.rd-emaki li { display: grid; grid-template-columns: 7fr 5fr; gap: 24px 52px; align-items: center; margin: 0; }
+.rd-emaki li:nth-child(even) { grid-template-columns: 5fr 7fr; }
+.rd-emaki li:nth-child(even) > img { order: 1; }
+.rd-emaki img { width: 100%; border-radius: 3px; mix-blend-mode: multiply; }
+body.page-ab .rd-emaki h3 { display: flex; align-items: center; font-size: clamp(1.35rem, 2.4vw, 1.7rem); }
+.rd-emaki b { color: var(--rd-shu); font-weight: 700; }
+.rd-emaki p { max-width: 34em; }
+
+/* 繋ぐ: 御頭から御尾までの列。見えたとき、御頭の側から順に灯る（page.js が .is-lit を付ける） */
+.rd-chain { margin: 44px 0 0; }
+.rd-chain ol { list-style: none; display: grid; grid-template-columns: repeat(7, 1fr); max-width: 1000px; margin: 0; padding: 0; }
+.rd-chain li { display: grid; justify-items: center; gap: 8px; margin: 0; }
+.rd-chain li:nth-child(2) { --i: 1; } .rd-chain li:nth-child(3) { --i: 2; } .rd-chain li:nth-child(4) { --i: 3; }
+.rd-chain li:nth-child(5) { --i: 4; } .rd-chain li:nth-child(6) { --i: 5; } .rd-chain li:nth-child(7) { --i: 6; }
+.rd-chain img { width: 100%; rotate: var(--r, -90deg); filter: brightness(0.38) saturate(0.4); transition: filter 0.6s ease calc(var(--i, 0) * 0.28s); }
+.rd-chain.is-lit img { filter: none; }
+.rd-chain b { order: -1; min-height: 1.3em; font-family: var(--ab-display); font-weight: 400; font-size: clamp(1.1rem, 2.6vw, 1.8rem); line-height: 1.3; color: var(--ab-cream); }
+.rd-chain span { font-size: clamp(0.72rem, 1.6vw, 0.95rem); font-weight: 700; white-space: nowrap; }
+.rd-chain .is-d span { color: var(--rd-ryu); }
+.rd-chain .is-s span { color: var(--rd-hebi); }
+.rd-chain .is-ds span { background: linear-gradient(90deg, var(--rd-ryu), var(--rd-hebi)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.rd-chain figcaption { margin-top: 18px; font-size: 0.95rem; color: rgba(243,236,224,0.75); }
+.rd-laws { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px 36px; margin-top: 52px; }
+.rd-laws > div { padding-top: 16px; border-top: 2px solid var(--rd-shu); }
+body.page-ab.page-rd .rd-laws h3 { display: flex; align-items: center; font-size: 1.25rem; }
+.rd-laws p { margin-top: 10px; }
+
+/* 察し合う: 祀り手の思いと、同じ懐を自分の側（裏）と仲間の側（表）から */
+.rd-thoughts { display: flex; flex-wrap: wrap; justify-content: center; gap: 18px 26px; margin-top: 40px; }
+.ab-wrap .rd-thoughts p { position: relative; margin: 0 0 18px; padding: 14px 26px; border-radius: 32px; background: var(--rd-washi); color: var(--rd-ink); font-family: var(--ab-display); font-size: 1.12rem; line-height: 1.6; text-align: center; box-shadow: 0 8px 22px rgba(0,0,0,0.4); }
+.rd-thoughts p::before, .rd-thoughts p::after { content: ''; position: absolute; border-radius: 50%; background: var(--rd-washi); }
+.rd-thoughts p::before { left: 46%; bottom: -12px; width: 14px; height: 14px; }
+.rd-thoughts p::after { left: 42%; bottom: -24px; width: 8px; height: 8px; }
+html[lang='en'] .ab-wrap .rd-thoughts p { font-family: var(--font); font-style: italic; font-size: 1rem; }
+.rd-hands { display: grid; grid-template-columns: 1fr 1fr; gap: 24px 56px; max-width: 960px; margin: 6px auto 0; }
+.rd-hands figure { margin: 0; }
+.rd-fan { position: relative; aspect-ratio: 1.45; }
+.rd-fan img { position: absolute; left: 50%; bottom: 4%; width: 44%; border-radius: 5%; box-shadow: 0 6px 16px rgba(0,0,0,0.55); transform-origin: 50% 165%; translate: -50% 0; }
+.rd-fan img:nth-child(1) { rotate: -30deg; } .rd-fan img:nth-child(2) { rotate: -10deg; }
+.rd-fan img:nth-child(3) { rotate: 10deg; } .rd-fan img:nth-child(4) { rotate: 30deg; }
+.rd-hands figcaption { margin-top: 14px; text-align: center; line-height: 1.7; }
+.rd-hands figcaption b { display: block; font-family: var(--ab-display); font-weight: 400; font-size: 1.3rem; color: var(--ab-cream); }
+
+/* 手番: 心得書の木札 い・ろ・は・に */
+.rd-acts { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 28px 48px; margin: 34px 0 0; padding: 0; }
+.rd-acts li { display: flex; gap: 18px; align-items: flex-start; margin: 0; }
+.rd-acts p { margin-top: 6px; }
+.rd-tag { flex: none; display: grid; place-items: center; width: 2.7rem; height: 3.5rem; padding-top: 0.7rem; box-sizing: border-box; clip-path: polygon(24% 0, 76% 0, 100% 16%, 100% 100%, 0 100%, 0 16%); background: radial-gradient(circle at 50% 0.72rem, var(--ab-navy) 0.2rem, transparent 0.24rem), linear-gradient(172deg, #dcbf8f, #a47b4d); color: #2b1c0e; font-family: 'Hiragino Mincho ProN', 'Yu Mincho', serif; font-weight: 700; font-size: 1.4rem; line-height: 1; }
+.rd-kaeri { list-style: none; display: grid; grid-template-columns: repeat(6, 1fr); gap: 10px; margin: 22px 0 0; padding: 0; }
+.rd-kaeri li { display: grid; align-content: start; gap: 4px; margin: 0; padding: 12px 14px; border: 1px solid var(--ab-line); border-radius: 6px; background: rgba(255,255,255,0.03); }
+.rd-kaeri b { font-family: var(--ab-display); font-weight: 400; font-size: 1.4rem; color: var(--ab-cream); }
+.rd-kaeri span { font-size: 0.84rem; line-height: 1.55; }
+.rd-kaeri .is-good { border-color: rgba(200,64,46,0.6); }
+.rd-kaeri .is-best { border-color: #e0b866; background: rgba(224,184,102,0.1); }
+.rd-kaeri .is-best b { color: #f0d293; }
+
+/* 65 の結界（段のはじめの盤面。答えは見せない） */
+.rd-boards { list-style: none; display: grid; grid-template-columns: repeat(6, 1fr); gap: 20px 14px; margin: 34px 0 0; padding: 0; }
+.rd-boards li { margin: 0; }
+.rd-boards img { width: 100%; border-radius: 4px; box-shadow: 0 6px 16px rgba(0,0,0,0.5); }
+.rd-boards span { display: block; margin-top: 8px; font-size: 0.84rem; line-height: 1.5; color: rgba(243,236,224,0.78); }
+.rd-boards ruby rt { font-size: 0.6em; }
+
+/* 臥龍岳の絵図と、選んだ舞台（page.js） */
+.rd-mountain { display: grid; grid-template-columns: 1fr 1fr; gap: 28px 44px; align-items: start; margin-top: 30px; }
+.rd-map { position: relative; container-type: inline-size; }
+.rd-map img { width: 100%; border-radius: 8px; }
+.rd-mark, .rd-village { position: absolute; left: calc(var(--x) * 1%); top: calc(var(--y) * 1%); translate: -50% -50%; }
+.rd-mark { min-width: 2.1em; height: 2.1em; padding: 0 0.3em; border: 1.5px solid rgba(243,236,224,0.9); border-radius: 4px; background: rgba(12,14,40,0.86); color: var(--ab-cream); font-family: 'Hiragino Mincho ProN', 'Yu Mincho', serif; font-size: clamp(0.62rem, 2.5cqw, 0.95rem); line-height: 1; cursor: pointer; transition: background var(--ease), box-shadow var(--ease); }
+html[lang='en'] .rd-mark { font-family: var(--font); font-weight: 700; }
+.rd-mark:hover { background: rgba(200,64,46,0.65); }
+.rd-mark[aria-pressed='true'] { background: var(--rd-shu); border-color: #ffd9cf; box-shadow: 0 0 0 4px rgba(200,64,46,0.35), 0 0 20px rgba(255,120,90,0.7); }
+.rd-mark:focus-visible { outline: 2px solid var(--ab-cream); outline-offset: 3px; }
+.rd-village { font-family: 'Hiragino Mincho ProN', 'Yu Mincho', serif; font-size: clamp(0.62rem, 2.4cqw, 0.9rem); color: var(--ab-cream); text-shadow: 0 0 6px #000, 0 0 2px #000; white-space: nowrap; }
+.rd-stage { display: grid; gap: 18px; }
+.rd-stage[hidden] { display: none; }
+.rd-stage-scene { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: center 70%; border-radius: 8px; }
+.ab-wrap .rd-stage-no { margin: 0; font-size: 0.9rem; font-weight: 700; letter-spacing: 0.12em; color: var(--ab-link); }
+body.page-ab.page-rd .rd-stage h3 { margin-top: 4px; font-size: clamp(1.6rem, 3vw, 2.1rem); }
+.rd-stage-text > p:not(.rd-stage-no) { margin-top: 12px; }
+.ab-wrap .rd-stage-helpers { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; margin-top: 18px; }
+.rd-stage-helpers span { font-size: 0.85rem; color: rgba(243,236,224,0.7); }
+.rd-stage-helpers b { font-family: var(--ab-display); font-weight: 400; font-size: 1.25rem; color: var(--ab-cream); }
+.rd-stage-cards { display: flex; gap: 10px; margin-top: 12px; }
+.rd-stage-cards img { width: calc((100% - 20px) / 3); max-width: 150px; border-radius: 5%; }
+
+/* 神使 15 体（縁を結ぶ順） */
+.rd-helpers { list-style: none; display: grid; grid-template-columns: repeat(5, 1fr); gap: 24px 16px; margin: 34px 0 0; padding: 0; }
+.rd-helpers li { margin: 0; text-align: center; }
+.rd-helpers img { width: 100%; border-radius: 5%; box-shadow: 0 8px 20px rgba(0,0,0,0.5); }
+.rd-helpers span { display: block; margin-top: 10px; font-family: var(--ab-display); font-size: 1.3rem; line-height: 1.3; color: var(--ab-cream); }
+.rd-helpers small { display: block; margin-top: 2px; font-family: var(--font); font-size: 0.78rem; color: rgba(243,236,224,0.68); }
+
+/* 内容物（和紙の地） */
+.rd-kit { list-style: none; display: grid; grid-template-columns: repeat(5, 1fr); gap: 28px 22px; margin: 32px 0 0; padding: 0; }
+.rd-kit li { display: grid; gap: 14px; align-content: start; margin: 0; }
+.rd-kit-pics { display: flex; align-items: flex-end; justify-content: center; height: 128px; }
+.ab-wrap .rd-kit-pics img { width: auto; height: 92px; border-radius: 6px; box-shadow: 0 6px 14px rgba(40,30,20,0.35); }
+.rd-kit-pics img + img { margin-left: -26px; }
+.rd-kit-pics img:nth-child(1) { rotate: -8deg; } .rd-kit-pics img:nth-child(3) { rotate: 8deg; translate: 0 -6px; }
+.ab-wrap .rd-kit-pics img.is-tag { height: 124px; box-shadow: none; filter: drop-shadow(0 6px 8px rgba(40,30,20,0.35)); rotate: 0deg; }
+.ab-wrap .rd-kit-pics img.is-book { height: 124px; border-radius: 2px; rotate: 0deg; box-shadow: 0 8px 18px rgba(40,30,20,0.4); }
+.rd-kit li > span:last-child { text-align: center; line-height: 1.6; }
+.rd-kit b { display: block; font-family: var(--ab-display); font-weight: 400; font-size: 1.35rem; color: var(--rd-ink); }
+
+/* 予約: 左に箱（棚と同じ向き・光で描いた物） */
+.rd-buy { display: grid; grid-template-columns: 4fr 8fr; gap: 28px 56px; align-items: center; }
+.rd-buy > img { width: min(100%, 360px); justify-self: center; filter: drop-shadow(0 20px 26px rgba(0,0,0,0.6)); }
+
+/* 祀り手の頁（遊ぶ人向けのサイト） */
+.rd-players { display: grid; grid-template-columns: 5fr 7fr; gap: 32px 52px; align-items: center; }
+.rd-players > img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: center 60%; border-radius: 10px; }
+body.page-ab .rd-players h3 { margin-top: 36px; }
+
+@media (max-width: 768px) {
+  body.page-ab #hero-rd { padding: 40px 0 52px; }
+  #hero-rd::before { inset: 0; width: 100%; background-position: 60% 30%; opacity: 0.55; }
+  #hero-rd::after { background: linear-gradient(180deg, rgba(18,20,58,0.55), rgba(18,20,58,0.88) 55%, var(--ab-navy)); }
+  .rd-hero { grid-template-columns: 1fr; gap: 24px; }
+  body.page-ab .rd-title { width: min(88%, 400px); padding: 9px 12px; }
+  .rd-emaki { gap: 44px; }
+  .rd-emaki li, .rd-emaki li:nth-child(even) { grid-template-columns: 1fr; gap: 18px; }
+  .rd-emaki li:nth-child(even) > img { order: 0; }
+  .rd-chain figcaption { font-size: 0.86rem; }
+  .rd-laws { grid-template-columns: 1fr; gap: 22px; margin-top: 40px; }
+  .rd-thoughts { gap: 10px; }
+  .ab-wrap .rd-thoughts p { padding: 10px 18px; font-size: 0.98rem; }
+  .rd-hands { gap: 16px; }
+  .rd-hands figcaption { font-size: 0.82rem; }
+  .rd-hands figcaption b { font-size: 1.1rem; }
+  .rd-acts { grid-template-columns: 1fr; gap: 22px; }
+  .rd-kaeri { grid-template-columns: repeat(3, 1fr); gap: 8px; }
+  .rd-kaeri li { padding: 10px; }
+  .rd-boards { grid-template-columns: repeat(3, 1fr); gap: 16px 10px; }
+  .rd-boards span { font-size: 0.76rem; }
+  .rd-mountain { grid-template-columns: 1fr; }
+  .rd-helpers { grid-template-columns: repeat(3, 1fr); gap: 20px 12px; }
+  .rd-helpers span { font-size: 1.12rem; }
+  .rd-kit { grid-template-columns: 1fr 1fr; gap: 26px 14px; }
+  .rd-kit li { min-width: 0; }
+  .rd-kit-pics { height: 100px; }
+  .ab-wrap .rd-kit-pics img { height: 62px; }
+  .rd-kit-pics img + img { margin-left: -20px; }
+  .ab-wrap .rd-kit-pics img.is-tag, .ab-wrap .rd-kit-pics img.is-book { height: 96px; }
+  .rd-kit li > span:last-child { font-size: 0.86rem; }
+  .rd-mark { min-width: max(2.1em, 26px); height: max(2.1em, 26px); }
+  .rd-players { grid-template-columns: 1fr; }
+  .rd-buy { grid-template-columns: 1fr; }
+  .rd-buy > img { width: 58%; }
 }

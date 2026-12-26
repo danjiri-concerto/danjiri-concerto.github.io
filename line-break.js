@@ -18,7 +18,7 @@
     var LONG = 32;      // これより長い文は、言葉の切れ目で折る（見出しとボタンは長くても文節）
     var HEADINGS = "h1, h2, h3, h4, th, button, .link-btn, .ab-catch";
     var TAIL = 4;       // 最後の行に残す最小の文字数（12 文字までの短い見出しなどは 2）
-    var SKIP = "script, style, noscript, template, svg, select, textarea, #navbar-placeholder, .is-phrased";
+    var SKIP = "script, style, noscript, template, svg, select, textarea, ruby, #navbar-placeholder, .is-phrased"; // 振り仮名（ruby）の中では折らない
     var JA = /[\u3040-\u30ff\u3400-\u9fff々]/;
     var NO_START = /^[\s、。，．・：；！？!?,.:;)\]}）」』】》〉］｝”’ー〜～…‥％%々ゝゞぁぃぅぇぉっゃゅょゎァィゥェォッャュョヮ]/;
     var NO_END = /[\s(\[{（「『【《〈［｛“‘約第各全毎おご御+＋−×＝=\/／〜～#]$/;

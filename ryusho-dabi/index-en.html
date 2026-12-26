@@ -3,13 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="龍翔蛇尾 DRAKE (Ryusho Dabi) | A new board game from Danjiri Concerto. Coming soon.">
+    <meta name="description" content="龍翔蛇尾 DRAKE (Ryusho Dabi) | Send the shattered dragon home. A cooperative game of deduction and dragon-building for 1–5 players, 10–30 minutes. A new board game from Danjiri Concerto.">
     <title>龍翔蛇尾 DRAKE</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&display=swap">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@600&display=swap&text=%E9%BE%8D%E7%BF%94%E8%9B%87%E5%B0%BE">
-    <link rel="stylesheet" href="/css/style.css?v=929f387e">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Noto+Sans+JP:wght@300;400;500;700&display=swap">
+    <link rel="stylesheet" href="/css/style.css?v=5cf2b82d">
     <link rel="icon" href="/images/logos/favicon-192.png" type="image/png">
     <link rel="apple-touch-icon" href="/images/logos/apple-touch-icon.png">
     <link rel="alternate" hreflang="ja" href="/ryusho-dabi/index.html">
@@ -18,18 +17,335 @@
     <script src="/line-break.js"></script>
     <script src="/device-detection.js"></script>
 </head>
-<body class="page-ryusho">
+<body class="page-ab page-rd">
     <div id="navbar-placeholder"></div>
 
-    <section id="hero-ryusho" class="page-hero">
-        <div class="hero-lore">
-            <p class="hero-lore-eyebrow">A new board game from Danjiri Concerto</p>
-            <h2 class="hero-lore-title ryusho-title">龍翔蛇尾</h2>
-            <p class="ryusho-name-en">DRAKE</p>
-            <div class="hero-lore-divider"></div>
-            <p class="ryusho-soon">Coming soon ...</p>
-            <a class="ryusho-site-link" href="https://ryusho-dabi.pages.dev/en/">Players' pages</a>
-            <p class="ryusho-site-note">For those playing DRAKE</p>
+    <section id="hero-rd">
+        <div class="ab-wrap rd-hero">
+            <div class="rd-hero-text">
+                <h2 class="rd-title"><img src="/images/ryusho-dabi/web/seal.webp" alt="龍翔蛇尾 DRAKE" width="880" height="262"></h2>
+                <p class="rd-reading"><span lang="en">DRAKE</span><span lang="ja">りゅうしょうだび</span></p>
+                <p class="ab-catch">Send the shattered dragon home.</p>
+                <p class="rd-genre">A cooperative game of deduction and dragon-building</p>
+                <dl class="ab-facts">
+                    <div><dt>Players</dt><dd>1–5</dd></div>
+                    <div><dt>Time</dt><dd>10–30 min</dd></div>
+                    <div><dt>Complexity</dt><dd>2.0 / 5</dd></div>
+                </dl>
+                <p class="ab-actions"><a class="ab-button" href="#ryu">How to play</a><a class="link-btn" href="https://ryusho-dabi.pages.dev/en/">Players’ pages (rules in English)</a><a class="link-btn" href="https://ryusho-dabi.pages.dev/play/">Try it in your browser (Japanese)</a></p>
+            </div>
+            <img class="rd-boxfan" src="/images/ryusho-dabi/web/box-fan.webp" alt="The DRAKE box, with cards fanned out behind it" width="1542" height="1113">
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="ab-wrap ab-lead">
+            <h2>Lay the shards anew. Join head to tail.</h2>
+            <p>DRAKE (龍翔蛇尾, Ryusho Dabi) is a cooperative game for 1 to 5 players. The Dragon-Serpent god fell from the mountain and broke into shards of stone. As its keepers, you lay the shards back into the sanctum one by one, join head to tail, and send the god home to the sky. You cannot see your own hand, so you read each other’s thinking from the shards they play and where they lay them.</p>
+            <p>The game is printed in Japanese. The shards you lay use only pictures and numbers, but the 15 messenger cards, the rulebook and the mission book are in Japanese. The rules and all 65 missions are available in English on the players’ pages.</p>
+            <div class="ab-pv"><iframe src="https://www.youtube-nocookie.com/embed/RTIL0NFNWIE" title="DRAKE (龍翔蛇尾) Trailer | Send the Shattered Dragon Home – Co-op Puzzle Board Game" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+        </div>
+    </section>
+
+    <!-- The story: the same four scenes as the opening of the rulebook (text = drake-testplay rules/en/rulebook.md) -->
+    <section id="story" class="rd-washi">
+        <div class="ab-wrap">
+            <h2 class="rd-story-head">Sixty years ago, a dragon lost its way home to the sky.</h2>
+            <ol class="rd-emaki">
+                <li>
+                    <img src="/images/ryusho-dabi/web/story-1.webp" alt="A stone rubbing: under a full moon, the dragon god crosses the sky above the mountain" width="725" height="471" loading="lazy">
+                    <div>
+                        <h3><span class="rd-kaku" lang="ja">壹</span>The Sixtieth Year</h3>
+                        <p>The water of the valley comes from the <b>Dragon-Serpent</b>, the god of Mount Garyu. Once every sixty years, in the Sixtieth Year, the god comes down to the mountain from the sky. The nearer it comes to the ground, the more might it loses, until at last its tail turns into a serpent.</p>
+                        <p>The way back to the sky stands open only in that year, and the people of Onosato, the village at the foot of the mountain, make the road home ready. This is <b>the Sending</b>.</p>
+                    </div>
+                </li>
+                <li>
+                    <img src="/images/ryusho-dabi/web/story-2.webp" alt="A stone rubbing: the god tumbles down the mountainside, striking the paving and scattering shards" width="880" height="577" loading="lazy">
+                    <div>
+                        <h3><span class="rd-kaku" lang="ja">貳</span>The Fallen God</h3>
+                        <p>At the last Sixtieth Year, there was no Sending. With no way home, the god tumbled down the mountain, and at each sacred place it struck the paving and left a part of its spirit behind.</p>
+                    </div>
+                </li>
+                <li>
+                    <img src="/images/ryusho-dabi/web/story-3.webp" alt="A stone rubbing: the broken body of the dragon lies in a square of flagstones, and villagers turn the shards face down" width="880" height="579" loading="lazy">
+                    <div>
+                        <h3><span class="rd-kaku" lang="ja">參</span>The Sealed Shards</h3>
+                        <p>Its body turned to stone, sank into the flagstones and broke along the joints. The pieces are the <b>shards</b>. Might leaks from their broken sides, and no one may look upon it, so the villagers who survived turned the shards face down to seal them. The heads and tails had not broken, and were enshrined where they fell. No rain has fallen on the valley in the sixty years since.</p>
+                    </div>
+                </li>
+                <li>
+                    <img src="/images/ryusho-dabi/web/story-4.webp" alt="A stone rubbing: children with an old book, followed by a young rat, rooster and ox, set out for the mountain at night" width="880" height="573" loading="lazy">
+                    <div>
+                        <h3><span class="rd-kaku" lang="ja">肆</span>This Sixtieth Year</h3>
+                        <p>Now the Sixtieth Year has come again. You are the <b>keepers</b>. With an old Mission Book in hand, you climb from sacred place to sacred place, lay the shards anew one by one, join heads to tails, and send the Dragon-Serpent gods home to the sky.</p>
+                    </div>
+                </li>
+            </ol>
+        </div>
+    </section>
+
+    <!-- How to play 1: join head to tail (the line lights up from the head when it comes into view) -->
+    <section id="ryu">
+        <div class="ab-wrap">
+            <h2>Scattered stones become a single dragon.</h2>
+            <p class="ab-measure">The shards lie face down in the sanctum, a square of 5 × 5 flagstones. Lay them anew one by one, and join each god’s head to the tail that holds the same treasure: the Jewel, the Sword or the Mirror. When every god is joined, the Dragon-Serpent gods return to the sky.</p>
+            <figure class="rd-chain">
+                <ol aria-label="A line from head to tail: head, dragon 5, dragon 4, a turning shard 3 from dragon to serpent, serpent 2, serpent 1, tail">
+                    <li class="is-end"><img src="/images/ryusho-dabi/web/card-head.webp" alt="" width="240" height="240" style="--r: -90deg" loading="lazy"><b></b><span>Head</span></li>
+                    <li class="is-d"><img src="/images/ryusho-dabi/web/card-a-di5.webp" alt="" width="240" height="240" loading="lazy"><b>5</b><span>Dragon</span></li>
+                    <li class="is-d"><img src="/images/ryusho-dabi/web/card-a-di4.webp" alt="" width="240" height="240" loading="lazy"><b>4</b><span>Dragon</span></li>
+                    <li class="is-ds"><img src="/images/ryusho-dabi/web/card-ds-i3.webp" alt="" width="240" height="240" loading="lazy"><b>3</b><span>Turning</span></li>
+                    <li class="is-s"><img src="/images/ryusho-dabi/web/card-a-si2.webp" alt="" width="240" height="240" loading="lazy"><b>2</b><span>Serpent</span></li>
+                    <li class="is-s"><img src="/images/ryusho-dabi/web/card-a-si1.webp" alt="" width="240" height="240" loading="lazy"><b>1</b><span>Serpent</span></li>
+                    <li class="is-end"><img src="/images/ryusho-dabi/web/card-tail.webp" alt="" width="240" height="240" style="--r: 90deg" loading="lazy"><b></b><span>Tail</span></li>
+                </ol>
+                <figcaption>Read from the head: might falls 5, 4, 3, 2, 1, and dragon turns to serpent once.</figcaption>
+            </figure>
+            <div class="rd-laws">
+                <div><h3><span class="rd-kaku" lang="ja">壹</span>Might never rises</h3><p>The number on a shard is its might. Read from the head, each shard has the same might as the one before it, or less.</p></div>
+                <div><h3><span class="rd-kaku" lang="ja">貳</span>Dragon turns to serpent once</h3><p>Dragon shards come first, then serpent shards. Once a body has turned to serpent, it cannot turn back.</p></div>
+                <div><h3><span class="rd-kaku" lang="ja">參</span>Breaks leave blemishes</h3><p>You may break these rules, but every break leaves a blemish on the god. Send every god home without a blemish to clear the mission.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How to play 2: read each other. Your hand: backs to you, faces to everyone else -->
+    <section id="sassuru" class="rd-deep">
+        <div class="ab-wrap">
+            <h2>Understand each other without a word.</h2>
+            <p class="ab-measure">You hold your hand so that everyone except you can see the faces. Nobody says what is in it. Where you lay a shard, and which one you pass, are the only clues you can give.</p>
+            <div class="rd-thoughts" aria-hidden="true"><p>They laid it there,<br>so that means…</p><p>No one is stopping me.<br>Is it safe to play?</p><p>They look stuck.<br>Let’s give them a hint.</p></div>
+            <div class="rd-hands">
+                <figure>
+                    <div class="rd-fan" role="img" aria-label="Your hand as you see it: four backs, showing only dragon or serpent and the shape"><img src="/images/ryusho-dabi/web/card-back-si.webp" alt="" width="240" height="240" loading="lazy"><img src="/images/ryusho-dabi/web/card-back-sc.webp" alt="" width="240" height="240" loading="lazy"><img src="/images/ryusho-dabi/web/card-back-dc.webp" alt="" width="240" height="240" loading="lazy"><img src="/images/ryusho-dabi/web/card-back-di.webp" alt="" width="240" height="240" loading="lazy"></div>
+                    <figcaption><b>As you see it</b>Only the backs: dragon or serpent, and the shape</figcaption>
+                </figure>
+                <figure>
+                    <div class="rd-fan" role="img" aria-label="The same hand as the others see it, with the might on every face"><img src="/images/ryusho-dabi/web/card-a-si1.webp" alt="" width="240" height="240" loading="lazy"><img src="/images/ryusho-dabi/web/card-a-sc2.webp" alt="" width="240" height="240" loading="lazy"><img src="/images/ryusho-dabi/web/card-a-dc4.webp" alt="" width="240" height="240" loading="lazy"><img src="/images/ryusho-dabi/web/card-a-di5.webp" alt="" width="240" height="240" loading="lazy"></div>
+                    <figcaption><b>As the others see it</b>Every might, which they must not tell you</figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <!-- How to play 3: the four actions (the wooden tags い・ろ・は・に of the rulebook) -->
+    <section id="rule">
+        <div class="ab-wrap">
+            <h2>On your turn, do one of four things.</h2>
+            <p class="ab-measure">Take turns clockwise. You cannot pass.</p>
+            <ol class="rd-acts">
+                <li><span class="rd-tag" lang="ja">い</span><div><h3>Lay a shard</h3><p>Choose a shard from your hand and lay it at the end of a line that reaches out from a head or a tail. The face-down shard that was there goes into your hand, still face down.</p></div></li>
+                <li><span class="rd-tag" lang="ja">ろ</span><div><h3>Entrust or swap</h3><p>Pay one talisman. Look at a face-down shard yourself and trade it for a shard in another keeper’s hand (entrust), or trade it unseen for a shard in your own hand (swap).</p></div></li>
+                <li><span class="rd-tag" lang="ja">は</span><div><h3>Call on a messenger</h3><p>Use the power of one of the three messengers on the table. Each can be called on once.</p></div></li>
+                <li><span class="rd-tag" lang="ja">に</span><div><h3>Use a thunderstone</h3><p>From Stage 5, The Thunder God’s Door, thunder can clear the way.</p></div></li>
+            </ol>
+            <h3 class="rd-sub">How the gods return</h3>
+            <p class="ab-measure">When every god has returned, count the blemishes. With none, you clear the mission and move on. The more talismans you have left, the brighter the return.</p>
+            <ul class="rd-kaeri">
+                <li class="is-best"><b>Auspicious Clouds</b><span>No blemish, and more talismans left than the mission asks</span></li>
+                <li class="is-good"><b>Soaring Return</b><span>No blemish, with talismans left</span></li>
+                <li class="is-good"><b>Return</b><span>No blemish</span></li>
+                <li><b>Return at Dawn</b><span>1–2 blemishes</span></li>
+                <li><b>Half Return</b><span>3–5 blemishes</span></li>
+                <li><b>No Return</b><span>6 or more blemishes</span></li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Missions and the thirteen stages (press a number on the map to see that stage) -->
+    <section id="kekkai" class="rd-deep">
+        <div class="ab-wrap">
+            <h2>65 missions, and no two sanctums alike.</h2>
+            <p class="ab-measure">Where the binding stones lie, and which challenges wait in the sanctum, such as boulders, torii and clouds, change with every mission. No two missions share the same board and challenges.</p>
+            <ul class="rd-boards">
+            <li><img src="/images/ryusho-dabi/web/board-01.webp" alt="" width="360" height="360" loading="lazy"><span>Mission 1: Beginnings</span></li>
+            <li><img src="/images/ryusho-dabi/web/board-06.webp" alt="" width="360" height="360" loading="lazy"><span>Mission 6: Before the Gate</span></li>
+            <li><img src="/images/ryusho-dabi/web/board-12.webp" alt="" width="360" height="360" loading="lazy"><span>Mission 12: Shared Cup</span></li>
+            <li><img src="/images/ryusho-dabi/web/board-19.webp" alt="" width="360" height="360" loading="lazy"><span>Mission 19: Chain Reaction</span></li>
+            <li><img src="/images/ryusho-dabi/web/board-24.webp" alt="" width="360" height="360" loading="lazy"><span>Mission 24: The Seat Moves</span></li>
+            <li><img src="/images/ryusho-dabi/web/board-30.webp" alt="" width="360" height="360" loading="lazy"><span>Mission 30: Dragon Vein</span></li>
+            <li><img src="/images/ryusho-dabi/web/board-37.webp" alt="" width="360" height="360" loading="lazy"><span>Mission 37: Upside Down</span></li>
+            <li><img src="/images/ryusho-dabi/web/board-44.webp" alt="" width="360" height="360" loading="lazy"><span>Mission 44: White Serpent</span></li>
+            <li><img src="/images/ryusho-dabi/web/board-50.webp" alt="" width="360" height="360" loading="lazy"><span>Mission 50: Eight-Headed</span></li>
+            <li><img src="/images/ryusho-dabi/web/board-56.webp" alt="" width="360" height="360" loading="lazy"><span>Mission 56: Above the Clouds</span></li>
+            <li><img src="/images/ryusho-dabi/web/board-61.webp" alt="" width="360" height="360" loading="lazy"><span>Mission 61: Prayers Answered</span></li>
+            <li><img src="/images/ryusho-dabi/web/board-65.webp" alt="" width="360" height="360" loading="lazy"><span>Mission 65: Ascension</span></li>
+            </ul>
+            <h2 class="rd-next">Thirteen stages, from the foot to the summit.</h2>
+            <p class="ab-measure">Mount Garyu has thirteen stages, from Onosato at its foot to the Head Peak at the top, with five missions in each. Press a number on the map to see that stage.</p>
+            <div class="rd-mountain">
+                <div class="rd-map">
+                <img src="/images/ryusho-dabi/web/map.webp" alt="" width="1100" height="1100" loading="lazy">
+                <span class="rd-village" style="--x: 23.92; --y: 91.71">Onosato</span>
+                <button type="button" class="rd-mark" style="--x: 52.63; --y: 89.71" aria-controls="stage-1" aria-label="Stage 1: Where the God Fell" aria-pressed="true">1</button>
+                <button type="button" class="rd-mark" style="--x: 44.66; --y: 81.98" aria-controls="stage-2" aria-label="Stage 2: The Approach" aria-pressed="false">2</button>
+                <button type="button" class="rd-mark" style="--x: 51.44; --y: 72.97" aria-controls="stage-3" aria-label="Stage 3: The Ritual Court" aria-pressed="false">3</button>
+                <button type="button" class="rd-mark" style="--x: 26.32; --y: 74.56" aria-controls="stage-4" aria-label="Stage 4: The Grotto" aria-pressed="false">4</button>
+                <button type="button" class="rd-mark" style="--x: 67.78; --y: 65.55" aria-controls="stage-5" aria-label="Stage 5: The Thunder God’s Door" aria-pressed="false">5</button>
+                <button type="button" class="rd-mark" style="--x: 28.87; --y: 62.36" aria-controls="stage-6" aria-label="Stage 6: The Dragon Cave" aria-pressed="false">6</button>
+                <button type="button" class="rd-mark" style="--x: 22.73; --y: 50.08" aria-controls="stage-7" aria-label="Stage 7: The Wedded Rocks" aria-pressed="false">7</button>
+                <button type="button" class="rd-mark" style="--x: 47.05; --y: 53.27" aria-controls="stage-8" aria-label="Stage 8: The Water Mirror" aria-pressed="false">8</button>
+                <button type="button" class="rd-mark" style="--x: 74.56; --y: 58.61" aria-controls="stage-9" aria-label="Stage 9: The Waterfall Pool" aria-pressed="false">9</button>
+                <button type="button" class="rd-mark" style="--x: 65.39; --y: 43.70" aria-controls="stage-10" aria-label="Stage 10: Where the Streams Meet" aria-pressed="false">10</button>
+                <button type="button" class="rd-mark" style="--x: 52.63; --y: 40.27" aria-controls="stage-11" aria-label="Stage 11: The Ninety-Nine Bends" aria-pressed="false">11</button>
+                <button type="button" class="rd-mark" style="--x: 39.87; --y: 35.49" aria-controls="stage-12" aria-label="Stage 12: The Sea of Clouds" aria-pressed="false">12</button>
+                <button type="button" class="rd-mark" style="--x: 67.78; --y: 25.92" aria-controls="stage-13" aria-label="Stage 13: The Head Peak" aria-pressed="false">13</button>
+                </div>
+                <div class="rd-stages">
+                <article class="rd-stage" id="stage-1">
+                <img class="rd-stage-scene" src="/images/ryusho-dabi/web/scene-01.webp" alt="" width="1254" height="1254" loading="lazy">
+                <div class="rd-stage-text"><p class="rd-stage-no">Stage 1</p><h3>Where the God Fell</h3>
+                <p>The shrine grounds at the foot of the mountain. When the god tumbled from the summit at the last Sixtieth Year, the last of its divided spirits came to rest here. The paving is cracked and sunken, the torii has fallen, and among the face-down shards only the heads and tails stand enshrined, just as they were that day. From here the keepers trace the path of the fall backwards, toward the summit. A young rat, a young rooster and a calf, left behind in the ruined shrine, put on keepsakes of the god and followed after them.</p>
+                <p class="rd-stage-helpers"><span>Messengers you bond with first</span><b>Rat, Rooster, Ox</b></p><div class="rd-stage-cards"><img src="/images/ryusho-dabi/web/helper-number.webp" alt="" width="320" height="320" loading="lazy"><img src="/images/ryusho-dabi/web/helper-mapper.webp" alt="" width="320" height="320" loading="lazy"><img src="/images/ryusho-dabi/web/helper-stash.webp" alt="" width="320" height="320" loading="lazy"></div></div>
+                </article>
+                <article class="rd-stage" id="stage-2" hidden>
+                <img class="rd-stage-scene" src="/images/ryusho-dabi/web/scene-02.webp" alt="" width="720" height="720" loading="lazy">
+                <div class="rd-stage-text"><p class="rd-stage-no">Stage 2</p><h3>The Approach</h3>
+                <p>The approach leads from the shrine grounds to the mountain. The god came tumbling down its stone steps, knocking over torii and flinging great boulders aside, and those boulders still block the way here and there. The torii of the approach were built in pairs. Whoever passes under one comes out of the other, for this is the road of the gods. A few pairs are still standing. From the crossbeam of one, a young crow looked down at the keepers.</p>
+                <p class="rd-stage-helpers"><span>New messenger</span><b>Crow</b></p><div class="rd-stage-cards"><img src="/images/ryusho-dabi/web/helper-carrier.webp" alt="" width="320" height="320" loading="lazy"></div></div>
+                </article>
+                <article class="rd-stage" id="stage-3" hidden>
+                <img class="rd-stage-scene" src="/images/ryusho-dabi/web/scene-03.webp" alt="" width="720" height="720" loading="lazy">
+                <div class="rd-stage-text"><p class="rd-stage-no">Stage 3</p><h3>The Ritual Court</h3>
+                <p>At the top of the stone steps lies the ritual court, in front of the worship hall. It was made for welcoming the gods, and at the Sixtieth Year before last, sacred sake was offered here and the lanterns were lit. Now the lanterns stand cold in their rows, and sake from a hundred and twenty years ago is left in the jars. The Mission Book sets out the order of the rites in this court with unusual care. From the shadow of the worship hall, a young fox showed its face.</p>
+                <p class="rd-stage-helpers"><span>New messenger</span><b>Fox</b></p><div class="rd-stage-cards"><img src="/images/ryusho-dabi/web/helper-swapper.webp" alt="" width="320" height="320" loading="lazy"></div></div>
+                </article>
+                <article class="rd-stage" id="stage-4" hidden>
+                <img class="rd-stage-scene" src="/images/ryusho-dabi/web/scene-04.webp" alt="" width="720" height="720" loading="lazy">
+                <div class="rd-stage-text"><p class="rd-stage-no">Stage 4</p><h3>The Grotto</h3>
+                <p>In the cliff to the west of the ritual court, a grotto opens its mouth. The falling god rolled in here, and the shock sent cracks running across the ceiling. Pebbles still trickle down, and the path to the small shrine at the back is half buried in fallen rock. Lay shards around a cracked spot, and the tremor brings the ceiling down: a great boulder falls and blocks the way. A young monkey went ahead into the dark to guide the keepers.</p>
+                <p class="rd-stage-helpers"><span>New messenger</span><b>Monkey</b></p><div class="rd-stage-cards"><img src="/images/ryusho-dabi/web/helper-guide.webp" alt="" width="320" height="320" loading="lazy"></div></div>
+                </article>
+                <article class="rd-stage" id="stage-5" hidden>
+                <img class="rd-stage-scene" src="/images/ryusho-dabi/web/scene-05.webp" alt="" width="720" height="720" loading="lazy">
+                <div class="rd-stage-text"><p class="rd-stage-no">Stage 5</p><h3>The Thunder God’s Door</h3>
+                <p>To the east of the ritual court, beside the road to the mountain, a great rock hung with a sacred rope stands split in two. It is a door of stone, broken open by the thunder of the falling god. The power of that thunder still lives in the stones around it. When a god whose body has passed a thunderstone returns to the sky, thunder falls from above and drives away whatever blocks the path. Under a scorched pine, a young boar was waiting with a drum and a sake jar on its back.</p>
+                <p class="rd-stage-helpers"><span>New messenger</span><b>Boar</b></p><div class="rd-stage-cards"><img src="/images/ryusho-dabi/web/helper-offer.webp" alt="" width="320" height="320" loading="lazy"></div></div>
+                </article>
+                <article class="rd-stage" id="stage-6" hidden>
+                <img class="rd-stage-scene" src="/images/ryusho-dabi/web/scene-06.webp" alt="" width="720" height="720" loading="lazy">
+                <div class="rd-stage-text"><p class="rd-stage-no">Stage 6</p><h3>The Dragon Cave</h3>
+                <p>Past the stone door, the road enters the Dragon Cave, which runs through the belly of a hill. The breath of the mountain wells up here, and they say this is where the Dragon-Serpent gods are born. Moonlight falls into the cave through a hole in the hilltop. It was here that the falling god let slip the orbs it was carrying. A dragon orb goes back to its god when a dragon’s body passes, and a serpent orb when a serpent’s body passes. From the rock shrine inside the cave came a young deer, carrying a shard it had scooped up on its antlers.</p>
+                <p class="rd-stage-helpers"><span>New messenger</span><b>Deer</b></p><div class="rd-stage-cards"><img src="/images/ryusho-dabi/web/helper-replace.webp" alt="" width="320" height="320" loading="lazy"></div></div>
+                </article>
+                <article class="rd-stage" id="stage-7" hidden>
+                <img class="rd-stage-scene" src="/images/ryusho-dabi/web/scene-07.webp" alt="" width="720" height="720" loading="lazy">
+                <div class="rd-stage-text"><p class="rd-stage-no">Stage 7</p><h3>The Wedded Rocks</h3>
+                <p>Beyond the Dragon Cave stand two rocks, one large and one small, joined by a sacred rope. These are the Wedded Rocks. The orbs that rolled out of the cave came to rest here two by two: dragon with dragon, serpent with serpent, dragon with serpent. Unless the body of one and the same god gathers up both, the pair will be torn apart. Out of the haze between the rocks came a tortoise, with the years carved into its shell.</p>
+                <p class="rd-stage-helpers"><span>New messenger</span><b>Tortoise</b></p><div class="rd-stage-cards"><img src="/images/ryusho-dabi/web/helper-seer.webp" alt="" width="320" height="320" loading="lazy"></div></div>
+                </article>
+                <article class="rd-stage" id="stage-8" hidden>
+                <img class="rd-stage-scene" src="/images/ryusho-dabi/web/scene-08.webp" alt="" width="720" height="720" loading="lazy">
+                <div class="rd-stage-text"><p class="rd-stage-no">Stage 8</p><h3>The Water Mirror</h3>
+                <p>A quiet pond, where the water that runs out of the Waterfall Pool gathers. The stone torii on its bank hangs upside down in the surface. Here the falling god came face to face with its own reflection, and could no longer tell which end was its head. Among the shards of this pond are some whose scales grow backwards, and some that are neither quite dragon nor quite serpent. In the shallows, a young crab raised its claws to greet the keepers.</p>
+                <p class="rd-stage-helpers"><span>New messenger</span><b>Crab</b></p><div class="rd-stage-cards"><img src="/images/ryusho-dabi/web/helper-extreme.webp" alt="" width="320" height="320" loading="lazy"></div></div>
+                </article>
+                <article class="rd-stage" id="stage-9" hidden>
+                <img class="rd-stage-scene" src="/images/ryusho-dabi/web/scene-09.webp" alt="" width="720" height="720" loading="lazy">
+                <div class="rd-stage-text"><p class="rd-stage-no">Stage 9</p><h3>The Waterfall Pool</h3>
+                <p>The water of the streams becomes a waterfall, hung with a sacred rope, and drops into the pool. After sixty years of drought, the fall is as thin as a thread. Even so, its spray turns to mist and hides the backs of the face-down shards. The god fell headlong down these falls, and lay for a while at the bottom of the pool. On mornings when the mist lifts, they say, scales still glint deep in the water. From there rose a carp, holding a pearl of the god.</p>
+                <p class="rd-stage-helpers"><span>New messenger</span><b>Carp</b></p><div class="rd-stage-cards"><img src="/images/ryusho-dabi/web/helper-match.webp" alt="" width="320" height="320" loading="lazy"></div></div>
+                </article>
+                <article class="rd-stage" id="stage-10" hidden>
+                <img class="rd-stage-scene" src="/images/ryusho-dabi/web/scene-10.webp" alt="" width="720" height="720" loading="lazy">
+                <div class="rd-stage-text"><p class="rd-stage-no">Stage 10</p><h3>Where the Streams Meet</h3>
+                <p>Two streams come down on either side of a rock and meet in a single current. In a small shrine on top of the rock, the god who shares out the water to the valley was enshrined. Now the streams have dwindled, and the stone basin in front of the shrine is dry. The body of the tumbling god was drawn by both streams, and split into a fork. What was parted is joined as it parted, and what came together is joined as one. On the rim of the dry basin, a frog croaked once.</p>
+                <p class="rd-stage-helpers"><span>New messenger</span><b>Frog</b></p><div class="rd-stage-cards"><img src="/images/ryusho-dabi/web/helper-rewind.webp" alt="" width="320" height="320" loading="lazy"></div></div>
+                </article>
+                <article class="rd-stage" id="stage-11" hidden>
+                <img class="rd-stage-scene" src="/images/ryusho-dabi/web/scene-11.webp" alt="" width="720" height="720" loading="lazy">
+                <div class="rd-stage-text"><p class="rd-stage-no">Stage 11</p><h3>The Ninety-Nine Bends</h3>
+                <p>Above the place where the streams meet, stone steps climb in bend after bend. At every corner stand a stone marker and a leaning lantern. It has long been said that the number of steps is never the same going up as coming down. As the god tumbled down these steps, it wound itself around its own body. A body that has coiled is sent home still coiled. When the keepers looked up, out of breath, a rabbit was bounding on ahead of them.</p>
+                <p class="rd-stage-helpers"><span>New messenger</span><b>Rabbit</b></p><div class="rd-stage-cards"><img src="/images/ryusho-dabi/web/helper-relay.webp" alt="" width="320" height="320" loading="lazy"></div></div>
+                </article>
+                <article class="rd-stage" id="stage-12" hidden>
+                <img class="rd-stage-scene" src="/images/ryusho-dabi/web/scene-12.webp" alt="" width="720" height="720" loading="lazy">
+                <div class="rd-stage-text"><p class="rd-stage-no">Stage 12</p><h3>The Sea of Clouds</h3>
+                <p>At the top of the Ninety-Nine Bends, a sea of clouds spreads out at your feet. The clouds pour over the rock shelf like a waterfall, settle on the flagstones and will not lift. For sixty years they have lain on the mountain without letting any rain fall on the valley. On the rock is a seat for welcoming the gods, marked off with four bamboo poles and a sacred rope. At the last Sixtieth Year, someone waited here for the god. From above the clouds, an eagle came gliding down.</p>
+                <p class="rd-stage-helpers"><span>New messenger</span><b>Eagle</b></p><div class="rd-stage-cards"><img src="/images/ryusho-dabi/web/helper-clear.webp" alt="" width="320" height="320" loading="lazy"></div></div>
+                </article>
+                <article class="rd-stage" id="stage-13" hidden>
+                <img class="rd-stage-scene" src="/images/ryusho-dabi/web/scene-13.webp" alt="" width="720" height="720" loading="lazy">
+                <div class="rd-stage-text"><p class="rd-stage-no">Stage 13</p><h3>The Head Peak</h3>
+                <p>The Head Peak is the summit of Mount Garyu. Beyond the torii on the cliff lies the way to the sky. At the last Sixtieth Year, the god tried to return from here, but the way did not open, and it tumbled down the mountain. One god alone stayed behind: it took its own tail in its mouth, became a ring, and held to the peak. Send this one god home, and the way to the sky will open and the rain will come back to the valley. In the shadow of the rocks a tiger roared, and called back the messengers whose work was done.</p>
+                <p class="rd-stage-helpers"><span>New messenger</span><b>Tiger</b></p><div class="rd-stage-cards"><img src="/images/ryusho-dabi/web/helper-restore.webp" alt="" width="320" height="320" loading="lazy"></div></div>
+                </article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="shinshi">
+        <div class="ab-wrap">
+            <h2>The higher you climb, the more messengers join you.</h2>
+            <p class="ab-measure">At first you bond with three: the Rat, the Rooster and the Ox. From Stage 2, one more joins at each stage, fifteen in all. When you play, set out three of the messengers you have bonded with, and call on each of them once. The messenger cards are printed in Japanese, with a picture of each power.</p>
+            <ul class="rd-helpers">
+            <li><img src="/images/ryusho-dabi/web/helper-number.webp" alt="Rat" width="320" height="320" loading="lazy"><span>Rat<small>From the start</small></span></li>
+            <li><img src="/images/ryusho-dabi/web/helper-mapper.webp" alt="Rooster" width="320" height="320" loading="lazy"><span>Rooster<small>From the start</small></span></li>
+            <li><img src="/images/ryusho-dabi/web/helper-stash.webp" alt="Ox" width="320" height="320" loading="lazy"><span>Ox<small>From the start</small></span></li>
+            <li><img src="/images/ryusho-dabi/web/helper-carrier.webp" alt="Crow" width="320" height="320" loading="lazy"><span>Crow<small>From Stage 2</small></span></li>
+            <li><img src="/images/ryusho-dabi/web/helper-swapper.webp" alt="Fox" width="320" height="320" loading="lazy"><span>Fox<small>From Stage 3</small></span></li>
+            <li><img src="/images/ryusho-dabi/web/helper-guide.webp" alt="Monkey" width="320" height="320" loading="lazy"><span>Monkey<small>From Stage 4</small></span></li>
+            <li><img src="/images/ryusho-dabi/web/helper-offer.webp" alt="Boar" width="320" height="320" loading="lazy"><span>Boar<small>From Stage 5</small></span></li>
+            <li><img src="/images/ryusho-dabi/web/helper-replace.webp" alt="Deer" width="320" height="320" loading="lazy"><span>Deer<small>From Stage 6</small></span></li>
+            <li><img src="/images/ryusho-dabi/web/helper-seer.webp" alt="Tortoise" width="320" height="320" loading="lazy"><span>Tortoise<small>From Stage 7</small></span></li>
+            <li><img src="/images/ryusho-dabi/web/helper-extreme.webp" alt="Crab" width="320" height="320" loading="lazy"><span>Crab<small>From Stage 8</small></span></li>
+            <li><img src="/images/ryusho-dabi/web/helper-match.webp" alt="Carp" width="320" height="320" loading="lazy"><span>Carp<small>From Stage 9</small></span></li>
+            <li><img src="/images/ryusho-dabi/web/helper-rewind.webp" alt="Frog" width="320" height="320" loading="lazy"><span>Frog<small>From Stage 10</small></span></li>
+            <li><img src="/images/ryusho-dabi/web/helper-relay.webp" alt="Rabbit" width="320" height="320" loading="lazy"><span>Rabbit<small>From Stage 11</small></span></li>
+            <li><img src="/images/ryusho-dabi/web/helper-clear.webp" alt="Eagle" width="320" height="320" loading="lazy"><span>Eagle<small>From Stage 12</small></span></li>
+            <li><img src="/images/ryusho-dabi/web/helper-restore.webp" alt="Tiger" width="320" height="320" loading="lazy"><span>Tiger<small>From Stage 13</small></span></li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="contents" class="rd-washi">
+        <div class="ab-wrap">
+            <h2>Contents</h2>
+            <ul class="rd-kit">
+                <li><span class="rd-kit-pics"><img src="/images/ryusho-dabi/web/card-head.webp" alt="" width="240" height="240" loading="lazy"><img src="/images/ryusho-dabi/web/card-a-dc4.webp" alt="" width="240" height="240" loading="lazy"><img src="/images/ryusho-dabi/web/helper-swapper.webp" alt="" width="320" height="320" loading="lazy"></span><span>Cards (70 × 70 mm)<b>118</b></span></li>
+                <li><span class="rd-kit-pics"><img src="/images/ryusho-dabi/web/token-egg-d.webp" alt="" width="160" height="161" loading="lazy"><img src="/images/ryusho-dabi/web/token-blast-egg.webp" alt="" width="160" height="161" loading="lazy"><img src="/images/ryusho-dabi/web/token-cloud.webp" alt="" width="160" height="160" loading="lazy"></span><span>Tokens<b>25</b></span></li>
+                <li><span class="rd-kit-pics"><img class="is-tag" src="/images/ryusho-dabi/web/token-hint.webp" alt="" width="101" height="300" loading="lazy"></span><span>Talismans<b>21</b></span></li>
+                <li><span class="rd-kit-pics"><img class="is-book" src="/images/ryusho-dabi/web/book-kokoroe.webp" alt="" width="360" height="359" loading="lazy"></span><span>Rulebook (84 pages, Japanese)<b>1</b></span></li>
+                <li><span class="rd-kit-pics"><img class="is-book" src="/images/ryusho-dabi/web/book-shidai.webp" alt="" width="360" height="359" loading="lazy"></span><span>Mission Book (84 pages, Japanese)<b>1</b></span></li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- The players' site. The "English homepage" QR code in the rulebook leads to this page -->
+    <section id="players">
+        <div class="ab-wrap rd-players">
+            <img src="/images/ryusho-dabi/web/scene-00.webp" alt="" width="1254" height="1254" loading="lazy">
+            <div>
+                <h2>Players’ pages</h2>
+                <p>Keep these open beside the board. The rules in English, all 65 missions in English, and a page for each messenger and mechanism are there for you to look up as you play.</p>
+                <p class="link-btns"><a class="link-btn" href="https://ryusho-dabi.pages.dev/en/">Players’ pages</a><a class="link-btn" href="https://ryusho-dabi.pages.dev/en/rules/">Rules</a><a class="link-btn" href="https://ryusho-dabi.pages.dev/en/dan/">Missions</a></p>
+                <h3>Try it without the game</h3>
+                <p>Play the first mission in your browser with a computer partner. The trial is in Japanese for now.</p>
+                <p class="link-btns"><a class="link-btn" href="https://ryusho-dabi.pages.dev/play/">Try it (Japanese)</a></p>
+            </div>
+        </div>
+    </section>
+
+    <section id="reservation" class="rd-deep">
+        <div class="ab-wrap">
+            <div class="rd-buy">
+                <img src="/images/ryusho-dabi/web/box.webp" alt="The DRAKE box" width="742" height="814" loading="lazy">
+                <div>
+                    <h2>Pre-orders</h2>
+                    <p>We will announce pre-orders and availability on this page and on X.</p>
+                    <p class="link-btns"><a class="link-btn" href="https://x.com/danjiriconcerto">X (Twitter)</a><a class="link-btn" href="/contact-en.html">Contact</a></p>
+                </div>
+            </div>
+
+            <dl class="ab-credits">
+                <div><dt>Game design</dt><dd>Zone</dd></div>
+                <div><dt>Production</dt><dd>Danjiri Concerto (Zone, Maya, Hinoki, Tazukuri)</dd></div>
+                <div><dt>Production lead</dt><dd>Zone</dd></div>
+                <div><dt>Artwork</dt><dd>Zone*</dd></div>
+            </dl>
+            <p class="ab-credits-note">* Generative AI was used for part of the artwork. Out of respect for artists, their work and their rights, we did not feed anyone else&rsquo;s work into it, either as source material or for additional training.</p>
         </div>
     </section>
 
@@ -37,5 +353,6 @@
     <script>
         loadHtml("footer-placeholder", "/footer-en.html");
     </script>
+    <script src="/ryusho-dabi/page.js"></script>
 </body>
 </html>

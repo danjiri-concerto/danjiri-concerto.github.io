@@ -3,13 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="龍翔蛇尾（りゅうしょうだび）| だんじり協奏曲の新作ボードゲーム。近日公開。">
+    <meta name="description" content="龍翔蛇尾（りゅうしょうだび）| 砕けた龍を、天へ還せ。1〜5人で遊ぶ、推理×龍つなぎの協力パズルゲーム。プレイ時間10〜30分。だんじり協奏曲の新作ボードゲーム。">
     <title>龍翔蛇尾</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&display=swap">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@600&display=swap&text=%E9%BE%8D%E7%BF%94%E8%9B%87%E5%B0%BE">
-    <link rel="stylesheet" href="/css/style.css?v=929f387e">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Yuji+Syuku&family=Noto+Sans+JP:wght@300;400;500;700&display=swap">
+    <link rel="stylesheet" href="/css/style.css?v=5cf2b82d">
     <link rel="icon" href="/images/logos/favicon-192.png" type="image/png">
     <link rel="apple-touch-icon" href="/images/logos/apple-touch-icon.png">
     <link rel="alternate" hreflang="ja" href="/ryusho-dabi/index.html">
@@ -18,18 +17,334 @@
     <script src="/line-break.js"></script>
     <script src="/device-detection.js"></script>
 </head>
-<body class="page-ryusho">
+<body class="page-ab page-rd">
     <div id="navbar-placeholder"></div>
 
-    <section id="hero-ryusho" class="page-hero">
-        <div class="hero-lore">
-            <p class="hero-lore-eyebrow">だんじり協奏曲 新作ボードゲーム</p>
-            <h2 class="hero-lore-title ryusho-title">龍翔蛇尾</h2>
-            <p class="ryusho-reading">りゅうしょうだび</p>
-            <div class="hero-lore-divider"></div>
-            <p class="ryusho-soon">Coming soon ...</p>
-            <a class="ryusho-site-link" href="https://ryusho-dabi.pages.dev/">祀り手の頁へ</a>
-            <p class="ryusho-site-note">龍翔蛇尾で遊ぶ方へ</p>
+    <section id="hero-rd">
+        <div class="ab-wrap rd-hero">
+            <div class="rd-hero-text">
+                <h2 class="rd-title"><img src="/images/ryusho-dabi/web/seal.webp" alt="龍翔蛇尾" width="880" height="262"></h2>
+                <p class="rd-reading">りゅうしょうだび<span lang="en">DRAKE</span></p>
+                <p class="ab-catch">砕けた龍を、天へ還せ！</p>
+                <p class="rd-genre">推理×龍つなぎの、協力パズルゲーム</p>
+                <dl class="ab-facts">
+                    <div><dt>人数</dt><dd>1〜5人</dd></div>
+                    <div><dt>時間</dt><dd>10〜30分</dd></div>
+                    <div><dt>複雑度</dt><dd>2.0 / 5</dd></div>
+                </dl>
+                <p class="ab-actions"><a class="ab-button" href="#ryu">遊び方を見る</a><a class="link-btn" href="https://ryusho-dabi.pages.dev/">祀り手の頁（遊ぶ人へ）</a><a class="link-btn" href="https://ryusho-dabi.pages.dev/play/">ブラウザで試しに遊ぶ</a></p>
+            </div>
+            <img class="rd-boxfan" src="/images/ryusho-dabi/web/box-fan.webp" alt="龍翔蛇尾の箱と、扇に開いた札" width="1542" height="1113">
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="ab-wrap ab-lead">
+            <h2>欠片を据え直し、頭と尾を繋ぐ。</h2>
+            <p>龍翔蛇尾は、1〜5人で遊ぶ協力ゲームです。祀り手は、山から落ちて砕けた龍蛇神の欠片を、結界に一枚ずつ据え直し、頭から尾までを繋いで、神を天へ還します。自分の手札は、自分にだけ見えません。仲間が出す札と置き方から、考えを察し合います。</p>
+            <div class="ab-pv"><iframe src="https://www.youtube-nocookie.com/embed/nLBWixxvjss" title="【PV】龍翔蛇尾（りゅうしょうだび）｜砕けた龍を天へ還す協力パズル" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+        </div>
+    </section>
+
+    <!-- 物語: 心得書の序と同じ 4 つの場面（文は drake-testplay の worldview_terms.STORY。絵は拓本） -->
+    <section id="story" class="rd-washi">
+        <div class="ab-wrap">
+            <h2 class="rd-story-head">六十年前、<br>天へ還れなかった龍がいた。</h2>
+            <ol class="rd-emaki">
+                <li>
+                    <img src="/images/ryusho-dabi/web/story-1.webp" alt="満月の夜、山の上の空を、龍の姿の神が渡っていく拓本の絵" width="725" height="471" loading="lazy">
+                    <div>
+                        <h3><span class="rd-kaku">壹</span>式年</h3>
+                        <p>谷を潤す水の神、<b><ruby>龍蛇神<rt>たつへびのかみ</rt></ruby></b>は、六十年に一度の式年に、天から<ruby>臥龍岳<rt>がりゅうだけ</rt></ruby>へ降りる。地に近づくほど<ruby>神威<rt>しんい</rt></ruby>を失い、尾はとうとう蛇になる。これが<ruby>龍翔蛇尾<rt>りゅうしょうだび</rt></ruby>の神である。</p>
+                        <p>天への道が開くのは式年だけで、神の帰り道を整えるのが、麓の里・<ruby>尾ノ里<rt>おのさと</rt></ruby>の<b>神送り</b>である。</p>
+                    </div>
+                </li>
+                <li>
+                    <img src="/images/ryusho-dabi/web/story-2.webp" alt="神が山の斜面を転げ落ち、石畳を打って欠片が散る拓本の絵" width="880" height="577" loading="lazy">
+                    <div>
+                        <h3><span class="rd-kaku">貳</span>落ちた神</h3>
+                        <p>前の式年に、神送りは行われなかった。帰り道を失った神は山から転げ落ち、神域ごとに石畳を打ち、<ruby>分け御霊<rt>わけみたま</rt></ruby>を残した。</p>
+                    </div>
+                </li>
+                <li>
+                    <img src="/images/ryusho-dabi/web/story-3.webp" alt="五間四方の石畳に、割れた龍の体が欠片となって埋まり、里人がそれを伏せていく拓本の絵" width="880" height="579" loading="lazy">
+                    <div>
+                        <h3><span class="rd-kaku">參</span>封じられた欠片</h3>
+                        <p>石になった<ruby>御身<rt>おんみ</rt></ruby>は、敷石にめり込んだまま目地で割れて、<b><ruby>欠片<rt>かけら</rt></ruby></b>になった。<ruby>御頭<rt>みかしら</rt></ruby>と<ruby>御尾<rt>みお</rt></ruby>だけは、<ruby>神宝<rt>しんぽう</rt></ruby>が神威を鎮めて、割れずに残った。生き残った里人は、割れ目から漏れる神威を見ぬよう、欠片を伏せて封じ、御頭と御尾は落ちた所に祀った。それから六十年、谷には雨が降らない。</p>
+                    </div>
+                </li>
+                <li>
+                    <img src="/images/ryusho-dabi/web/story-4.webp" alt="古い書を手にした子どもたちと、鼠・鷄・牛の子が、夜の山へ向かう拓本の絵" width="880" height="573" loading="lazy">
+                    <div>
+                        <h3><span class="rd-kaku">肆</span>今年の式年</h3>
+                        <p>今年が、ふたたびの式年である。<b><ruby>祀り手<rt>まつりて</rt></ruby></b>（あなたたち）は、蔵から出てきた古い<b><ruby>次第書<rt>しだいがき</rt></ruby></b>を手に、神域を麓から山頂へ巡る。神域ごとに結界を組み、欠片を一枚ずつ据え直し、御頭と御尾をつないで、神を天へ<ruby>還<rt>かえ</rt></ruby>す。</p>
+                    </div>
+                </li>
+            </ol>
+        </div>
+    </section>
+
+    <!-- 遊び方 1: 繋ぐ（列は、見えたときに御頭から御尾へ順に灯る） -->
+    <section id="ryu">
+        <div class="ab-wrap">
+            <h2>ばらばらの石が、一柱の龍になる。</h2>
+            <p class="ab-measure">結界（5×5 の敷石）に伏せて封じられた欠片を、一枚ずつ据え直し、同じ神宝の御頭から御尾までを繋ぎます。神宝は勾玉・剣・鏡の三つ。すべての柱が繋がれば、龍蛇神は天へ還ります。</p>
+            <figure class="rd-chain">
+                <ol aria-label="御頭、龍の5、龍の4、龍から蛇への切り替わりの3、蛇の2、蛇の1、御尾の順に繋いだ列">
+                    <li class="is-end"><img src="/images/ryusho-dabi/web/card-head.webp" alt="" width="240" height="240" style="--r: -90deg" loading="lazy"><b></b><span>御頭</span></li>
+                    <li class="is-d"><img src="/images/ryusho-dabi/web/card-a-di5.webp" alt="" width="240" height="240" loading="lazy"><b>5</b><span>龍</span></li>
+                    <li class="is-d"><img src="/images/ryusho-dabi/web/card-a-di4.webp" alt="" width="240" height="240" loading="lazy"><b>4</b><span>龍</span></li>
+                    <li class="is-ds"><img src="/images/ryusho-dabi/web/card-ds-i3.webp" alt="" width="240" height="240" loading="lazy"><b>3</b><span>龍→蛇</span></li>
+                    <li class="is-s"><img src="/images/ryusho-dabi/web/card-a-si2.webp" alt="" width="240" height="240" loading="lazy"><b>2</b><span>蛇</span></li>
+                    <li class="is-s"><img src="/images/ryusho-dabi/web/card-a-si1.webp" alt="" width="240" height="240" loading="lazy"><b>1</b><span>蛇</span></li>
+                    <li class="is-end"><img src="/images/ryusho-dabi/web/card-tail.webp" alt="" width="240" height="240" style="--r: 90deg" loading="lazy"><b></b><span>御尾</span></li>
+                </ol>
+                <figcaption>御頭の側から読むと、神威は 5 → 4 → 3 → 2 → 1。龍から蛇へ、一度だけ変わる。</figcaption>
+            </figure>
+            <div class="rd-laws">
+                <div><h3><span class="rd-kaku">壹</span>神威は、同じか下がる</h3><p>欠片の数字は、その神の強さ（神威）。御頭から読んで、上がってはいけません。</p></div>
+                <div><h3><span class="rd-kaku">貳</span>龍から蛇へは、一度だけ</h3><p>はじめは龍、途中から蛇。蛇から龍へは戻れません。</p></div>
+                <div><h3><span class="rd-kaku">參</span>破ると、穢れが残る</h3><p>決まりを破っても据えられますが、その神に穢れが残ります。穢れなく還せば、その段を果たせます。</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 遊び方 2: 察し合う。懐は、自分からは裏・仲間からは表 -->
+    <section id="sassuru" class="rd-deep">
+        <div class="ab-wrap">
+            <h2>しゃべらずに、通じ合う。</h2>
+            <p class="ab-measure">手札（懐）の欠片は、自分には裏しか見えず、仲間には表が見えます。中身は口にしません。入れる場所も、出す札も、仲間へのヒントになります。</p>
+            <div class="rd-thoughts" aria-hidden="true"><p>ここに入れた、<br>ということは……</p><p>誰も止めない。<br>出していいのかな</p><p>あの人、あぶなそう。<br>ヒントを出そう</p></div>
+            <div class="rd-hands">
+                <figure>
+                    <div class="rd-fan" role="img" aria-label="自分から見た懐。4枚とも裏で、龍か蛇か・形しか分からない"><img src="/images/ryusho-dabi/web/card-back-si.webp" alt="" width="240" height="240" loading="lazy"><img src="/images/ryusho-dabi/web/card-back-sc.webp" alt="" width="240" height="240" loading="lazy"><img src="/images/ryusho-dabi/web/card-back-dc.webp" alt="" width="240" height="240" loading="lazy"><img src="/images/ryusho-dabi/web/card-back-di.webp" alt="" width="240" height="240" loading="lazy"></div>
+                    <figcaption><b>自分から</b>裏しか見えない。龍か蛇か、形だけが分かる</figcaption>
+                </figure>
+                <figure>
+                    <div class="rd-fan" role="img" aria-label="仲間から見た同じ懐。表の神威の数字まで見える"><img src="/images/ryusho-dabi/web/card-a-si1.webp" alt="" width="240" height="240" loading="lazy"><img src="/images/ryusho-dabi/web/card-a-sc2.webp" alt="" width="240" height="240" loading="lazy"><img src="/images/ryusho-dabi/web/card-a-dc4.webp" alt="" width="240" height="240" loading="lazy"><img src="/images/ryusho-dabi/web/card-a-di5.webp" alt="" width="240" height="240" loading="lazy"></div>
+                    <figcaption><b>仲間から</b>表の神威まで見える。でも、教えてはいけない</figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <!-- 遊び方 3: 手番の行動（心得書の木札 い・ろ・は・に） -->
+    <section id="rule">
+        <div class="ab-wrap">
+            <h2>手番には、四つのうち一つ。</h2>
+            <p class="ab-measure">一人ずつ時計回りに手番を行います。パスはありません。</p>
+            <ol class="rd-acts">
+                <li><span class="rd-tag">い</span><div><h3>欠片を据える</h3><p>懐から1枚選び、御頭か御尾から繋がっている所の先に据えます。そこに伏せてあった欠片は、伏せたまま自分の懐へ。</p></div></li>
+                <li><span class="rd-tag">ろ</span><div><h3>託す・替える</h3><p>御札を1つ払い、伏せた欠片を自分だけ見て仲間の懐の1枚と取り替える（託す）か、自分の懐の1枚と見ずに取り替えます（替える）。</p></div></li>
+                <li><span class="rd-tag">は</span><div><h3>神使を頼る</h3><p>場に並んだ3体の神使のどれかの力を借ります。1体につき1回きり。</p></div></li>
+                <li><span class="rd-tag">に</span><div><h3>神鳴石を使う</h3><p>五の舞台「鳴神の岩戸」から加わる、神鳴りで行く手を開く石です。</p></div></li>
+            </ol>
+            <h3 class="rd-sub">神の還り方</h3>
+            <p class="ab-measure">すべての柱が還ったら、穢れを数えます。穢れがなければ、その段を果たして次の段へ。御札を余らせるほど、晴れやかに還ります。</p>
+            <ul class="rd-kaeri">
+                <li class="is-best"><b>瑞雲</b><span>穢れ 0・御札を段の数より多く余らせた</span></li>
+                <li class="is-good"><b>天翔</b><span>穢れ 0・御札を余らせた</span></li>
+                <li class="is-good"><b>還御</b><span>穢れ 0</span></li>
+                <li><b>暁還</b><span>穢れ 1〜2</span></li>
+                <li><b>半還</b><span>穢れ 3〜5</span></li>
+                <li><b>不還</b><span>穢れ 6 以上</span></li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- 段ごとに変わる結界と、十三の舞台（絵図の目印を押すと、その舞台の景色と物語） -->
+    <section id="kekkai" class="rd-deep">
+        <div class="ab-wrap">
+            <h2>段ごとに変わる、65の結界。</h2>
+            <p class="ab-measure">結び石の置き方も、岩・鳥居・雲などの仕掛けも、段ごとに変わります。盤面と仕掛けがまったく同じ段は、ひとつもありません。</p>
+            <ul class="rd-boards">
+            <li><img src="/images/ryusho-dabi/web/board-01.webp" alt="" width="360" height="360" loading="lazy"><span>一の段「発端」</span></li>
+            <li><img src="/images/ryusho-dabi/web/board-06.webp" alt="" width="360" height="360" loading="lazy"><span>六の段「門前」</span></li>
+            <li><img src="/images/ryusho-dabi/web/board-12.webp" alt="" width="360" height="360" loading="lazy"><span>十二の段「直会」</span></li>
+            <li><img src="/images/ryusho-dabi/web/board-19.webp" alt="" width="360" height="360" loading="lazy"><span>十九の段「連鎖」</span></li>
+            <li><img src="/images/ryusho-dabi/web/board-24.webp" alt="" width="360" height="360" loading="lazy"><span>二十四の段「遷座」</span></li>
+            <li><img src="/images/ryusho-dabi/web/board-30.webp" alt="" width="360" height="360" loading="lazy"><span>三十の段「龍脈」</span></li>
+            <li><img src="/images/ryusho-dabi/web/board-37.webp" alt="" width="360" height="360" loading="lazy"><span>三十七の段「反転」</span></li>
+            <li><img src="/images/ryusho-dabi/web/board-44.webp" alt="" width="360" height="360" loading="lazy"><span>四十四の段「<ruby>白蛇<rt>はくじゃ</rt></ruby>」</span></li>
+            <li><img src="/images/ryusho-dabi/web/board-50.webp" alt="" width="360" height="360" loading="lazy"><span>五十の段「<ruby>八岐<rt>やまた</rt></ruby>」</span></li>
+            <li><img src="/images/ryusho-dabi/web/board-56.webp" alt="" width="360" height="360" loading="lazy"><span>五十六の段「雲上」</span></li>
+            <li><img src="/images/ryusho-dabi/web/board-61.webp" alt="" width="360" height="360" loading="lazy"><span>六十一の段「<ruby>満願<rt>まんがん</rt></ruby>」</span></li>
+            <li><img src="/images/ryusho-dabi/web/board-65.webp" alt="" width="360" height="360" loading="lazy"><span>六十五の段「昇天」</span></li>
+            </ul>
+            <h2 class="rd-next">十三の舞台を、麓から山頂へ。</h2>
+            <p class="ab-measure">臥龍岳には、麓の尾ノ里から山頂の頭ノ峰まで、十三の舞台があります。一つの舞台に五つの段。絵図の番号を押すと、その舞台の景色が見られます。</p>
+            <div class="rd-mountain">
+                <div class="rd-map">
+                <img src="/images/ryusho-dabi/web/map.webp" alt="" width="1100" height="1100" loading="lazy">
+                <span class="rd-village" style="--x: 23.92; --y: 91.71">尾ノ里</span>
+                <button type="button" class="rd-mark" style="--x: 52.63; --y: 89.71" aria-controls="stage-1" aria-label="一の舞台　落ちた跡" aria-pressed="true">一</button>
+                <button type="button" class="rd-mark" style="--x: 44.66; --y: 81.98" aria-controls="stage-2" aria-label="二の舞台　参道" aria-pressed="false">二</button>
+                <button type="button" class="rd-mark" style="--x: 51.44; --y: 72.97" aria-controls="stage-3" aria-label="三の舞台　斎庭" aria-pressed="false">三</button>
+                <button type="button" class="rd-mark" style="--x: 26.32; --y: 74.56" aria-controls="stage-4" aria-label="四の舞台　岩屋" aria-pressed="false">四</button>
+                <button type="button" class="rd-mark" style="--x: 67.78; --y: 65.55" aria-controls="stage-5" aria-label="五の舞台　鳴神の岩戸" aria-pressed="false">五</button>
+                <button type="button" class="rd-mark" style="--x: 28.87; --y: 62.36" aria-controls="stage-6" aria-label="六の舞台　龍穴" aria-pressed="false">六</button>
+                <button type="button" class="rd-mark" style="--x: 22.73; --y: 50.08" aria-controls="stage-7" aria-label="七の舞台　夫婦岩" aria-pressed="false">七</button>
+                <button type="button" class="rd-mark" style="--x: 47.05; --y: 53.27" aria-controls="stage-8" aria-label="八の舞台　水鏡" aria-pressed="false">八</button>
+                <button type="button" class="rd-mark" style="--x: 74.56; --y: 58.61" aria-controls="stage-9" aria-label="九の舞台　滝の淵" aria-pressed="false">九</button>
+                <button type="button" class="rd-mark" style="--x: 65.39; --y: 43.70" aria-controls="stage-10" aria-label="十の舞台　沢の出合" aria-pressed="false">十</button>
+                <button type="button" class="rd-mark" style="--x: 52.63; --y: 40.27" aria-controls="stage-11" aria-label="十一の舞台　九十九折" aria-pressed="false">十一</button>
+                <button type="button" class="rd-mark" style="--x: 39.87; --y: 35.49" aria-controls="stage-12" aria-label="十二の舞台　雲海" aria-pressed="false">十二</button>
+                <button type="button" class="rd-mark" style="--x: 67.78; --y: 25.92" aria-controls="stage-13" aria-label="十三の舞台　頭ノ峰" aria-pressed="false">十三</button>
+                </div>
+                <div class="rd-stages">
+                <article class="rd-stage" id="stage-1">
+                <img class="rd-stage-scene" src="/images/ryusho-dabi/web/scene-01.webp" alt="" width="1254" height="1254" loading="lazy">
+                <div class="rd-stage-text"><p class="rd-stage-no">一の舞台</p><h3>落ちた跡</h3>
+                <p>麓の境内。前の式年に、山頂から転げ落ちた神の、最後の<ruby>分け御霊<rt>わけみたま</rt></ruby>が止まった所である。石畳は割れて沈み、鳥居は倒れ、伏せた欠片のあいだに、<ruby>御頭<rt>みかしら</rt></ruby>と<ruby>御尾<rt>みお</rt></ruby>だけが、あの日のまま祀られている。ここから、神が落ちてきた道を逆にたどり、山頂を目指す。崩れた社に残っていた鼠・鷄・牛の子が、神の形見を身に着けて、祀り手のあとをついてきた。</p>
+                <p class="rd-stage-helpers"><span>はじめに縁を結ぶ神使</span><b>鼠・鷄・牛</b></p><div class="rd-stage-cards"><img src="/images/ryusho-dabi/web/helper-number.webp" alt="" width="320" height="320" loading="lazy"><img src="/images/ryusho-dabi/web/helper-mapper.webp" alt="" width="320" height="320" loading="lazy"><img src="/images/ryusho-dabi/web/helper-stash.webp" alt="" width="320" height="320" loading="lazy"></div></div>
+                </article>
+                <article class="rd-stage" id="stage-2" hidden>
+                <img class="rd-stage-scene" src="/images/ryusho-dabi/web/scene-02.webp" alt="" width="720" height="720" loading="lazy">
+                <div class="rd-stage-text"><p class="rd-stage-no">二の舞台</p><h3>参道</h3>
+                <p>境内から山へ向かう参道。神は鳥居をなぎ倒し、大岩をはね飛ばしながら、石段を転げ落ちた。道のあちこちを、その岩が塞いでいる。参道の鳥居は、二つで一対に建てられた。一方をくぐった者は、もう一方から出る、神の通り道である。倒れずに残った対の鳥居が、まだいくつかある。その笠木の上から、一羽の烏の子が、祀り手を見下ろしていた。</p>
+                <p class="rd-stage-helpers"><span>新たに縁を結ぶ神使</span><b>烏</b></p><div class="rd-stage-cards"><img src="/images/ryusho-dabi/web/helper-carrier.webp" alt="" width="320" height="320" loading="lazy"></div></div>
+                </article>
+                <article class="rd-stage" id="stage-3" hidden>
+                <img class="rd-stage-scene" src="/images/ryusho-dabi/web/scene-03.webp" alt="" width="720" height="720" loading="lazy">
+                <div class="rd-stage-text"><p class="rd-stage-no">三の舞台</p><h3><ruby>斎庭<rt>ゆにわ</rt></ruby></h3>
+                <p>石段を登りきると、拝殿の前の斎庭に出る。神を迎えて祀るための庭で、前の前の式年には、ここで御神酒が供えられ、灯籠に火が入った。いま、灯籠は冷えたまま並び、<ruby>瓶子<rt>へいし</rt></ruby>には百二十年前の酒が残っている。次第書には、この庭での祀りの次第が、ことのほか細かく書かれていた。拝殿の陰から、狐の子が顔を出した。</p>
+                <p class="rd-stage-helpers"><span>新たに縁を結ぶ神使</span><b>狐</b></p><div class="rd-stage-cards"><img src="/images/ryusho-dabi/web/helper-swapper.webp" alt="" width="320" height="320" loading="lazy"></div></div>
+                </article>
+                <article class="rd-stage" id="stage-4" hidden>
+                <img class="rd-stage-scene" src="/images/ryusho-dabi/web/scene-04.webp" alt="" width="720" height="720" loading="lazy">
+                <div class="rd-stage-text"><p class="rd-stage-no">四の舞台</p><h3>岩屋</h3>
+                <p>斎庭の西の崖に、岩屋が口を開けている。落ちてきた神はここへ転げ込み、その響きで、岩屋の天井にはひびが走った。いまも小石がこぼれ、奥の祠へ続く道は、崩れた岩に埋もれかけている。まわりに欠片を据えれば、その響きで天井が崩れ、大岩が落ちて道を塞ぐ。暗がりの中を、猿の子が先に立って案内した。</p>
+                <p class="rd-stage-helpers"><span>新たに縁を結ぶ神使</span><b>猿</b></p><div class="rd-stage-cards"><img src="/images/ryusho-dabi/web/helper-guide.webp" alt="" width="320" height="320" loading="lazy"></div></div>
+                </article>
+                <article class="rd-stage" id="stage-5" hidden>
+                <img class="rd-stage-scene" src="/images/ryusho-dabi/web/scene-05.webp" alt="" width="720" height="720" loading="lazy">
+                <div class="rd-stage-text"><p class="rd-stage-no">五の舞台</p><h3><ruby>鳴神の岩戸<rt>なるかみのいわと</rt></ruby></h3>
+                <p>斎庭の東、山へ向かう道の脇に、しめ縄を張った大岩が、二つに割れて立つ。落ちていく神が鳴らした神鳴りに割られた、岩の戸である。まわりの石には、いまも神鳴りの力が宿っている。この<ruby>神鳴石<rt>かみなりいし</rt></ruby>を通った柱が天へ還ると、天から神鳴りが落ちて、行く手を塞ぐ物を退ける。焼けた松の下で、太鼓と瓶子を背負った猪の子が待っていた。</p>
+                <p class="rd-stage-helpers"><span>新たに縁を結ぶ神使</span><b>猪</b></p><div class="rd-stage-cards"><img src="/images/ryusho-dabi/web/helper-offer.webp" alt="" width="320" height="320" loading="lazy"></div></div>
+                </article>
+                <article class="rd-stage" id="stage-6" hidden>
+                <img class="rd-stage-scene" src="/images/ryusho-dabi/web/scene-06.webp" alt="" width="720" height="720" loading="lazy">
+                <div class="rd-stage-text"><p class="rd-stage-no">六の舞台</p><h3><ruby>龍穴<rt>りゅうけつ</rt></ruby></h3>
+                <p>岩戸を過ぎた道は、丘の腹を貫く龍穴へ入る。山の気が湧き出る、龍蛇神の生まれ出る所と言い伝えられ、丘の上に開いた穴から、洞の中へ月の光が落ちる。落ちてきた神は、ここで、身に抱えていた玉を取り落とした。玉は、龍の玉は龍の御身が、蛇の玉は蛇の御身が通れば、その身に還る。洞の中の岩の社から、鹿の子が、角で欠片を<ruby>掬<rt>すく</rt></ruby>い上げて運んできた。</p>
+                <p class="rd-stage-helpers"><span>新たに縁を結ぶ神使</span><b>鹿</b></p><div class="rd-stage-cards"><img src="/images/ryusho-dabi/web/helper-replace.webp" alt="" width="320" height="320" loading="lazy"></div></div>
+                </article>
+                <article class="rd-stage" id="stage-7" hidden>
+                <img class="rd-stage-scene" src="/images/ryusho-dabi/web/scene-07.webp" alt="" width="720" height="720" loading="lazy">
+                <div class="rd-stage-text"><p class="rd-stage-no">七の舞台</p><h3><ruby>夫婦岩<rt>めおといわ</rt></ruby></h3>
+                <p>龍穴を抜けると、しめ縄で結ばれた大小二つの岩が並ぶ。夫婦岩である。転がり出た神の玉は、ここで二つずつ寄り添って止まった。龍の玉と龍の玉、蛇の玉と蛇の玉、龍の玉と蛇の玉。寄り添う二つは、同じ一柱の御身で拾ってやらねば、引き離されてしまう。岩のあいだの霞の中から、甲羅に年月を刻んだ龜が現れた。</p>
+                <p class="rd-stage-helpers"><span>新たに縁を結ぶ神使</span><b>龜</b></p><div class="rd-stage-cards"><img src="/images/ryusho-dabi/web/helper-seer.webp" alt="" width="320" height="320" loading="lazy"></div></div>
+                </article>
+                <article class="rd-stage" id="stage-8" hidden>
+                <img class="rd-stage-scene" src="/images/ryusho-dabi/web/scene-08.webp" alt="" width="720" height="720" loading="lazy">
+                <div class="rd-stage-text"><p class="rd-stage-no">八の舞台</p><h3><ruby>水鏡<rt>みずかがみ</rt></ruby></h3>
+                <p>滝の淵から流れ出た水が溜まる、静かな池。水面には、岸の石の鳥居が逆さに映る。落ちてきた神は、ここで水に映った己の姿と向き合い、どちらが頭か分からなくなった。この池の欠片には、鱗が逆さに生えた物や、龍とも蛇ともつかぬ物がまじる。浅瀬で、蟹の子が<ruby>鋏<rt>はさみ</rt></ruby>を上げて祀り手を迎えた。</p>
+                <p class="rd-stage-helpers"><span>新たに縁を結ぶ神使</span><b>蟹</b></p><div class="rd-stage-cards"><img src="/images/ryusho-dabi/web/helper-extreme.webp" alt="" width="320" height="320" loading="lazy"></div></div>
+                </article>
+                <article class="rd-stage" id="stage-9" hidden>
+                <img class="rd-stage-scene" src="/images/ryusho-dabi/web/scene-09.webp" alt="" width="720" height="720" loading="lazy">
+                <div class="rd-stage-text"><p class="rd-stage-no">九の舞台</p><h3>滝の淵</h3>
+                <p>沢の水が、しめ縄を張った滝となって淵へ落ちる。六十年の日照りで、滝は糸のように細い。それでも飛沫は霧となり、伏せた欠片の裏を隠す。神は、この滝を真っ逆さまに落ち、しばらく淵の底に沈んでいた。霧の晴れた朝には、いまも水の底に鱗が光るという。そこから、神の珠を抱えた鯉が浮かび上がった。</p>
+                <p class="rd-stage-helpers"><span>新たに縁を結ぶ神使</span><b>鯉</b></p><div class="rd-stage-cards"><img src="/images/ryusho-dabi/web/helper-match.webp" alt="" width="320" height="320" loading="lazy"></div></div>
+                </article>
+                <article class="rd-stage" id="stage-10" hidden>
+                <img class="rd-stage-scene" src="/images/ryusho-dabi/web/scene-10.webp" alt="" width="720" height="720" loading="lazy">
+                <div class="rd-stage-text"><p class="rd-stage-no">十の舞台</p><h3>沢の出合</h3>
+                <p>二つの沢が、岩の両側から落ちて出合い、一本の流れになる。岩の上の小さな社には、谷へ水を分ける<ruby>水分<rt>みくまり</rt></ruby>の神が祀られていた。いまは沢の水も細り、社の前の手水鉢は乾いている。転げ落ちた神の御身は、二つの沢に引かれて、二股に裂けた。分かれた物は分かれたまま、合わさる物は合わさるままに、つなぎ直す。乾いた手水鉢の縁で、蛙が一声鳴いた。</p>
+                <p class="rd-stage-helpers"><span>新たに縁を結ぶ神使</span><b>蛙</b></p><div class="rd-stage-cards"><img src="/images/ryusho-dabi/web/helper-rewind.webp" alt="" width="320" height="320" loading="lazy"></div></div>
+                </article>
+                <article class="rd-stage" id="stage-11" hidden>
+                <img class="rd-stage-scene" src="/images/ryusho-dabi/web/scene-11.webp" alt="" width="720" height="720" loading="lazy">
+                <div class="rd-stage-text"><p class="rd-stage-no">十一の舞台</p><h3><ruby>九十九折<rt>つづらおり</rt></ruby></h3>
+                <p>沢の出合から上は、折り返し折り返し登る九十九折の石段。曲がり角ごとに、石の標と傾いた灯籠が立つ。石段の数は、登るときと下るときで合わないと、昔から言われてきた。神は石段を転げながら、自らの身に巻きついて落ちた。とぐろを巻いた御身は、巻いたまま還してやる。息を切らして見上げると、兎が跳ねるように先へ登っていく。</p>
+                <p class="rd-stage-helpers"><span>新たに縁を結ぶ神使</span><b>兎</b></p><div class="rd-stage-cards"><img src="/images/ryusho-dabi/web/helper-relay.webp" alt="" width="320" height="320" loading="lazy"></div></div>
+                </article>
+                <article class="rd-stage" id="stage-12" hidden>
+                <img class="rd-stage-scene" src="/images/ryusho-dabi/web/scene-12.webp" alt="" width="720" height="720" loading="lazy">
+                <div class="rd-stage-text"><p class="rd-stage-no">十二の舞台</p><h3>雲海</h3>
+                <p>九十九折を登りきると、足もとに雲の海が広がる。雲は岩棚を越えて滝のように流れ、敷石にかかって晴れない。六十年、雲は山の上に溜まったまま、谷へ雨を降らせていない。岩の上には、四本の竹としめ縄で囲んだ神迎えの座。前の式年に、ここで神を待った者がいたのだ。雲の上から、鷲が舞い降りた。</p>
+                <p class="rd-stage-helpers"><span>新たに縁を結ぶ神使</span><b>鷲</b></p><div class="rd-stage-cards"><img src="/images/ryusho-dabi/web/helper-clear.webp" alt="" width="320" height="320" loading="lazy"></div></div>
+                </article>
+                <article class="rd-stage" id="stage-13" hidden>
+                <img class="rd-stage-scene" src="/images/ryusho-dabi/web/scene-13.webp" alt="" width="720" height="720" loading="lazy">
+                <div class="rd-stage-text"><p class="rd-stage-no">十三の舞台</p><h3>頭ノ峰</h3>
+                <p>臥龍岳の頂、<ruby>頭ノ峰<rt>かしらのみね</rt></ruby>。崖の上の鳥居の先が、天への道である。前の式年、神はここで天へ還ろうとして道が開かず、山を転げ落ちた。ただ一柱、己の尾を咥えて環になり、峰に留まった神がいる。この一柱を還せば、天への道が開き、谷に雨が戻る。峰の岩陰で虎が吼え、頼り終えた神使たちを呼び戻した。</p>
+                <p class="rd-stage-helpers"><span>新たに縁を結ぶ神使</span><b>虎</b></p><div class="rd-stage-cards"><img src="/images/ryusho-dabi/web/helper-restore.webp" alt="" width="320" height="320" loading="lazy"></div></div>
+                </article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="shinshi">
+        <div class="ab-wrap">
+            <h2>登るたび、神使が仲間になる。</h2>
+            <p class="ab-measure">はじめに縁を結ぶのは、鼠・鷄・牛の3体。二の舞台から、舞台ごとに1体ずつ増えて、15体になります。遊ぶときは、縁を結んだ神使から3体を場に並べ、それぞれ1回ずつ頼れます。</p>
+            <ul class="rd-helpers">
+            <li><img src="/images/ryusho-dabi/web/helper-number.webp" alt="鼠" width="320" height="320" loading="lazy"><span>鼠<small>はじめから</small></span></li>
+            <li><img src="/images/ryusho-dabi/web/helper-mapper.webp" alt="鷄" width="320" height="320" loading="lazy"><span>鷄<small>はじめから</small></span></li>
+            <li><img src="/images/ryusho-dabi/web/helper-stash.webp" alt="牛" width="320" height="320" loading="lazy"><span>牛<small>はじめから</small></span></li>
+            <li><img src="/images/ryusho-dabi/web/helper-carrier.webp" alt="烏" width="320" height="320" loading="lazy"><span>烏<small>二の舞台から</small></span></li>
+            <li><img src="/images/ryusho-dabi/web/helper-swapper.webp" alt="狐" width="320" height="320" loading="lazy"><span>狐<small>三の舞台から</small></span></li>
+            <li><img src="/images/ryusho-dabi/web/helper-guide.webp" alt="猿" width="320" height="320" loading="lazy"><span>猿<small>四の舞台から</small></span></li>
+            <li><img src="/images/ryusho-dabi/web/helper-offer.webp" alt="猪" width="320" height="320" loading="lazy"><span>猪<small>五の舞台から</small></span></li>
+            <li><img src="/images/ryusho-dabi/web/helper-replace.webp" alt="鹿" width="320" height="320" loading="lazy"><span>鹿<small>六の舞台から</small></span></li>
+            <li><img src="/images/ryusho-dabi/web/helper-seer.webp" alt="龜" width="320" height="320" loading="lazy"><span>龜<small>七の舞台から</small></span></li>
+            <li><img src="/images/ryusho-dabi/web/helper-extreme.webp" alt="蟹" width="320" height="320" loading="lazy"><span>蟹<small>八の舞台から</small></span></li>
+            <li><img src="/images/ryusho-dabi/web/helper-match.webp" alt="鯉" width="320" height="320" loading="lazy"><span>鯉<small>九の舞台から</small></span></li>
+            <li><img src="/images/ryusho-dabi/web/helper-rewind.webp" alt="蛙" width="320" height="320" loading="lazy"><span>蛙<small>十の舞台から</small></span></li>
+            <li><img src="/images/ryusho-dabi/web/helper-relay.webp" alt="兎" width="320" height="320" loading="lazy"><span>兎<small>十一の舞台から</small></span></li>
+            <li><img src="/images/ryusho-dabi/web/helper-clear.webp" alt="鷲" width="320" height="320" loading="lazy"><span>鷲<small>十二の舞台から</small></span></li>
+            <li><img src="/images/ryusho-dabi/web/helper-restore.webp" alt="虎" width="320" height="320" loading="lazy"><span>虎<small>十三の舞台から</small></span></li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="contents" class="rd-washi">
+        <div class="ab-wrap">
+            <h2>内容物</h2>
+            <ul class="rd-kit">
+                <li><span class="rd-kit-pics"><img src="/images/ryusho-dabi/web/card-head.webp" alt="" width="240" height="240" loading="lazy"><img src="/images/ryusho-dabi/web/card-a-dc4.webp" alt="" width="240" height="240" loading="lazy"><img src="/images/ryusho-dabi/web/helper-swapper.webp" alt="" width="320" height="320" loading="lazy"></span><span>札（70×70 mm）<b>118枚</b></span></li>
+                <li><span class="rd-kit-pics"><img src="/images/ryusho-dabi/web/token-egg-d.webp" alt="" width="160" height="161" loading="lazy"><img src="/images/ryusho-dabi/web/token-blast-egg.webp" alt="" width="160" height="161" loading="lazy"><img src="/images/ryusho-dabi/web/token-cloud.webp" alt="" width="160" height="160" loading="lazy"></span><span>トークン<b>25個</b></span></li>
+                <li><span class="rd-kit-pics"><img class="is-tag" src="/images/ryusho-dabi/web/token-hint.webp" alt="" width="101" height="300" loading="lazy"></span><span>御札<b>21個</b></span></li>
+                <li><span class="rd-kit-pics"><img class="is-book" src="/images/ryusho-dabi/web/book-kokoroe.webp" alt="" width="360" height="359" loading="lazy"></span><span>心得書（ルールブック・84ページ）<b>1冊</b></span></li>
+                <li><span class="rd-kit-pics"><img class="is-book" src="/images/ryusho-dabi/web/book-shidai.webp" alt="" width="360" height="359" loading="lazy"></span><span>次第書（ミッションブック・84ページ）<b>1冊</b></span></li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- 遊ぶ人向けのサイト。心得書の奥付の「ホームページ」の QR は、このページに着く -->
+    <section id="players">
+        <div class="ab-wrap rd-players">
+            <img src="/images/ryusho-dabi/web/scene-00.webp" alt="" width="1254" height="1254" loading="lazy">
+            <div>
+                <h2>祀り手の頁</h2>
+                <p>心得書と次第書のかたわらに開く、遊ぶ人のためのページです。段ごとのページと道筋ヒント、見た欠片を書き留める覚え書き、果たした段の記念の絵、問いと答え、紙に刷るサマリーを置いています。英語の説明書と、65の段の英語のページもあります。</p>
+                <p class="link-btns"><a class="link-btn" href="https://ryusho-dabi.pages.dev/">祀り手の頁へ</a><a class="link-btn" href="https://ryusho-dabi.pages.dev/qa/">問いと答え</a><a class="link-btn" href="https://ryusho-dabi.pages.dev/en/" lang="en">English</a></p>
+                <h3>箱がなくても、試しに祀る</h3>
+                <p>ブラウザで、一の段をコンピューターの相方と2人で遊べます。</p>
+                <p class="link-btns"><a class="link-btn" href="https://ryusho-dabi.pages.dev/play/">試しに祀る</a></p>
+            </div>
+        </div>
+    </section>
+
+    <section id="reservation" class="rd-deep">
+        <div class="ab-wrap">
+            <div class="rd-buy">
+                <img src="/images/ryusho-dabi/web/box.webp" alt="龍翔蛇尾の箱" width="742" height="814" loading="lazy">
+                <div>
+                    <h2>予約・頒布</h2>
+                    <p>予約と頒布のご案内は、決まりしだい、このページと X（旧 Twitter）でお知らせします。</p>
+                    <p class="link-btns"><a class="link-btn" href="https://x.com/danjiriconcerto">X（旧 Twitter）</a><a class="link-btn" href="/contact.html">お問い合わせページ</a></p>
+                </div>
+            </div>
+
+            <dl class="ab-credits">
+                <div><dt>ゲームデザイン</dt><dd>ぞね</dd></div>
+                <div><dt>制作</dt><dd>だんじり協奏曲（ぞね、まや、ひのき、たづくり）</dd></div>
+                <div><dt>制作指揮</dt><dd>ぞね</dd></div>
+                <div><dt>アートワーク</dt><dd>ぞね※</dd></div>
+            </dl>
+            <p class="ab-credits-note">※アートワークの一部に、生成AIを使用しています。制作にあたっては、作り手の皆さまの作品と権利を尊重し、他の方の作品を素材として入力したり、追加で学習させたりすることは行っていません。</p>
         </div>
     </section>
 
@@ -37,5 +352,6 @@
     <script>
         loadHtml("footer-placeholder", "/footer.html");
     </script>
+    <script src="/ryusho-dabi/page.js"></script>
 </body>
 </html>

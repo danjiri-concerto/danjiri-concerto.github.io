@@ -16,7 +16,7 @@ URL: `https://danjiri-concerto.github.io/`
 | MINIMUM JOURNEY -ABYSS-（初版） | MJ 拡張（5〜6人対応） | `/minimum-journey/v1/abyss/` |
 | MINIMUM JOURNEY -BLUR-（初版） | MJ 拡張（イベントカード） | `/minimum-journey/v1/blur/` |
 | 我廻る、故に我あり (I Revolve, Therefore I Am) | エンジンビルド・ワーカープレイスメント | `/i-revolve-therefore-i-am/` |
-| 龍翔蛇尾（りゅうしょうだび。英語名は DRAKE。英語ページでは「龍翔蛇尾 DRAKE」） | 公開準備中（いまは Coming soon のページだけ。ナビ・トップページには未掲載）。遊ぶ人向けのサイトは `https://ryusho-dabi.pages.dev/` | `/ryusho-dabi/` |
+| 龍翔蛇尾（りゅうしょうだび。英語名は DRAKE。英語ページでは「龍翔蛇尾 DRAKE」） | 推理×龍つなぎの協力パズル（1〜5人）。2026-12-26 に紹介ページを作り、ナビとトップに載せた。遊ぶ人向けのサイトは `https://ryusho-dabi.pages.dev/` | `/ryusho-dabi/` |
 
 ### MINIMUM JOURNEY の旧版と新版
 
@@ -70,15 +70,16 @@ URL: `https://danjiri-concerto.github.io/`
 - `/i-revolve-therefore-i-am/faq.html` は、専用サイトの `/faq/` へ送る転送ページ（作りは `project-edgeworth/faq.html` と同じ）。貼られたリンクがあるので消さない。sitemap には載せない。送り先を変えるときは、canonical・noscript の refresh・本文のリンクの 3 か所を直す。
 - `images/i-revolve-therefore-i-am/web/` の絵は、専用サイトの `tools/art.py` が写して使うので、このサイトで使わなくなっても、消す前に向こうを確かめる。
 
-### トップ・PROJECT EDGEWORTH・我廻る の作り（2026-12-24 に作り直し）
+### トップ・PROJECT EDGEWORTH・我廻る・龍翔蛇尾 の作り（2026-12-24 に作り直し。龍翔蛇尾は 2026-12-26）
 
-3 つとも `body.page-ab`（MINIMUM JOURNEY の新版と同じ部品 `.ab-*`）に、ページごとのクラスを足した形。色と見出しの字は CSS 変数（`--ab-navy`・`--ab-cream`・`--ab-blue`＝ボタン・`--ab-link`・`--ab-display`）で替える。目次は置かない。
+どれも `body.page-ab`（MINIMUM JOURNEY の新版と同じ部品 `.ab-*`）に、ページごとのクラスを足した形。色と見出しの字は CSS 変数（`--ab-navy`・`--ab-cream`・`--ab-blue`＝ボタン・`--ab-link`・`--ab-display`）で替える。目次は置かない。
 
 | ページ | クラス | 見た目 | 足した部品 |
 |---|---|---|---|
 | トップ | `page-top` | ロゴと箱の棚（`.top-shelf`。押すと下のゲームへ飛ぶ）→ ゲームごとに画面の幅いっぱいの帯（`.top-game`） | `.top-*` |
 | PROJECT EDGEWORTH | `page-pe` | 夜の紺。先頭は、盤の上を衛星が飛び「圏外」が「つながる」に変わる。盤面の節（`#replay`）は、8 枚のボードをボタンで並べ替えられる | `.pe-*` |
 | 我廻る | `page-ir` | 灯りのともる迷宮と箱。PC ではマウスのまわりだけ迷宮が明るくなる | `.ir-*` |
+| 龍翔蛇尾 | `page-rd` | 次第書の夜の紺と、心得書の和紙と墨（`.rd-washi`）。見出しは墨の筆字（Yuji Syuku。英語は Optima／Marcellus）、ボタンは題字の印の朱。くわしくは「龍翔蛇尾の紹介ページ」 | `.rd-*` |
 
 - ルールの図は、カードやコマの絵を HTML で並べたもの。図の中の字は HTML にあるので、直すときは日英とも HTML を直す。英語ページのカードは日本語版の絵で、日本語だと添えてある。
 - **箱の絵は、どれも同じ向き（左の側面が見える）・同じ縮尺・同じ光で描く**（トップの棚 `images/top/box-*.webp`、我廻る・PROJECT EDGEWORTH のページの `web/box.webp`）。描くのは `scripts/render_boxes.py`（`scripts/` は git に入れていないので手元だけ）。面の絵は Google ドライブの `danjiri-concerto/` にある展開図（入稿データ）から切り出す。棚の箱の大きさは実寸の比なので、`.top-shelf` の `flex` の幅だけを片方だけ変えない。箱を足すときも、ほかの所の箱の絵を流用せず、これで描く。
@@ -89,7 +90,7 @@ URL: `https://danjiri-concerto.github.io/`
 - PROJECT EDGEWORTH のキャッチは「地球から、圏外をなくせ。」（英語は "Leave no place on Earth without a signal."）。トップの帯と紹介ページの先頭で同じ文を使う（2026-12-24。前の「現場の精度と実行力で、軌道の覇者となれ！」はキャッチとして弱いのでやめた）。
 - `css/style.css` の `body.page-edgeworth`・`#hero-edgeworth`・`.pe-chip`・`.pe-faq-*` などは、専用サイトに移した前の FAQ・エラッタのページの部品なので、紹介ページでは使わない（札は `.pe-signal`）。
 - `#cards`・`#story`・`#purchase` などの ID はほかのページにもあるので、CSS では必ず `.page-pe`・`.page-ir` を付けて書く。
-- 画像は `images/top/`・`images/project-edgeworth/web/`・`images/i-revolve-therefore-i-am/web/`。元の絵は `../project-edgeworth-movie`（盤・コマは `work/thumbs/art.py` で描く）と `../i-revolve-therefore-i-am-movie/materials/`。
+- 画像は `images/top/`・`images/project-edgeworth/web/`・`images/i-revolve-therefore-i-am/web/`・`images/ryusho-dabi/web/`。元の絵は `../project-edgeworth-movie`（盤・コマは `work/thumbs/art.py` で描く）と `../i-revolve-therefore-i-am-movie/materials/`。
 - 我廻るの想い出カードの見方（`.ir-card`・`.ir-call`）は、PC では引き出し線、スマホではカードの横に拡大付きで縦に並べる。字の位置を % で固定した図は、狭い幅で折り返すと重なるので、日英とも 320px まで確かめる。
 - **iPhone（Safari）でも確かめる**: 高さが `aspect-ratio` で決まる箱の中では、絵の `max-height: ○%` が Safari で効かない（Chrome では効くので気づけない）。我廻るの 8 つの影（`.ir-selves`）のように、絵を絶対配置にする。
 - 我廻るの英語の用語は、英語ルールブックと `../i-revolve-threfore-i-am-bga/docs/specs/002-card-data.md` に合わせる。
@@ -97,16 +98,29 @@ URL: `https://danjiri-concerto.github.io/`
 
 ### クレジットと生成 AI の注記
 
-PROJECT EDGEWORTH・我廻る（`#bga` の下）と、MINIMUM JOURNEY 第二版の ABYSS & BLUR・CREW & DUAL（`#reservation` の下）に、同じ部品 `.ab-credits` で載せる（日英で 8 ページ。2026-12-24）。テストプレイ協力は載せない。
+PROJECT EDGEWORTH・我廻る（`#bga` の下）と、MINIMUM JOURNEY 第二版の ABYSS & BLUR・CREW & DUAL・龍翔蛇尾（`#reservation` の下）に、同じ部品 `.ab-credits` で載せる（日英で 10 ページ。2026-12-24。龍翔蛇尾は 2026-12-26）。テストプレイ協力は載せない。
 
-- アートワークの名前に「※」を付け、下に注記（`.ab-credits-note`）を置く。文は 8 ページとも同じなので、直すときは全部直す。
+- アートワークの名前に「※」を付け、下に注記（`.ab-credits-note`）を置く。文は 10 ページとも同じなので、直すときは全部直す。
 - 注記は、作り手に配慮した言い方にする（「他者の作品は入れていません」のような言い切りだけの短い文にしない）。書けるのは自分たちがしたこと・していないことだけで、AI のモデルそのものの学習データについては書かない。CREW & DUAL の説明書の注記（「他者の作品を追加の学習や参考画像に使用していません」）と食い違わないようにする。
+
+### 龍翔蛇尾の紹介ページ（2026-12-26）
+
+`/ryusho-dabi/index.html`・`index-en.html`（`body.page-ab.page-rd`。部品は `.ab-*`、足した分は `.rd-*`、動きは `ryusho-dabi/page.js`）。買う前の人向けの紹介で、遊ぶ人に向けた物（段のページ・覚え書き・問いと答えなど）は専用サイトに置き、ここからはボタンで送る。
+
+- 節の順: 先頭（題字の印・キャッチ・箱と札の扇）→ `#about`（紹介と PV）→ `#story`（和紙。心得書の序と同じ 4 つの場面の拓本の絵と物語）→ `#ryu`（繋ぐ。御頭から御尾までの列が、見えたときに順に灯る）→ `#sassuru`（察し合う。懐を自分の側と仲間の側から）→ `#rule`（手番の木札 い・ろ・は・に と神の還り方）→ `#kekkai`（段のはじめの結界 12 と、臥龍岳の絵図。番号を押すと舞台の景色と物語）→ `#shinshi`（神使 15）→ `#contents`（和紙）→ `#players`（専用サイト・試しに祀る）→ `#reservation`（予約の案内とクレジット）。
+- **文の元は drake-testplay**（`../drake-testplay`）。キャッチ・柱の文 = `docs/promo.md` の「アピールポイント」（「砕けた龍を、天へ還せ！」「しゃべらずに、通じ合う。」「段ごとに変わる、65の結界。」「ばらばらの石が、一柱の龍になる。」、英語は "Send the shattered dragon home."）、遊びの情報 = `docs/product-plan.md`（人数 1〜5 人・時間 10〜30 分・複雑度 2.0）、物語 = `tools/worldview_terms.py` の `STORY`（英語 = `rules/en/rulebook.md` の The Story）、言葉 = 向こうの `docs/worldview.md` と `../drake/docs/english-terms.md`。**価格・発売日・予約の開始日は、決まるまで書かない**（予約の節は「決まりしだいお知らせ」）。段の答えの盤面は見せない（結界は段のはじめの絵だけ）。
+- PV（2026-12-26 公開。74 秒・声なし）: 日本語ページ = `https://youtu.be/nLBWixxvjss`、英語ページ = 英語版の `https://youtu.be/RTIL0NFNWIE`。記録は `../drake-testplay/docs/pv-youtube.md`。BGM のクレジットは動画と概要欄にある。
+- **英語ページ `/ryusho-dabi/index-en.html` は、心得書の奥付の「English homepage」と次第書 p.2 の QR に刷ってある**ので、場所を変えない・転送しない。日本語ページは奥付の「ホームページ」の QR。
+- 絵は `images/ryusho-dabi/web/`。`scripts/ryusho_assets.py`（手元だけ）が drake-testplay の絵（git の管理外の `images/`・`output/` も）から縮めて写す: 題字の印・舞台の景色 14・絵図・物語の拓本 4・札・結界 12・神使 15・冊子の表紙・トークン、箱の後ろに札を扇に開いた `box-fan.webp`（トップの帯と先頭）。印刷に使えないように小さくしてある（札 240 px・神使 320 px）。箱は `scripts/render_boxes.py rd`（入稿データ `output/nyuko/src/box/box.tif` を ICC で sRGB にして、蓋の天面と側面を切る）。
+- 十三の舞台・結界・神使の一覧の HTML は、`python3 scripts/ryusho_assets.py html` が drake-testplay の `docs/stories.md`・`rules/en/stories.md` から `scripts/ryusho_parts_<ja|en>.html` に書くので、物語や名前が変わったら作り直して貼り替える。
+- 題字の印は、黒い「翔」が夜の地に沈むので、和紙の題簽（`.rd-title`）に捺す。
+- 振り仮名は `<ruby>`。`line-break.js` は `ruby` の中に `<wbr>` を入れない。
 
 ### 龍翔蛇尾の転送
 
 龍翔蛇尾の遊ぶ人向けのウェブ（段ごとのページ・Q&A など）は、このサイトではなく Cloudflare の専用サイト `https://ryusho-dabi.pages.dev/` で作る（リポジトリ `../drake`）。箱の QR は `https://danjiri-concerto.github.io/ryusho-dabi/...` で刷り、`/ryusho-dabi/` の下のパスは、このサイトから専用サイトの**同じパス**へ転送する。パスの正本は `../drake/docs/urls.md`（★ = QR に刷る）。
 
-- **`/ryusho-dabi/` そのもの（`index.html`・`index-en.html`）は転送しない。** このサイトの龍翔蛇尾のページ（紹介動画などを貼る所。いまは Coming soon と、遊ぶ人向けのサイトへのリンク。日本語 =「祀り手の頁へ」→ `/`、英語 =「Players' pages」→ 英語の入口 `/en/`）。心得書の奥付「ホームページ」の QR はここに着く。sitemap に載せる。
+- **`/ryusho-dabi/` そのもの（`index.html`・`index-en.html`）は転送しない。** このサイトの龍翔蛇尾の紹介ページ（上の節）。遊ぶ人向けのサイトへは、先頭と `#players` のボタンで送る（日本語 = `/`、英語 = 英語の入口 `/en/`）。心得書の奥付「ホームページ」の QR はここに着く。sitemap に載せる。
 - **QR に刷ったパスは消さない・変えない。** `/ryusho-dabi/memo/`・`/ryusho-dabi/extra/`・`/ryusho-dabi/record/`・`/ryusho-dabi/qa/` に転送ページ（`index.html`）を置く。中身は `location.replace()`（クエリ `?dan=12`・ハッシュ `#Q001` も引き継ぐ）と、JavaScript が動かないとき用の `<noscript>` の `<meta http-equiv="refresh">`・本文のリンク。`<link rel="canonical">` は送り先、`<meta name="robots" content="noindex">`。
 - それ以外の `/ryusho-dabi/...`（`/ryusho-dabi/dan/12/` など）は、`/404.html` が同じパスのまま送る。ほかのパスでは、ふつうの「ページが見つかりません」を見せる。
 - 転送ページは sitemap に載せない。
@@ -145,6 +159,7 @@ PROJECT EDGEWORTH・我廻る（`#bga` の下）と、MINIMUM JOURNEY 第二版�
 │   ├── top/                       # トップページ用（箱の切り抜き・薄く敷く紋）
 │   ├── minimum-journey/           # MJ用画像
 │   ├── project-edgeworth/         # EDGEWORTH用画像（web/ = 紹介ページ用）
+│   ├── ryusho-dabi/web/           # 龍翔蛇尾の紹介ページ用（scripts/ryusho_assets.py が drake-testplay から写す）
 │   └── i-revolve-therefore-i-am/  # 我廻る用画像（web/ = 紹介ページ用）
 │
 ├── minimum-journey/
@@ -168,7 +183,7 @@ PROJECT EDGEWORTH・我廻る（`#bga` の下）と、MINIMUM JOURNEY 第二版�
 │   ├── index.html / index-en.html
 │   └── faq.html / errata.html     # 専用サイトへの転送（「PROJECT EDGEWORTH の専用サイト」）
 │
-├── ryusho-dabi/                   # 龍翔蛇尾（Coming soon）。index.html / index-en.html（転送しない）
+├── ryusho-dabi/                   # 龍翔蛇尾の紹介ページ。index.html / index-en.html（転送しない）・page.js（絵図と札の列の動き）
 │   └── memo/ extra/ record/ qa/   # QR の転送ページ（それぞれ index.html。「龍翔蛇尾の転送」）
 │
 ├── rulebooks/                     # PDFルールブック（ローカル保管分）
@@ -259,7 +274,7 @@ V=$(md5 -q css/style.css | cut -c1-8); git ls-files '*.html' | xargs sed -i '' -
 
 | ID | 用途 |
 |---|---|
-| `#hero-top` / `#hero-pe` / `#hero-ir` | トップページ・PROJECT EDGEWORTH・我廻る のヒーロー |
+| `#hero-top` / `#hero-pe` / `#hero-ir` / `#hero-rd` | トップページ・PROJECT EDGEWORTH・我廻る・龍翔蛇尾 のヒーロー |
 | `#hero-mj` | MINIMUM JOURNEY ヒーロー |
 | `#hero-edgeworth` / `#hero-revolve` | EDGEWORTH・我廻る のヒーロー（いまは `game.html` だけで使う） |
 | `#games` | トップページのゲーム一覧 |
